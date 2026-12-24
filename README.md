@@ -1,18 +1,30 @@
-![Nova Kingston Sans with extended Latin, Greek, Cyrillic, Arabic, Hebrew, Tamil, Thai, Japanese, Han and Korean samples](docs/banner.svg)
-
 # Nova Kingston Sans 2.0.0
-
-Version 2.0.0 expands the multilingual family and refines the letterforms across all five styles. The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](source/licences) with the sources.
-
-[In use](#nova-kingston-sans-in-use) · [Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](LICENSE)
 
 **Nova Kingston Sans gives everyday lettering a new voice.**
 
-Designed for n-os, Nova Kingston Sans takes its distinctive lowercase **n** from the n-os wordmark. The long, level shoulder turns into the right stem in a short curve.
+Designed for n-os, Nova Kingston Sans brings five styles to interfaces, websites and print. The family takes its distinctive lowercase **n** from the n-os wordmark. A long, level shoulder turns into the right stem in a short curve.
+
+[Download](#download-nova-kingston-sans-200) · [Desktop](#desktop-use) · [Web](#web-use) · [Coverage](#family-and-coverage) · [Build](#build-from-source) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](#licensing-and-attribution)
+
+## Growing in Colour
+
+| Daylight | Blacklight |
+| --- | --- |
+| [![Growing in Colour with a smiling child painted in daylight colours](docs/samples/growing-light.svg)](docs/samples/growing-light.svg) | [![Growing in Colour with the same portrait in blue, violet and crimson](docs/samples/growing-dark.svg)](docs/samples/growing-dark.svg) |
+
+Two posters, one portrait. In the daylight and blacklight editions, **Growing** in Bold and **in Colour** in SemiBold fill the same width at different sizes. Look for the italic *a* in “Paint a portrait” below each image. It picks up the colour of the second line.
+
+Open any sample to see it at full size. The fonts are available for commercial use. The [sample artwork](docs/samples/LICENSE.txt) is for noncommercial use only unless you have prior written permission.
+
+## Kingston After Dark
 
 *Nova* means new. In Kingston, Jamaica’s capital, you can hear that idea of renewal in the music. A familiar rhythm takes on a different character each time a new voice rides it.
 
-Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** swings below the baseline and the **s** curls back on itself. Broad capitals give a dance poster presence across the street. At reading size, rounded terminals and open counters bring warmth and clarity to a line of text.
+Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** swings below the baseline and the **s** curls back on itself.
+
+[![Kingston After Dark concert poster with an illustrated view of the city lights reflected in Kingston Harbour at dusk](docs/samples/poster.svg)](docs/samples/poster.svg)
+
+The poster for the fictional *Kingston After Dark* concert takes a different approach to matching line lengths. Extra space between the letters of *After Dark* brings the smaller line out to the edges of **Kingston**.
 
 ## Four influences in the lettering
 
@@ -24,30 +36,25 @@ Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** 
 
 The distinctive arches of the [**Panama Country Brand**](https://panama.pa/en/brand-toolkit/) inspired the crossbar of the capital **A**. It rises gently between the two legs and curves into each, a nod to Panama’s role in bringing the world together by connecting the Atlantic and Pacific oceans.
 
+In **BANK**, the nearly level waist of B leads into the arch of A. The diagonal of N sweeps down to the right and the upper arm of K answers it in the opposite direction.
+
+## The n-os music player
+
+In the music player, *Harbour Lights* moves from the concert poster to the current track. Bold gives the song title prominence, Regular carries the queue and Monospace keeps the playback times aligned as the seconds change.
+
+[![Light and dark n-os music players showing Harbour Lights and the next two tracks](docs/samples/player.svg)](docs/samples/player.svg)
+
 ## Family and coverage
 
-Regular, SemiBold, Bold, Italic and Monospace share a common design. In **BANK**, the nearly level waist of B leads into the arch of A. The diagonal of N sweeps down to the right and the upper arm of K answers it in the opposite direction.
+![Nova Kingston Sans with extended Latin, Greek, Cyrillic, Arabic, Hebrew, Tamil, Thai, Japanese, Han and Korean samples](docs/banner.svg)
 
-The expanded source review maps 141,602 distinct Unicode code points across the base and fifteen companion groups per style. Shared characters count once. The [style guide](docs/Specification.html#repertoire) describes script conventions and partial coverage. The [source notes](source/README.md) explain how the groups fit together.
+Nova Kingston Sans comes in Regular, SemiBold, Bold, Italic and Monospace. Version 2.0.0 expands the multilingual family and refines the letterforms across all five styles.
 
-## Use the fonts
-
-### Download Nova Kingston Sans 2.0.0
-
-Open [version 2.0.0 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
-
-| Download | Use it for |
-| --- | --- |
-| [`Nova-Kingston-Sans-2.0.0-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-OTF.zip) | Desktop apps, documents, presentations, design and print |
-| [`Nova-Kingston-Sans-2.0.0-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-WOFF.zip) | Websites and browser-based applications |
-
-Extract the ZIP and open its versioned folder. Each archive contains 80 fonts, a format-specific `README.txt` and licence notices. Keep `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the `licences/` directory with the fonts when redistributing them.
+Each style covers 141,602 distinct Unicode code points across the base and fifteen companion groups. Shared characters count once. The [style guide](docs/Specification.html#repertoire) describes script conventions and partial coverage. The [source notes](source/README.md) explain how the groups fit together.
 
 ### Choose the fonts you need
 
 Start with **Nova Kingston Sans**. The base family includes Latin and extended Latin, Greek, Cyrillic, Arabic, Hebrew, Japanese kana, Korean Hangul and a core set of Han ideographs. Add companion families for the other scripts in your text. For example, a document in English, Arabic and Tamil needs the base family and **Nova Kingston Sans Extended South**.
-
-Both formats include Regular, SemiBold, Bold, Italic and Monospace. Each archive has five base fonts and 75 companions. Choose just the families and styles you use.
 
 ### Extended family coverage
 
@@ -71,6 +78,19 @@ Each name below follows **Nova Kingston Sans** in the font menu. The table lists
 | Extended Symbols | Braille patterns, phonetic marks, geometric forms and outlined characters |
 | Extended Signs | Additional signs, pictographs and legacy computing symbols |
 
+## Use the fonts
+
+### Download Nova Kingston Sans 2.0.0
+
+Open [version 2.0.0 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
+
+| Download | Use it for |
+| --- | --- |
+| [`Nova-Kingston-Sans-2.0.0-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-OTF.zip) | Desktop apps, documents, presentations, design and print |
+| [`Nova-Kingston-Sans-2.0.0-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-WOFF.zip) | Websites and browser-based applications |
+
+Extract the ZIP and open its versioned folder. Each archive contains 80 fonts, a format-specific `README.txt` and licence notices. Keep `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the `licences/` directory with the fonts when redistributing them.
+
 ### Desktop use
 
 1. Extract the OTF archive. The five base filenames start with `NovaKingstonSans-`, for example `NovaKingstonSans-Regular.otf`. Companion filenames start with `NovaKingstonSansExtended`.
@@ -79,6 +99,10 @@ Each name below follows **Nova Kingston Sans** in the font menu. The table lists
 4. Reopen your application and select **Nova Kingston Sans**. If the application lets you choose fallback fonts, list the base family first and the companions after it. Otherwise, select the companion directly for the relevant passage.
 
 ### Web use
+
+On the Island Radio website, the curved arm of the **K** and the arched crossbar of the **A** stand out in the headline. The same family sets the navigation, programme description and schedule.
+
+[![Island Radio home page with a Kingston After Dark headline beside a sunset over the harbour](docs/samples/radio.svg)](docs/samples/radio.svg)
 
 Extract the WOFF archive and copy only the files you need to your web server. Serve them as `font/woff`. The example uses `/fonts/` as the public path. Adjust the URLs to match your site. It pairs the base family with Extended South for English and Tamil.
 
@@ -116,38 +140,6 @@ Mark the language of each passage so the browser can apply the Tamil rule and th
 ```
 
 For each additional style, add an `@font-face` rule for the corresponding file in each family you use. Set SemiBold to weight 600, Bold to 700 and Italic to weight 400 with `font-style: italic`. Give Monospace a separate family name so it can be selected independently of Regular.
-
-## Nova Kingston Sans in use
-
-Follow *Kingston After Dark*, a fictional radio session, from the n-os music player to the web and the printed poster. Open any illustration to see the lettering at full size.
-
-**Using the samples** — You can use the fonts commercially in your own designs. The [gallery artwork licence](docs/samples/LICENSE.txt) allows noncommercial sharing and adaptation of the mockups, posters and embedded images. Commercial reuse of the artwork requires prior written permission.
-
-### Music player
-
-In light and dark mode, Bold brings the current track forward. Regular carries the queue, and Monospace keeps the playback times aligned as the seconds change.
-
-[![Light and dark n-os music players showing Harbour Lights and the next two tracks](docs/samples/player.svg)](docs/samples/player.svg)
-
-### Radio website
-
-The curved arm of the **K** and the arched crossbar of the **A** stand out in the headline. The same family sets the navigation, programme description and schedule.
-
-[![Island Radio home page with a Kingston After Dark headline beside a sunset over the harbour](docs/samples/radio.svg)](docs/samples/radio.svg)
-
-### Concert poster
-
-On the *Kingston After Dark* poster, Bold fills the width of the harbour scene. Extra space between the letters brings the smaller SemiBold line out to the same edges.
-
-[![Kingston After Dark concert poster with an illustrated view of the city lights reflected in Kingston Harbour at dusk](docs/samples/poster.svg)](docs/samples/poster.svg)
-
-### Family art workshops
-
-*Growing in Colour* pairs the same portrait with two kinds of light. Bold and SemiBold fill the same width at different sizes, keeping the natural spacing of both lines. In the invitation below the portrait, a single italic *a* picks up the colour of the second line.
-
-| Daylight | Blacklight |
-| --- | --- |
-| [![Growing in Colour with a smiling child painted in daylight colours](docs/samples/growing-light.svg)](docs/samples/growing-light.svg) | [![Growing in Colour with the same portrait in blue, violet and crimson](docs/samples/growing-dark.svg)](docs/samples/growing-dark.svg) |
 
 ## Build from source
 
@@ -191,6 +183,8 @@ The [SVG sheets](source/) provide the outlines. Each style has XML metadata in `
 ## Licensing and attribution
 
 The [root LICENSE](LICENSE) sets out the terms for the fonts, tooling and gallery artwork. SIL OFL 1.1 covers the Chiron-derived font software, including modified outlines, source fonts and distributed fonts. BSD 3-Clause applies to independently authored project tooling. Both font formats ship with the root LICENSE.
+
+The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](source/licences) with the sources.
 
 The [sample artwork](docs/samples/LICENSE.txt) has separate noncommercial terms. Keep the notice with copies and identify any changes. These terms also cover images extracted from the SVGs.
 
