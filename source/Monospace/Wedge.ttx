@@ -1,0 +1,146 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="wedge75088"/>
+    <GlyphID id="2" name="wedge75089"/>
+    <GlyphID id="3" name="wedge75090"/>
+    <GlyphID id="4" name="wedge75091"/>
+    <GlyphID id="5" name="wedge75092"/>
+    <GlyphID id="6" name="wedge75093"/>
+    <GlyphID id="7" name="wedge75094"/>
+    <GlyphID id="8" name="wedge75095"/>
+    <GlyphID id="9" name="wedge75096"/>
+    <GlyphID id="10" name="wedge75097"/>
+    <GlyphID id="11" name="wedge75098"/>
+    <GlyphID id="12" name="wedge75099"/>
+    <GlyphID id="13" name="wedge75100"/>
+    <GlyphID id="14" name="wedge75101"/>
+    <GlyphID id="15" name="wedge75102"/>
+    <GlyphID id="16" name="wedge75103"/>
+    <GlyphID id="17" name="wedge75104"/>
+    <GlyphID id="18" name="wedge75105"/>
+    <GlyphID id="19" name="wedge75115"/>
+    <GlyphID id="20" name="wedge75116"/>
+    <GlyphID id="21" name="wedge75117"/>
+    <GlyphID id="22" name="wedge75118"/>
+    <GlyphID id="23" name="wedge75119"/>
+    <GlyphID id="24" name="wedge75120"/>
+    <GlyphID id="25" name="wedge75121"/>
+    <GlyphID id="26" name="wedge75122"/>
+    <GlyphID id="27" name="wedge75123"/>
+    <GlyphID id="28" name="wedge75124"/>
+    <GlyphID id="29" name="wedge75125"/>
+    <GlyphID id="30" name="wedge75126"/>
+    <GlyphID id="31" name="wedge75127"/>
+    <GlyphID id="32" name="wedge75128"/>
+    <GlyphID id="33" name="wedge75145"/>
+    <GlyphID id="34" name="wedge75190"/>
+    <GlyphID id="35" name="wedge75191"/>
+    <GlyphID id="36" name="wedge75192"/>
+    <GlyphID id="37" name="wedge75193"/>
+    <GlyphID id="38" name="wedge75194"/>
+    <GlyphID id="39" name="wedge75195"/>
+    <GlyphID id="40" name="wedge75196"/>
+    <GlyphID id="41" name="wedge75197"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="64" language="0" nGroups="4">
+      <map code="0x12550" name="wedge75088"/><!-- ???? -->
+      <map code="0x12551" name="wedge75089"/><!-- ???? -->
+      <map code="0x12552" name="wedge75090"/><!-- ???? -->
+      <map code="0x12553" name="wedge75091"/><!-- ???? -->
+      <map code="0x12554" name="wedge75092"/><!-- ???? -->
+      <map code="0x12555" name="wedge75093"/><!-- ???? -->
+      <map code="0x12556" name="wedge75094"/><!-- ???? -->
+      <map code="0x12557" name="wedge75095"/><!-- ???? -->
+      <map code="0x12558" name="wedge75096"/><!-- ???? -->
+      <map code="0x12559" name="wedge75097"/><!-- ???? -->
+      <map code="0x1255a" name="wedge75098"/><!-- ???? -->
+      <map code="0x1255b" name="wedge75099"/><!-- ???? -->
+      <map code="0x1255c" name="wedge75100"/><!-- ???? -->
+      <map code="0x1255d" name="wedge75101"/><!-- ???? -->
+      <map code="0x1255e" name="wedge75102"/><!-- ???? -->
+      <map code="0x1255f" name="wedge75103"/><!-- ???? -->
+      <map code="0x12560" name="wedge75104"/><!-- ???? -->
+      <map code="0x12561" name="wedge75105"/><!-- ???? -->
+      <map code="0x1256b" name="wedge75115"/><!-- ???? -->
+      <map code="0x1256c" name="wedge75116"/><!-- ???? -->
+      <map code="0x1256d" name="wedge75117"/><!-- ???? -->
+      <map code="0x1256e" name="wedge75118"/><!-- ???? -->
+      <map code="0x1256f" name="wedge75119"/><!-- ???? -->
+      <map code="0x12570" name="wedge75120"/><!-- ???? -->
+      <map code="0x12571" name="wedge75121"/><!-- ???? -->
+      <map code="0x12572" name="wedge75122"/><!-- ???? -->
+      <map code="0x12573" name="wedge75123"/><!-- ???? -->
+      <map code="0x12574" name="wedge75124"/><!-- ???? -->
+      <map code="0x12575" name="wedge75125"/><!-- ???? -->
+      <map code="0x12576" name="wedge75126"/><!-- ???? -->
+      <map code="0x12577" name="wedge75127"/><!-- ???? -->
+      <map code="0x12578" name="wedge75128"/><!-- ???? -->
+      <map code="0x12589" name="wedge75145"/><!-- ???? -->
+      <map code="0x125b6" name="wedge75190"/><!-- ???? -->
+      <map code="0x125b7" name="wedge75191"/><!-- ???? -->
+      <map code="0x125b8" name="wedge75192"/><!-- ???? -->
+      <map code="0x125b9" name="wedge75193"/><!-- ???? -->
+      <map code="0x125ba" name="wedge75194"/><!-- ???? -->
+      <map code="0x125bb" name="wedge75195"/><!-- ???? -->
+      <map code="0x125bc" name="wedge75196"/><!-- ???? -->
+      <map code="0x125bd" name="wedge75197"/><!-- ???? -->
+    </cmap_format_12>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="wedge75088" width="1600" lsb="484"/>
+    <mtx name="wedge75089" width="1600" lsb="186"/>
+    <mtx name="wedge75090" width="1600" lsb="174"/>
+    <mtx name="wedge75091" width="1600" lsb="186"/>
+    <mtx name="wedge75092" width="1600" lsb="174"/>
+    <mtx name="wedge75093" width="1600" lsb="174"/>
+    <mtx name="wedge75094" width="1600" lsb="168"/>
+    <mtx name="wedge75095" width="1600" lsb="168"/>
+    <mtx name="wedge75096" width="1600" lsb="164"/>
+    <mtx name="wedge75097" width="1600" lsb="585"/>
+    <mtx name="wedge75098" width="1600" lsb="544"/>
+    <mtx name="wedge75099" width="1600" lsb="629"/>
+    <mtx name="wedge75100" width="1600" lsb="228"/>
+    <mtx name="wedge75101" width="1600" lsb="404"/>
+    <mtx name="wedge75102" width="1600" lsb="404"/>
+    <mtx name="wedge75103" width="1600" lsb="503"/>
+    <mtx name="wedge75104" width="1600" lsb="503"/>
+    <mtx name="wedge75105" width="1600" lsb="334"/>
+    <mtx name="wedge75115" width="1600" lsb="324"/>
+    <mtx name="wedge75116" width="1600" lsb="186"/>
+    <mtx name="wedge75117" width="1600" lsb="174"/>
+    <mtx name="wedge75118" width="1600" lsb="186"/>
+    <mtx name="wedge75119" width="1600" lsb="174"/>
+    <mtx name="wedge75120" width="1600" lsb="174"/>
+    <mtx name="wedge75121" width="1600" lsb="168"/>
+    <mtx name="wedge75122" width="1600" lsb="168"/>
+    <mtx name="wedge75123" width="1600" lsb="164"/>
+    <mtx name="wedge75124" width="1600" lsb="324"/>
+    <mtx name="wedge75125" width="1600" lsb="186"/>
+    <mtx name="wedge75126" width="1600" lsb="174"/>
+    <mtx name="wedge75127" width="1600" lsb="186"/>
+    <mtx name="wedge75128" width="1600" lsb="174"/>
+    <mtx name="wedge75145" width="1600" lsb="484"/>
+    <mtx name="wedge75190" width="1600" lsb="165"/>
+    <mtx name="wedge75191" width="1600" lsb="192"/>
+    <mtx name="wedge75192" width="1600" lsb="395"/>
+    <mtx name="wedge75193" width="1600" lsb="496"/>
+    <mtx name="wedge75194" width="1600" lsb="165"/>
+    <mtx name="wedge75195" width="1600" lsb="192"/>
+    <mtx name="wedge75196" width="1600" lsb="395"/>
+    <mtx name="wedge75197" width="1600" lsb="496"/>
+  </hmtx>
+
+</ttFont>

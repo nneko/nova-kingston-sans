@@ -1,0 +1,2170 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="bamum42656"/>
+    <GlyphID id="2" name="bamum42657"/>
+    <GlyphID id="3" name="bamum42658"/>
+    <GlyphID id="4" name="bamum42659"/>
+    <GlyphID id="5" name="bamum42660"/>
+    <GlyphID id="6" name="bamum42661"/>
+    <GlyphID id="7" name="bamum42662"/>
+    <GlyphID id="8" name="bamum42663"/>
+    <GlyphID id="9" name="bamum42664"/>
+    <GlyphID id="10" name="bamum42665"/>
+    <GlyphID id="11" name="bamum42666"/>
+    <GlyphID id="12" name="bamum42667"/>
+    <GlyphID id="13" name="bamum42668"/>
+    <GlyphID id="14" name="bamum42669"/>
+    <GlyphID id="15" name="bamum42670"/>
+    <GlyphID id="16" name="bamum42671"/>
+    <GlyphID id="17" name="bamum42672"/>
+    <GlyphID id="18" name="bamum42673"/>
+    <GlyphID id="19" name="bamum42674"/>
+    <GlyphID id="20" name="bamum42675"/>
+    <GlyphID id="21" name="bamum42676"/>
+    <GlyphID id="22" name="bamum42677"/>
+    <GlyphID id="23" name="bamum42678"/>
+    <GlyphID id="24" name="bamum42679"/>
+    <GlyphID id="25" name="bamum42680"/>
+    <GlyphID id="26" name="bamum42681"/>
+    <GlyphID id="27" name="bamum42682"/>
+    <GlyphID id="28" name="bamum42683"/>
+    <GlyphID id="29" name="bamum42684"/>
+    <GlyphID id="30" name="bamum42685"/>
+    <GlyphID id="31" name="bamum42686"/>
+    <GlyphID id="32" name="bamum42687"/>
+    <GlyphID id="33" name="bamum42688"/>
+    <GlyphID id="34" name="bamum42689"/>
+    <GlyphID id="35" name="bamum42690"/>
+    <GlyphID id="36" name="bamum42691"/>
+    <GlyphID id="37" name="bamum42692"/>
+    <GlyphID id="38" name="bamum42693"/>
+    <GlyphID id="39" name="bamum42694"/>
+    <GlyphID id="40" name="bamum42695"/>
+    <GlyphID id="41" name="bamum42696"/>
+    <GlyphID id="42" name="bamum42697"/>
+    <GlyphID id="43" name="bamum42698"/>
+    <GlyphID id="44" name="bamum42699"/>
+    <GlyphID id="45" name="bamum42700"/>
+    <GlyphID id="46" name="bamum42701"/>
+    <GlyphID id="47" name="bamum42702"/>
+    <GlyphID id="48" name="bamum42703"/>
+    <GlyphID id="49" name="bamum42704"/>
+    <GlyphID id="50" name="bamum42705"/>
+    <GlyphID id="51" name="bamum42706"/>
+    <GlyphID id="52" name="bamum42707"/>
+    <GlyphID id="53" name="bamum42708"/>
+    <GlyphID id="54" name="bamum42709"/>
+    <GlyphID id="55" name="bamum42710"/>
+    <GlyphID id="56" name="bamum42711"/>
+    <GlyphID id="57" name="bamum42712"/>
+    <GlyphID id="58" name="bamum42713"/>
+    <GlyphID id="59" name="bamum42714"/>
+    <GlyphID id="60" name="bamum42715"/>
+    <GlyphID id="61" name="bamum42716"/>
+    <GlyphID id="62" name="bamum42717"/>
+    <GlyphID id="63" name="bamum42718"/>
+    <GlyphID id="64" name="bamum42719"/>
+    <GlyphID id="65" name="bamum42720"/>
+    <GlyphID id="66" name="bamum42721"/>
+    <GlyphID id="67" name="bamum42722"/>
+    <GlyphID id="68" name="bamum42723"/>
+    <GlyphID id="69" name="bamum42724"/>
+    <GlyphID id="70" name="bamum42725"/>
+    <GlyphID id="71" name="bamum42726"/>
+    <GlyphID id="72" name="bamum42727"/>
+    <GlyphID id="73" name="bamum42728"/>
+    <GlyphID id="74" name="bamum42729"/>
+    <GlyphID id="75" name="bamum42730"/>
+    <GlyphID id="76" name="bamum42731"/>
+    <GlyphID id="77" name="bamum42732"/>
+    <GlyphID id="78" name="bamum42733"/>
+    <GlyphID id="79" name="bamum42734"/>
+    <GlyphID id="80" name="bamum42735"/>
+    <GlyphID id="81" name="bamum42736"/>
+    <GlyphID id="82" name="bamum42737"/>
+    <GlyphID id="83" name="bamum42738"/>
+    <GlyphID id="84" name="bamum42739"/>
+    <GlyphID id="85" name="bamum42740"/>
+    <GlyphID id="86" name="bamum42741"/>
+    <GlyphID id="87" name="bamum42742"/>
+    <GlyphID id="88" name="bamum42743"/>
+    <GlyphID id="89" name="bamum92160"/>
+    <GlyphID id="90" name="bamum92161"/>
+    <GlyphID id="91" name="bamum92162"/>
+    <GlyphID id="92" name="bamum92163"/>
+    <GlyphID id="93" name="bamum92164"/>
+    <GlyphID id="94" name="bamum92165"/>
+    <GlyphID id="95" name="bamum92166"/>
+    <GlyphID id="96" name="bamum92167"/>
+    <GlyphID id="97" name="bamum92168"/>
+    <GlyphID id="98" name="bamum92169"/>
+    <GlyphID id="99" name="bamum92170"/>
+    <GlyphID id="100" name="bamum92171"/>
+    <GlyphID id="101" name="bamum92172"/>
+    <GlyphID id="102" name="bamum92173"/>
+    <GlyphID id="103" name="bamum92174"/>
+    <GlyphID id="104" name="bamum92175"/>
+    <GlyphID id="105" name="bamum92176"/>
+    <GlyphID id="106" name="bamum92177"/>
+    <GlyphID id="107" name="bamum92178"/>
+    <GlyphID id="108" name="bamum92179"/>
+    <GlyphID id="109" name="bamum92180"/>
+    <GlyphID id="110" name="bamum92181"/>
+    <GlyphID id="111" name="bamum92182"/>
+    <GlyphID id="112" name="bamum92183"/>
+    <GlyphID id="113" name="bamum92184"/>
+    <GlyphID id="114" name="bamum92185"/>
+    <GlyphID id="115" name="bamum92186"/>
+    <GlyphID id="116" name="bamum92187"/>
+    <GlyphID id="117" name="bamum92188"/>
+    <GlyphID id="118" name="bamum92189"/>
+    <GlyphID id="119" name="bamum92190"/>
+    <GlyphID id="120" name="bamum92191"/>
+    <GlyphID id="121" name="bamum92192"/>
+    <GlyphID id="122" name="bamum92193"/>
+    <GlyphID id="123" name="bamum92194"/>
+    <GlyphID id="124" name="bamum92195"/>
+    <GlyphID id="125" name="bamum92196"/>
+    <GlyphID id="126" name="bamum92197"/>
+    <GlyphID id="127" name="bamum92198"/>
+    <GlyphID id="128" name="bamum92199"/>
+    <GlyphID id="129" name="bamum92200"/>
+    <GlyphID id="130" name="bamum92201"/>
+    <GlyphID id="131" name="bamum92202"/>
+    <GlyphID id="132" name="bamum92203"/>
+    <GlyphID id="133" name="bamum92204"/>
+    <GlyphID id="134" name="bamum92205"/>
+    <GlyphID id="135" name="bamum92206"/>
+    <GlyphID id="136" name="bamum92207"/>
+    <GlyphID id="137" name="bamum92208"/>
+    <GlyphID id="138" name="bamum92209"/>
+    <GlyphID id="139" name="bamum92210"/>
+    <GlyphID id="140" name="bamum92211"/>
+    <GlyphID id="141" name="bamum92212"/>
+    <GlyphID id="142" name="bamum92213"/>
+    <GlyphID id="143" name="bamum92214"/>
+    <GlyphID id="144" name="bamum92215"/>
+    <GlyphID id="145" name="bamum92216"/>
+    <GlyphID id="146" name="bamum92217"/>
+    <GlyphID id="147" name="bamum92218"/>
+    <GlyphID id="148" name="bamum92219"/>
+    <GlyphID id="149" name="bamum92220"/>
+    <GlyphID id="150" name="bamum92221"/>
+    <GlyphID id="151" name="bamum92222"/>
+    <GlyphID id="152" name="bamum92223"/>
+    <GlyphID id="153" name="bamum92224"/>
+    <GlyphID id="154" name="bamum92225"/>
+    <GlyphID id="155" name="bamum92226"/>
+    <GlyphID id="156" name="bamum92227"/>
+    <GlyphID id="157" name="bamum92228"/>
+    <GlyphID id="158" name="bamum92229"/>
+    <GlyphID id="159" name="bamum92230"/>
+    <GlyphID id="160" name="bamum92231"/>
+    <GlyphID id="161" name="bamum92232"/>
+    <GlyphID id="162" name="bamum92233"/>
+    <GlyphID id="163" name="bamum92234"/>
+    <GlyphID id="164" name="bamum92235"/>
+    <GlyphID id="165" name="bamum92236"/>
+    <GlyphID id="166" name="bamum92237"/>
+    <GlyphID id="167" name="bamum92238"/>
+    <GlyphID id="168" name="bamum92239"/>
+    <GlyphID id="169" name="bamum92240"/>
+    <GlyphID id="170" name="bamum92241"/>
+    <GlyphID id="171" name="bamum92242"/>
+    <GlyphID id="172" name="bamum92243"/>
+    <GlyphID id="173" name="bamum92244"/>
+    <GlyphID id="174" name="bamum92245"/>
+    <GlyphID id="175" name="bamum92246"/>
+    <GlyphID id="176" name="bamum92247"/>
+    <GlyphID id="177" name="bamum92248"/>
+    <GlyphID id="178" name="bamum92249"/>
+    <GlyphID id="179" name="bamum92250"/>
+    <GlyphID id="180" name="bamum92251"/>
+    <GlyphID id="181" name="bamum92252"/>
+    <GlyphID id="182" name="bamum92253"/>
+    <GlyphID id="183" name="bamum92254"/>
+    <GlyphID id="184" name="bamum92255"/>
+    <GlyphID id="185" name="bamum92256"/>
+    <GlyphID id="186" name="bamum92257"/>
+    <GlyphID id="187" name="bamum92258"/>
+    <GlyphID id="188" name="bamum92259"/>
+    <GlyphID id="189" name="bamum92260"/>
+    <GlyphID id="190" name="bamum92261"/>
+    <GlyphID id="191" name="bamum92262"/>
+    <GlyphID id="192" name="bamum92263"/>
+    <GlyphID id="193" name="bamum92264"/>
+    <GlyphID id="194" name="bamum92265"/>
+    <GlyphID id="195" name="bamum92266"/>
+    <GlyphID id="196" name="bamum92267"/>
+    <GlyphID id="197" name="bamum92268"/>
+    <GlyphID id="198" name="bamum92269"/>
+    <GlyphID id="199" name="bamum92270"/>
+    <GlyphID id="200" name="bamum92271"/>
+    <GlyphID id="201" name="bamum92272"/>
+    <GlyphID id="202" name="bamum92273"/>
+    <GlyphID id="203" name="bamum92274"/>
+    <GlyphID id="204" name="bamum92275"/>
+    <GlyphID id="205" name="bamum92276"/>
+    <GlyphID id="206" name="bamum92277"/>
+    <GlyphID id="207" name="bamum92278"/>
+    <GlyphID id="208" name="bamum92279"/>
+    <GlyphID id="209" name="bamum92280"/>
+    <GlyphID id="210" name="bamum92281"/>
+    <GlyphID id="211" name="bamum92282"/>
+    <GlyphID id="212" name="bamum92283"/>
+    <GlyphID id="213" name="bamum92284"/>
+    <GlyphID id="214" name="bamum92285"/>
+    <GlyphID id="215" name="bamum92286"/>
+    <GlyphID id="216" name="bamum92287"/>
+    <GlyphID id="217" name="bamum92288"/>
+    <GlyphID id="218" name="bamum92289"/>
+    <GlyphID id="219" name="bamum92290"/>
+    <GlyphID id="220" name="bamum92291"/>
+    <GlyphID id="221" name="bamum92292"/>
+    <GlyphID id="222" name="bamum92293"/>
+    <GlyphID id="223" name="bamum92294"/>
+    <GlyphID id="224" name="bamum92295"/>
+    <GlyphID id="225" name="bamum92296"/>
+    <GlyphID id="226" name="bamum92297"/>
+    <GlyphID id="227" name="bamum92298"/>
+    <GlyphID id="228" name="bamum92299"/>
+    <GlyphID id="229" name="bamum92300"/>
+    <GlyphID id="230" name="bamum92301"/>
+    <GlyphID id="231" name="bamum92302"/>
+    <GlyphID id="232" name="bamum92303"/>
+    <GlyphID id="233" name="bamum92304"/>
+    <GlyphID id="234" name="bamum92305"/>
+    <GlyphID id="235" name="bamum92306"/>
+    <GlyphID id="236" name="bamum92307"/>
+    <GlyphID id="237" name="bamum92308"/>
+    <GlyphID id="238" name="bamum92309"/>
+    <GlyphID id="239" name="bamum92310"/>
+    <GlyphID id="240" name="bamum92311"/>
+    <GlyphID id="241" name="bamum92312"/>
+    <GlyphID id="242" name="bamum92313"/>
+    <GlyphID id="243" name="bamum92314"/>
+    <GlyphID id="244" name="bamum92315"/>
+    <GlyphID id="245" name="bamum92316"/>
+    <GlyphID id="246" name="bamum92317"/>
+    <GlyphID id="247" name="bamum92318"/>
+    <GlyphID id="248" name="bamum92319"/>
+    <GlyphID id="249" name="bamum92320"/>
+    <GlyphID id="250" name="bamum92321"/>
+    <GlyphID id="251" name="bamum92322"/>
+    <GlyphID id="252" name="bamum92323"/>
+    <GlyphID id="253" name="bamum92324"/>
+    <GlyphID id="254" name="bamum92325"/>
+    <GlyphID id="255" name="bamum92326"/>
+    <GlyphID id="256" name="bamum92327"/>
+    <GlyphID id="257" name="bamum92328"/>
+    <GlyphID id="258" name="bamum92329"/>
+    <GlyphID id="259" name="bamum92330"/>
+    <GlyphID id="260" name="bamum92331"/>
+    <GlyphID id="261" name="bamum92332"/>
+    <GlyphID id="262" name="bamum92333"/>
+    <GlyphID id="263" name="bamum92334"/>
+    <GlyphID id="264" name="bamum92335"/>
+    <GlyphID id="265" name="bamum92336"/>
+    <GlyphID id="266" name="bamum92337"/>
+    <GlyphID id="267" name="bamum92338"/>
+    <GlyphID id="268" name="bamum92339"/>
+    <GlyphID id="269" name="bamum92340"/>
+    <GlyphID id="270" name="bamum92341"/>
+    <GlyphID id="271" name="bamum92342"/>
+    <GlyphID id="272" name="bamum92343"/>
+    <GlyphID id="273" name="bamum92344"/>
+    <GlyphID id="274" name="bamum92345"/>
+    <GlyphID id="275" name="bamum92346"/>
+    <GlyphID id="276" name="bamum92347"/>
+    <GlyphID id="277" name="bamum92348"/>
+    <GlyphID id="278" name="bamum92349"/>
+    <GlyphID id="279" name="bamum92350"/>
+    <GlyphID id="280" name="bamum92351"/>
+    <GlyphID id="281" name="bamum92352"/>
+    <GlyphID id="282" name="bamum92353"/>
+    <GlyphID id="283" name="bamum92354"/>
+    <GlyphID id="284" name="bamum92355"/>
+    <GlyphID id="285" name="bamum92356"/>
+    <GlyphID id="286" name="bamum92357"/>
+    <GlyphID id="287" name="bamum92358"/>
+    <GlyphID id="288" name="bamum92359"/>
+    <GlyphID id="289" name="bamum92360"/>
+    <GlyphID id="290" name="bamum92361"/>
+    <GlyphID id="291" name="bamum92362"/>
+    <GlyphID id="292" name="bamum92363"/>
+    <GlyphID id="293" name="bamum92364"/>
+    <GlyphID id="294" name="bamum92365"/>
+    <GlyphID id="295" name="bamum92366"/>
+    <GlyphID id="296" name="bamum92367"/>
+    <GlyphID id="297" name="bamum92368"/>
+    <GlyphID id="298" name="bamum92369"/>
+    <GlyphID id="299" name="bamum92370"/>
+    <GlyphID id="300" name="bamum92371"/>
+    <GlyphID id="301" name="bamum92372"/>
+    <GlyphID id="302" name="bamum92373"/>
+    <GlyphID id="303" name="bamum92374"/>
+    <GlyphID id="304" name="bamum92375"/>
+    <GlyphID id="305" name="bamum92376"/>
+    <GlyphID id="306" name="bamum92377"/>
+    <GlyphID id="307" name="bamum92378"/>
+    <GlyphID id="308" name="bamum92379"/>
+    <GlyphID id="309" name="bamum92380"/>
+    <GlyphID id="310" name="bamum92381"/>
+    <GlyphID id="311" name="bamum92382"/>
+    <GlyphID id="312" name="bamum92383"/>
+    <GlyphID id="313" name="bamum92384"/>
+    <GlyphID id="314" name="bamum92385"/>
+    <GlyphID id="315" name="bamum92386"/>
+    <GlyphID id="316" name="bamum92387"/>
+    <GlyphID id="317" name="bamum92388"/>
+    <GlyphID id="318" name="bamum92389"/>
+    <GlyphID id="319" name="bamum92390"/>
+    <GlyphID id="320" name="bamum92391"/>
+    <GlyphID id="321" name="bamum92392"/>
+    <GlyphID id="322" name="bamum92393"/>
+    <GlyphID id="323" name="bamum92394"/>
+    <GlyphID id="324" name="bamum92395"/>
+    <GlyphID id="325" name="bamum92396"/>
+    <GlyphID id="326" name="bamum92397"/>
+    <GlyphID id="327" name="bamum92398"/>
+    <GlyphID id="328" name="bamum92399"/>
+    <GlyphID id="329" name="bamum92400"/>
+    <GlyphID id="330" name="bamum92401"/>
+    <GlyphID id="331" name="bamum92402"/>
+    <GlyphID id="332" name="bamum92403"/>
+    <GlyphID id="333" name="bamum92404"/>
+    <GlyphID id="334" name="bamum92405"/>
+    <GlyphID id="335" name="bamum92406"/>
+    <GlyphID id="336" name="bamum92407"/>
+    <GlyphID id="337" name="bamum92408"/>
+    <GlyphID id="338" name="bamum92409"/>
+    <GlyphID id="339" name="bamum92410"/>
+    <GlyphID id="340" name="bamum92411"/>
+    <GlyphID id="341" name="bamum92412"/>
+    <GlyphID id="342" name="bamum92413"/>
+    <GlyphID id="343" name="bamum92414"/>
+    <GlyphID id="344" name="bamum92415"/>
+    <GlyphID id="345" name="bamum92416"/>
+    <GlyphID id="346" name="bamum92417"/>
+    <GlyphID id="347" name="bamum92418"/>
+    <GlyphID id="348" name="bamum92419"/>
+    <GlyphID id="349" name="bamum92420"/>
+    <GlyphID id="350" name="bamum92421"/>
+    <GlyphID id="351" name="bamum92422"/>
+    <GlyphID id="352" name="bamum92423"/>
+    <GlyphID id="353" name="bamum92424"/>
+    <GlyphID id="354" name="bamum92425"/>
+    <GlyphID id="355" name="bamum92426"/>
+    <GlyphID id="356" name="bamum92427"/>
+    <GlyphID id="357" name="bamum92428"/>
+    <GlyphID id="358" name="bamum92429"/>
+    <GlyphID id="359" name="bamum92430"/>
+    <GlyphID id="360" name="bamum92431"/>
+    <GlyphID id="361" name="bamum92432"/>
+    <GlyphID id="362" name="bamum92433"/>
+    <GlyphID id="363" name="bamum92434"/>
+    <GlyphID id="364" name="bamum92435"/>
+    <GlyphID id="365" name="bamum92436"/>
+    <GlyphID id="366" name="bamum92437"/>
+    <GlyphID id="367" name="bamum92438"/>
+    <GlyphID id="368" name="bamum92439"/>
+    <GlyphID id="369" name="bamum92440"/>
+    <GlyphID id="370" name="bamum92441"/>
+    <GlyphID id="371" name="bamum92442"/>
+    <GlyphID id="372" name="bamum92443"/>
+    <GlyphID id="373" name="bamum92444"/>
+    <GlyphID id="374" name="bamum92445"/>
+    <GlyphID id="375" name="bamum92446"/>
+    <GlyphID id="376" name="bamum92447"/>
+    <GlyphID id="377" name="bamum92448"/>
+    <GlyphID id="378" name="bamum92449"/>
+    <GlyphID id="379" name="bamum92450"/>
+    <GlyphID id="380" name="bamum92451"/>
+    <GlyphID id="381" name="bamum92452"/>
+    <GlyphID id="382" name="bamum92453"/>
+    <GlyphID id="383" name="bamum92454"/>
+    <GlyphID id="384" name="bamum92455"/>
+    <GlyphID id="385" name="bamum92456"/>
+    <GlyphID id="386" name="bamum92457"/>
+    <GlyphID id="387" name="bamum92458"/>
+    <GlyphID id="388" name="bamum92459"/>
+    <GlyphID id="389" name="bamum92460"/>
+    <GlyphID id="390" name="bamum92461"/>
+    <GlyphID id="391" name="bamum92462"/>
+    <GlyphID id="392" name="bamum92463"/>
+    <GlyphID id="393" name="bamum92464"/>
+    <GlyphID id="394" name="bamum92465"/>
+    <GlyphID id="395" name="bamum92466"/>
+    <GlyphID id="396" name="bamum92467"/>
+    <GlyphID id="397" name="bamum92468"/>
+    <GlyphID id="398" name="bamum92469"/>
+    <GlyphID id="399" name="bamum92470"/>
+    <GlyphID id="400" name="bamum92471"/>
+    <GlyphID id="401" name="bamum92472"/>
+    <GlyphID id="402" name="bamum92473"/>
+    <GlyphID id="403" name="bamum92474"/>
+    <GlyphID id="404" name="bamum92475"/>
+    <GlyphID id="405" name="bamum92476"/>
+    <GlyphID id="406" name="bamum92477"/>
+    <GlyphID id="407" name="bamum92478"/>
+    <GlyphID id="408" name="bamum92479"/>
+    <GlyphID id="409" name="bamum92480"/>
+    <GlyphID id="410" name="bamum92481"/>
+    <GlyphID id="411" name="bamum92482"/>
+    <GlyphID id="412" name="bamum92483"/>
+    <GlyphID id="413" name="bamum92484"/>
+    <GlyphID id="414" name="bamum92485"/>
+    <GlyphID id="415" name="bamum92486"/>
+    <GlyphID id="416" name="bamum92487"/>
+    <GlyphID id="417" name="bamum92488"/>
+    <GlyphID id="418" name="bamum92489"/>
+    <GlyphID id="419" name="bamum92490"/>
+    <GlyphID id="420" name="bamum92491"/>
+    <GlyphID id="421" name="bamum92492"/>
+    <GlyphID id="422" name="bamum92493"/>
+    <GlyphID id="423" name="bamum92494"/>
+    <GlyphID id="424" name="bamum92495"/>
+    <GlyphID id="425" name="bamum92496"/>
+    <GlyphID id="426" name="bamum92497"/>
+    <GlyphID id="427" name="bamum92498"/>
+    <GlyphID id="428" name="bamum92499"/>
+    <GlyphID id="429" name="bamum92500"/>
+    <GlyphID id="430" name="bamum92501"/>
+    <GlyphID id="431" name="bamum92502"/>
+    <GlyphID id="432" name="bamum92503"/>
+    <GlyphID id="433" name="bamum92504"/>
+    <GlyphID id="434" name="bamum92505"/>
+    <GlyphID id="435" name="bamum92506"/>
+    <GlyphID id="436" name="bamum92507"/>
+    <GlyphID id="437" name="bamum92508"/>
+    <GlyphID id="438" name="bamum92509"/>
+    <GlyphID id="439" name="bamum92510"/>
+    <GlyphID id="440" name="bamum92511"/>
+    <GlyphID id="441" name="bamum92512"/>
+    <GlyphID id="442" name="bamum92513"/>
+    <GlyphID id="443" name="bamum92514"/>
+    <GlyphID id="444" name="bamum92515"/>
+    <GlyphID id="445" name="bamum92516"/>
+    <GlyphID id="446" name="bamum92517"/>
+    <GlyphID id="447" name="bamum92518"/>
+    <GlyphID id="448" name="bamum92519"/>
+    <GlyphID id="449" name="bamum92520"/>
+    <GlyphID id="450" name="bamum92521"/>
+    <GlyphID id="451" name="bamum92522"/>
+    <GlyphID id="452" name="bamum92523"/>
+    <GlyphID id="453" name="bamum92524"/>
+    <GlyphID id="454" name="bamum92525"/>
+    <GlyphID id="455" name="bamum92526"/>
+    <GlyphID id="456" name="bamum92527"/>
+    <GlyphID id="457" name="bamum92528"/>
+    <GlyphID id="458" name="bamum92529"/>
+    <GlyphID id="459" name="bamum92530"/>
+    <GlyphID id="460" name="bamum92531"/>
+    <GlyphID id="461" name="bamum92532"/>
+    <GlyphID id="462" name="bamum92533"/>
+    <GlyphID id="463" name="bamum92534"/>
+    <GlyphID id="464" name="bamum92535"/>
+    <GlyphID id="465" name="bamum92536"/>
+    <GlyphID id="466" name="bamum92537"/>
+    <GlyphID id="467" name="bamum92538"/>
+    <GlyphID id="468" name="bamum92539"/>
+    <GlyphID id="469" name="bamum92540"/>
+    <GlyphID id="470" name="bamum92541"/>
+    <GlyphID id="471" name="bamum92542"/>
+    <GlyphID id="472" name="bamum92543"/>
+    <GlyphID id="473" name="bamum92544"/>
+    <GlyphID id="474" name="bamum92545"/>
+    <GlyphID id="475" name="bamum92546"/>
+    <GlyphID id="476" name="bamum92547"/>
+    <GlyphID id="477" name="bamum92548"/>
+    <GlyphID id="478" name="bamum92549"/>
+    <GlyphID id="479" name="bamum92550"/>
+    <GlyphID id="480" name="bamum92551"/>
+    <GlyphID id="481" name="bamum92552"/>
+    <GlyphID id="482" name="bamum92553"/>
+    <GlyphID id="483" name="bamum92554"/>
+    <GlyphID id="484" name="bamum92555"/>
+    <GlyphID id="485" name="bamum92556"/>
+    <GlyphID id="486" name="bamum92557"/>
+    <GlyphID id="487" name="bamum92558"/>
+    <GlyphID id="488" name="bamum92559"/>
+    <GlyphID id="489" name="bamum92560"/>
+    <GlyphID id="490" name="bamum92561"/>
+    <GlyphID id="491" name="bamum92562"/>
+    <GlyphID id="492" name="bamum92563"/>
+    <GlyphID id="493" name="bamum92564"/>
+    <GlyphID id="494" name="bamum92565"/>
+    <GlyphID id="495" name="bamum92566"/>
+    <GlyphID id="496" name="bamum92567"/>
+    <GlyphID id="497" name="bamum92568"/>
+    <GlyphID id="498" name="bamum92569"/>
+    <GlyphID id="499" name="bamum92570"/>
+    <GlyphID id="500" name="bamum92571"/>
+    <GlyphID id="501" name="bamum92572"/>
+    <GlyphID id="502" name="bamum92573"/>
+    <GlyphID id="503" name="bamum92574"/>
+    <GlyphID id="504" name="bamum92575"/>
+    <GlyphID id="505" name="bamum92576"/>
+    <GlyphID id="506" name="bamum92577"/>
+    <GlyphID id="507" name="bamum92578"/>
+    <GlyphID id="508" name="bamum92579"/>
+    <GlyphID id="509" name="bamum92580"/>
+    <GlyphID id="510" name="bamum92581"/>
+    <GlyphID id="511" name="bamum92582"/>
+    <GlyphID id="512" name="bamum92583"/>
+    <GlyphID id="513" name="bamum92584"/>
+    <GlyphID id="514" name="bamum92585"/>
+    <GlyphID id="515" name="bamum92586"/>
+    <GlyphID id="516" name="bamum92587"/>
+    <GlyphID id="517" name="bamum92588"/>
+    <GlyphID id="518" name="bamum92589"/>
+    <GlyphID id="519" name="bamum92590"/>
+    <GlyphID id="520" name="bamum92591"/>
+    <GlyphID id="521" name="bamum92592"/>
+    <GlyphID id="522" name="bamum92593"/>
+    <GlyphID id="523" name="bamum92594"/>
+    <GlyphID id="524" name="bamum92595"/>
+    <GlyphID id="525" name="bamum92596"/>
+    <GlyphID id="526" name="bamum92597"/>
+    <GlyphID id="527" name="bamum92598"/>
+    <GlyphID id="528" name="bamum92599"/>
+    <GlyphID id="529" name="bamum92600"/>
+    <GlyphID id="530" name="bamum92601"/>
+    <GlyphID id="531" name="bamum92602"/>
+    <GlyphID id="532" name="bamum92603"/>
+    <GlyphID id="533" name="bamum92604"/>
+    <GlyphID id="534" name="bamum92605"/>
+    <GlyphID id="535" name="bamum92606"/>
+    <GlyphID id="536" name="bamum92607"/>
+    <GlyphID id="537" name="bamum92608"/>
+    <GlyphID id="538" name="bamum92609"/>
+    <GlyphID id="539" name="bamum92610"/>
+    <GlyphID id="540" name="bamum92611"/>
+    <GlyphID id="541" name="bamum92612"/>
+    <GlyphID id="542" name="bamum92613"/>
+    <GlyphID id="543" name="bamum92614"/>
+    <GlyphID id="544" name="bamum92615"/>
+    <GlyphID id="545" name="bamum92616"/>
+    <GlyphID id="546" name="bamum92617"/>
+    <GlyphID id="547" name="bamum92618"/>
+    <GlyphID id="548" name="bamum92619"/>
+    <GlyphID id="549" name="bamum92620"/>
+    <GlyphID id="550" name="bamum92621"/>
+    <GlyphID id="551" name="bamum92622"/>
+    <GlyphID id="552" name="bamum92623"/>
+    <GlyphID id="553" name="bamum92624"/>
+    <GlyphID id="554" name="bamum92625"/>
+    <GlyphID id="555" name="bamum92626"/>
+    <GlyphID id="556" name="bamum92627"/>
+    <GlyphID id="557" name="bamum92628"/>
+    <GlyphID id="558" name="bamum92629"/>
+    <GlyphID id="559" name="bamum92630"/>
+    <GlyphID id="560" name="bamum92631"/>
+    <GlyphID id="561" name="bamum92632"/>
+    <GlyphID id="562" name="bamum92633"/>
+    <GlyphID id="563" name="bamum92634"/>
+    <GlyphID id="564" name="bamum92635"/>
+    <GlyphID id="565" name="bamum92636"/>
+    <GlyphID id="566" name="bamum92637"/>
+    <GlyphID id="567" name="bamum92638"/>
+    <GlyphID id="568" name="bamum92639"/>
+    <GlyphID id="569" name="bamum92640"/>
+    <GlyphID id="570" name="bamum92641"/>
+    <GlyphID id="571" name="bamum92642"/>
+    <GlyphID id="572" name="bamum92643"/>
+    <GlyphID id="573" name="bamum92644"/>
+    <GlyphID id="574" name="bamum92645"/>
+    <GlyphID id="575" name="bamum92646"/>
+    <GlyphID id="576" name="bamum92647"/>
+    <GlyphID id="577" name="bamum92648"/>
+    <GlyphID id="578" name="bamum92649"/>
+    <GlyphID id="579" name="bamum92650"/>
+    <GlyphID id="580" name="bamum92651"/>
+    <GlyphID id="581" name="bamum92652"/>
+    <GlyphID id="582" name="bamum92653"/>
+    <GlyphID id="583" name="bamum92654"/>
+    <GlyphID id="584" name="bamum92655"/>
+    <GlyphID id="585" name="bamum92656"/>
+    <GlyphID id="586" name="bamum92657"/>
+    <GlyphID id="587" name="bamum92658"/>
+    <GlyphID id="588" name="bamum92659"/>
+    <GlyphID id="589" name="bamum92660"/>
+    <GlyphID id="590" name="bamum92661"/>
+    <GlyphID id="591" name="bamum92662"/>
+    <GlyphID id="592" name="bamum92663"/>
+    <GlyphID id="593" name="bamum92664"/>
+    <GlyphID id="594" name="bamum92665"/>
+    <GlyphID id="595" name="bamum92666"/>
+    <GlyphID id="596" name="bamum92667"/>
+    <GlyphID id="597" name="bamum92668"/>
+    <GlyphID id="598" name="bamum92669"/>
+    <GlyphID id="599" name="bamum92670"/>
+    <GlyphID id="600" name="bamum92671"/>
+    <GlyphID id="601" name="bamum92672"/>
+    <GlyphID id="602" name="bamum92673"/>
+    <GlyphID id="603" name="bamum92674"/>
+    <GlyphID id="604" name="bamum92675"/>
+    <GlyphID id="605" name="bamum92676"/>
+    <GlyphID id="606" name="bamum92677"/>
+    <GlyphID id="607" name="bamum92678"/>
+    <GlyphID id="608" name="bamum92679"/>
+    <GlyphID id="609" name="bamum92680"/>
+    <GlyphID id="610" name="bamum92681"/>
+    <GlyphID id="611" name="bamum92682"/>
+    <GlyphID id="612" name="bamum92683"/>
+    <GlyphID id="613" name="bamum92684"/>
+    <GlyphID id="614" name="bamum92685"/>
+    <GlyphID id="615" name="bamum92686"/>
+    <GlyphID id="616" name="bamum92687"/>
+    <GlyphID id="617" name="bamum92688"/>
+    <GlyphID id="618" name="bamum92689"/>
+    <GlyphID id="619" name="bamum92690"/>
+    <GlyphID id="620" name="bamum92691"/>
+    <GlyphID id="621" name="bamum92692"/>
+    <GlyphID id="622" name="bamum92693"/>
+    <GlyphID id="623" name="bamum92694"/>
+    <GlyphID id="624" name="bamum92695"/>
+    <GlyphID id="625" name="bamum92696"/>
+    <GlyphID id="626" name="bamum92697"/>
+    <GlyphID id="627" name="bamum92698"/>
+    <GlyphID id="628" name="bamum92699"/>
+    <GlyphID id="629" name="bamum92700"/>
+    <GlyphID id="630" name="bamum92701"/>
+    <GlyphID id="631" name="bamum92702"/>
+    <GlyphID id="632" name="bamum92703"/>
+    <GlyphID id="633" name="bamum92704"/>
+    <GlyphID id="634" name="bamum92705"/>
+    <GlyphID id="635" name="bamum92706"/>
+    <GlyphID id="636" name="bamum92707"/>
+    <GlyphID id="637" name="bamum92708"/>
+    <GlyphID id="638" name="bamum92709"/>
+    <GlyphID id="639" name="bamum92710"/>
+    <GlyphID id="640" name="bamum92711"/>
+    <GlyphID id="641" name="bamum92712"/>
+    <GlyphID id="642" name="bamum92713"/>
+    <GlyphID id="643" name="bamum92714"/>
+    <GlyphID id="644" name="bamum92715"/>
+    <GlyphID id="645" name="bamum92716"/>
+    <GlyphID id="646" name="bamum92717"/>
+    <GlyphID id="647" name="bamum92718"/>
+    <GlyphID id="648" name="bamum92719"/>
+    <GlyphID id="649" name="bamum92720"/>
+    <GlyphID id="650" name="bamum92721"/>
+    <GlyphID id="651" name="bamum92722"/>
+    <GlyphID id="652" name="bamum92723"/>
+    <GlyphID id="653" name="bamum92724"/>
+    <GlyphID id="654" name="bamum92725"/>
+    <GlyphID id="655" name="bamum92726"/>
+    <GlyphID id="656" name="bamum92727"/>
+    <GlyphID id="657" name="bamum92728"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0xa6a0" name="bamum42656"/><!-- BAMUM LETTER A -->
+      <map code="0xa6a1" name="bamum42657"/><!-- BAMUM LETTER KA -->
+      <map code="0xa6a2" name="bamum42658"/><!-- BAMUM LETTER U -->
+      <map code="0xa6a3" name="bamum42659"/><!-- BAMUM LETTER KU -->
+      <map code="0xa6a4" name="bamum42660"/><!-- BAMUM LETTER EE -->
+      <map code="0xa6a5" name="bamum42661"/><!-- BAMUM LETTER REE -->
+      <map code="0xa6a6" name="bamum42662"/><!-- BAMUM LETTER TAE -->
+      <map code="0xa6a7" name="bamum42663"/><!-- BAMUM LETTER O -->
+      <map code="0xa6a8" name="bamum42664"/><!-- BAMUM LETTER NYI -->
+      <map code="0xa6a9" name="bamum42665"/><!-- BAMUM LETTER I -->
+      <map code="0xa6aa" name="bamum42666"/><!-- BAMUM LETTER LA -->
+      <map code="0xa6ab" name="bamum42667"/><!-- BAMUM LETTER PA -->
+      <map code="0xa6ac" name="bamum42668"/><!-- BAMUM LETTER RII -->
+      <map code="0xa6ad" name="bamum42669"/><!-- BAMUM LETTER RIEE -->
+      <map code="0xa6ae" name="bamum42670"/><!-- BAMUM LETTER LEEEE -->
+      <map code="0xa6af" name="bamum42671"/><!-- BAMUM LETTER MEEEE -->
+      <map code="0xa6b0" name="bamum42672"/><!-- BAMUM LETTER TAA -->
+      <map code="0xa6b1" name="bamum42673"/><!-- BAMUM LETTER NDAA -->
+      <map code="0xa6b2" name="bamum42674"/><!-- BAMUM LETTER NJAEM -->
+      <map code="0xa6b3" name="bamum42675"/><!-- BAMUM LETTER M -->
+      <map code="0xa6b4" name="bamum42676"/><!-- BAMUM LETTER SUU -->
+      <map code="0xa6b5" name="bamum42677"/><!-- BAMUM LETTER MU -->
+      <map code="0xa6b6" name="bamum42678"/><!-- BAMUM LETTER SHII -->
+      <map code="0xa6b7" name="bamum42679"/><!-- BAMUM LETTER SI -->
+      <map code="0xa6b8" name="bamum42680"/><!-- BAMUM LETTER SHEUX -->
+      <map code="0xa6b9" name="bamum42681"/><!-- BAMUM LETTER SEUX -->
+      <map code="0xa6ba" name="bamum42682"/><!-- BAMUM LETTER KYEE -->
+      <map code="0xa6bb" name="bamum42683"/><!-- BAMUM LETTER KET -->
+      <map code="0xa6bc" name="bamum42684"/><!-- BAMUM LETTER NUAE -->
+      <map code="0xa6bd" name="bamum42685"/><!-- BAMUM LETTER NU -->
+      <map code="0xa6be" name="bamum42686"/><!-- BAMUM LETTER NJUAE -->
+      <map code="0xa6bf" name="bamum42687"/><!-- BAMUM LETTER YOQ -->
+      <map code="0xa6c0" name="bamum42688"/><!-- BAMUM LETTER SHU -->
+      <map code="0xa6c1" name="bamum42689"/><!-- BAMUM LETTER YUQ -->
+      <map code="0xa6c2" name="bamum42690"/><!-- BAMUM LETTER YA -->
+      <map code="0xa6c3" name="bamum42691"/><!-- BAMUM LETTER NSHA -->
+      <map code="0xa6c4" name="bamum42692"/><!-- BAMUM LETTER KEUX -->
+      <map code="0xa6c5" name="bamum42693"/><!-- BAMUM LETTER PEUX -->
+      <map code="0xa6c6" name="bamum42694"/><!-- BAMUM LETTER NJEE -->
+      <map code="0xa6c7" name="bamum42695"/><!-- BAMUM LETTER NTEE -->
+      <map code="0xa6c8" name="bamum42696"/><!-- BAMUM LETTER PUE -->
+      <map code="0xa6c9" name="bamum42697"/><!-- BAMUM LETTER WUE -->
+      <map code="0xa6ca" name="bamum42698"/><!-- BAMUM LETTER PEE -->
+      <map code="0xa6cb" name="bamum42699"/><!-- BAMUM LETTER FEE -->
+      <map code="0xa6cc" name="bamum42700"/><!-- BAMUM LETTER RU -->
+      <map code="0xa6cd" name="bamum42701"/><!-- BAMUM LETTER LU -->
+      <map code="0xa6ce" name="bamum42702"/><!-- BAMUM LETTER MI -->
+      <map code="0xa6cf" name="bamum42703"/><!-- BAMUM LETTER NI -->
+      <map code="0xa6d0" name="bamum42704"/><!-- BAMUM LETTER REUX -->
+      <map code="0xa6d1" name="bamum42705"/><!-- BAMUM LETTER RAE -->
+      <map code="0xa6d2" name="bamum42706"/><!-- BAMUM LETTER KEN -->
+      <map code="0xa6d3" name="bamum42707"/><!-- BAMUM LETTER NGKWAEN -->
+      <map code="0xa6d4" name="bamum42708"/><!-- BAMUM LETTER NGGA -->
+      <map code="0xa6d5" name="bamum42709"/><!-- BAMUM LETTER NGA -->
+      <map code="0xa6d6" name="bamum42710"/><!-- BAMUM LETTER SHO -->
+      <map code="0xa6d7" name="bamum42711"/><!-- BAMUM LETTER PUAE -->
+      <map code="0xa6d8" name="bamum42712"/><!-- BAMUM LETTER FU -->
+      <map code="0xa6d9" name="bamum42713"/><!-- BAMUM LETTER FOM -->
+      <map code="0xa6da" name="bamum42714"/><!-- BAMUM LETTER WA -->
+      <map code="0xa6db" name="bamum42715"/><!-- BAMUM LETTER NA -->
+      <map code="0xa6dc" name="bamum42716"/><!-- BAMUM LETTER LI -->
+      <map code="0xa6dd" name="bamum42717"/><!-- BAMUM LETTER PI -->
+      <map code="0xa6de" name="bamum42718"/><!-- BAMUM LETTER LOQ -->
+      <map code="0xa6df" name="bamum42719"/><!-- BAMUM LETTER KO -->
+      <map code="0xa6e0" name="bamum42720"/><!-- BAMUM LETTER MBEN -->
+      <map code="0xa6e1" name="bamum42721"/><!-- BAMUM LETTER REN -->
+      <map code="0xa6e2" name="bamum42722"/><!-- BAMUM LETTER MEN -->
+      <map code="0xa6e3" name="bamum42723"/><!-- BAMUM LETTER MA -->
+      <map code="0xa6e4" name="bamum42724"/><!-- BAMUM LETTER TI -->
+      <map code="0xa6e5" name="bamum42725"/><!-- BAMUM LETTER KI -->
+      <map code="0xa6e6" name="bamum42726"/><!-- BAMUM LETTER MO -->
+      <map code="0xa6e7" name="bamum42727"/><!-- BAMUM LETTER MBAA -->
+      <map code="0xa6e8" name="bamum42728"/><!-- BAMUM LETTER TET -->
+      <map code="0xa6e9" name="bamum42729"/><!-- BAMUM LETTER KPA -->
+      <map code="0xa6ea" name="bamum42730"/><!-- BAMUM LETTER TEN -->
+      <map code="0xa6eb" name="bamum42731"/><!-- BAMUM LETTER NTUU -->
+      <map code="0xa6ec" name="bamum42732"/><!-- BAMUM LETTER SAMBA -->
+      <map code="0xa6ed" name="bamum42733"/><!-- BAMUM LETTER FAAMAE -->
+      <map code="0xa6ee" name="bamum42734"/><!-- BAMUM LETTER KOVUU -->
+      <map code="0xa6ef" name="bamum42735"/><!-- BAMUM LETTER KOGHOM -->
+      <map code="0xa6f0" name="bamum42736"/><!-- BAMUM COMBINING MARK KOQNDON -->
+      <map code="0xa6f1" name="bamum42737"/><!-- BAMUM COMBINING MARK TUKWENTIS -->
+      <map code="0xa6f2" name="bamum42738"/><!-- BAMUM NJAEMLI -->
+      <map code="0xa6f3" name="bamum42739"/><!-- BAMUM FULL STOP -->
+      <map code="0xa6f4" name="bamum42740"/><!-- BAMUM COLON -->
+      <map code="0xa6f5" name="bamum42741"/><!-- BAMUM COMMA -->
+      <map code="0xa6f6" name="bamum42742"/><!-- BAMUM SEMICOLON -->
+      <map code="0xa6f7" name="bamum42743"/><!-- BAMUM QUESTION MARK -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0xa6a0" name="bamum42656"/><!-- BAMUM LETTER A -->
+      <map code="0xa6a1" name="bamum42657"/><!-- BAMUM LETTER KA -->
+      <map code="0xa6a2" name="bamum42658"/><!-- BAMUM LETTER U -->
+      <map code="0xa6a3" name="bamum42659"/><!-- BAMUM LETTER KU -->
+      <map code="0xa6a4" name="bamum42660"/><!-- BAMUM LETTER EE -->
+      <map code="0xa6a5" name="bamum42661"/><!-- BAMUM LETTER REE -->
+      <map code="0xa6a6" name="bamum42662"/><!-- BAMUM LETTER TAE -->
+      <map code="0xa6a7" name="bamum42663"/><!-- BAMUM LETTER O -->
+      <map code="0xa6a8" name="bamum42664"/><!-- BAMUM LETTER NYI -->
+      <map code="0xa6a9" name="bamum42665"/><!-- BAMUM LETTER I -->
+      <map code="0xa6aa" name="bamum42666"/><!-- BAMUM LETTER LA -->
+      <map code="0xa6ab" name="bamum42667"/><!-- BAMUM LETTER PA -->
+      <map code="0xa6ac" name="bamum42668"/><!-- BAMUM LETTER RII -->
+      <map code="0xa6ad" name="bamum42669"/><!-- BAMUM LETTER RIEE -->
+      <map code="0xa6ae" name="bamum42670"/><!-- BAMUM LETTER LEEEE -->
+      <map code="0xa6af" name="bamum42671"/><!-- BAMUM LETTER MEEEE -->
+      <map code="0xa6b0" name="bamum42672"/><!-- BAMUM LETTER TAA -->
+      <map code="0xa6b1" name="bamum42673"/><!-- BAMUM LETTER NDAA -->
+      <map code="0xa6b2" name="bamum42674"/><!-- BAMUM LETTER NJAEM -->
+      <map code="0xa6b3" name="bamum42675"/><!-- BAMUM LETTER M -->
+      <map code="0xa6b4" name="bamum42676"/><!-- BAMUM LETTER SUU -->
+      <map code="0xa6b5" name="bamum42677"/><!-- BAMUM LETTER MU -->
+      <map code="0xa6b6" name="bamum42678"/><!-- BAMUM LETTER SHII -->
+      <map code="0xa6b7" name="bamum42679"/><!-- BAMUM LETTER SI -->
+      <map code="0xa6b8" name="bamum42680"/><!-- BAMUM LETTER SHEUX -->
+      <map code="0xa6b9" name="bamum42681"/><!-- BAMUM LETTER SEUX -->
+      <map code="0xa6ba" name="bamum42682"/><!-- BAMUM LETTER KYEE -->
+      <map code="0xa6bb" name="bamum42683"/><!-- BAMUM LETTER KET -->
+      <map code="0xa6bc" name="bamum42684"/><!-- BAMUM LETTER NUAE -->
+      <map code="0xa6bd" name="bamum42685"/><!-- BAMUM LETTER NU -->
+      <map code="0xa6be" name="bamum42686"/><!-- BAMUM LETTER NJUAE -->
+      <map code="0xa6bf" name="bamum42687"/><!-- BAMUM LETTER YOQ -->
+      <map code="0xa6c0" name="bamum42688"/><!-- BAMUM LETTER SHU -->
+      <map code="0xa6c1" name="bamum42689"/><!-- BAMUM LETTER YUQ -->
+      <map code="0xa6c2" name="bamum42690"/><!-- BAMUM LETTER YA -->
+      <map code="0xa6c3" name="bamum42691"/><!-- BAMUM LETTER NSHA -->
+      <map code="0xa6c4" name="bamum42692"/><!-- BAMUM LETTER KEUX -->
+      <map code="0xa6c5" name="bamum42693"/><!-- BAMUM LETTER PEUX -->
+      <map code="0xa6c6" name="bamum42694"/><!-- BAMUM LETTER NJEE -->
+      <map code="0xa6c7" name="bamum42695"/><!-- BAMUM LETTER NTEE -->
+      <map code="0xa6c8" name="bamum42696"/><!-- BAMUM LETTER PUE -->
+      <map code="0xa6c9" name="bamum42697"/><!-- BAMUM LETTER WUE -->
+      <map code="0xa6ca" name="bamum42698"/><!-- BAMUM LETTER PEE -->
+      <map code="0xa6cb" name="bamum42699"/><!-- BAMUM LETTER FEE -->
+      <map code="0xa6cc" name="bamum42700"/><!-- BAMUM LETTER RU -->
+      <map code="0xa6cd" name="bamum42701"/><!-- BAMUM LETTER LU -->
+      <map code="0xa6ce" name="bamum42702"/><!-- BAMUM LETTER MI -->
+      <map code="0xa6cf" name="bamum42703"/><!-- BAMUM LETTER NI -->
+      <map code="0xa6d0" name="bamum42704"/><!-- BAMUM LETTER REUX -->
+      <map code="0xa6d1" name="bamum42705"/><!-- BAMUM LETTER RAE -->
+      <map code="0xa6d2" name="bamum42706"/><!-- BAMUM LETTER KEN -->
+      <map code="0xa6d3" name="bamum42707"/><!-- BAMUM LETTER NGKWAEN -->
+      <map code="0xa6d4" name="bamum42708"/><!-- BAMUM LETTER NGGA -->
+      <map code="0xa6d5" name="bamum42709"/><!-- BAMUM LETTER NGA -->
+      <map code="0xa6d6" name="bamum42710"/><!-- BAMUM LETTER SHO -->
+      <map code="0xa6d7" name="bamum42711"/><!-- BAMUM LETTER PUAE -->
+      <map code="0xa6d8" name="bamum42712"/><!-- BAMUM LETTER FU -->
+      <map code="0xa6d9" name="bamum42713"/><!-- BAMUM LETTER FOM -->
+      <map code="0xa6da" name="bamum42714"/><!-- BAMUM LETTER WA -->
+      <map code="0xa6db" name="bamum42715"/><!-- BAMUM LETTER NA -->
+      <map code="0xa6dc" name="bamum42716"/><!-- BAMUM LETTER LI -->
+      <map code="0xa6dd" name="bamum42717"/><!-- BAMUM LETTER PI -->
+      <map code="0xa6de" name="bamum42718"/><!-- BAMUM LETTER LOQ -->
+      <map code="0xa6df" name="bamum42719"/><!-- BAMUM LETTER KO -->
+      <map code="0xa6e0" name="bamum42720"/><!-- BAMUM LETTER MBEN -->
+      <map code="0xa6e1" name="bamum42721"/><!-- BAMUM LETTER REN -->
+      <map code="0xa6e2" name="bamum42722"/><!-- BAMUM LETTER MEN -->
+      <map code="0xa6e3" name="bamum42723"/><!-- BAMUM LETTER MA -->
+      <map code="0xa6e4" name="bamum42724"/><!-- BAMUM LETTER TI -->
+      <map code="0xa6e5" name="bamum42725"/><!-- BAMUM LETTER KI -->
+      <map code="0xa6e6" name="bamum42726"/><!-- BAMUM LETTER MO -->
+      <map code="0xa6e7" name="bamum42727"/><!-- BAMUM LETTER MBAA -->
+      <map code="0xa6e8" name="bamum42728"/><!-- BAMUM LETTER TET -->
+      <map code="0xa6e9" name="bamum42729"/><!-- BAMUM LETTER KPA -->
+      <map code="0xa6ea" name="bamum42730"/><!-- BAMUM LETTER TEN -->
+      <map code="0xa6eb" name="bamum42731"/><!-- BAMUM LETTER NTUU -->
+      <map code="0xa6ec" name="bamum42732"/><!-- BAMUM LETTER SAMBA -->
+      <map code="0xa6ed" name="bamum42733"/><!-- BAMUM LETTER FAAMAE -->
+      <map code="0xa6ee" name="bamum42734"/><!-- BAMUM LETTER KOVUU -->
+      <map code="0xa6ef" name="bamum42735"/><!-- BAMUM LETTER KOGHOM -->
+      <map code="0xa6f0" name="bamum42736"/><!-- BAMUM COMBINING MARK KOQNDON -->
+      <map code="0xa6f1" name="bamum42737"/><!-- BAMUM COMBINING MARK TUKWENTIS -->
+      <map code="0xa6f2" name="bamum42738"/><!-- BAMUM NJAEMLI -->
+      <map code="0xa6f3" name="bamum42739"/><!-- BAMUM FULL STOP -->
+      <map code="0xa6f4" name="bamum42740"/><!-- BAMUM COLON -->
+      <map code="0xa6f5" name="bamum42741"/><!-- BAMUM COMMA -->
+      <map code="0xa6f6" name="bamum42742"/><!-- BAMUM SEMICOLON -->
+      <map code="0xa6f7" name="bamum42743"/><!-- BAMUM QUESTION MARK -->
+    </cmap_format_4>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="40" language="0" nGroups="2">
+      <map code="0xa6a0" name="bamum42656"/><!-- BAMUM LETTER A -->
+      <map code="0xa6a1" name="bamum42657"/><!-- BAMUM LETTER KA -->
+      <map code="0xa6a2" name="bamum42658"/><!-- BAMUM LETTER U -->
+      <map code="0xa6a3" name="bamum42659"/><!-- BAMUM LETTER KU -->
+      <map code="0xa6a4" name="bamum42660"/><!-- BAMUM LETTER EE -->
+      <map code="0xa6a5" name="bamum42661"/><!-- BAMUM LETTER REE -->
+      <map code="0xa6a6" name="bamum42662"/><!-- BAMUM LETTER TAE -->
+      <map code="0xa6a7" name="bamum42663"/><!-- BAMUM LETTER O -->
+      <map code="0xa6a8" name="bamum42664"/><!-- BAMUM LETTER NYI -->
+      <map code="0xa6a9" name="bamum42665"/><!-- BAMUM LETTER I -->
+      <map code="0xa6aa" name="bamum42666"/><!-- BAMUM LETTER LA -->
+      <map code="0xa6ab" name="bamum42667"/><!-- BAMUM LETTER PA -->
+      <map code="0xa6ac" name="bamum42668"/><!-- BAMUM LETTER RII -->
+      <map code="0xa6ad" name="bamum42669"/><!-- BAMUM LETTER RIEE -->
+      <map code="0xa6ae" name="bamum42670"/><!-- BAMUM LETTER LEEEE -->
+      <map code="0xa6af" name="bamum42671"/><!-- BAMUM LETTER MEEEE -->
+      <map code="0xa6b0" name="bamum42672"/><!-- BAMUM LETTER TAA -->
+      <map code="0xa6b1" name="bamum42673"/><!-- BAMUM LETTER NDAA -->
+      <map code="0xa6b2" name="bamum42674"/><!-- BAMUM LETTER NJAEM -->
+      <map code="0xa6b3" name="bamum42675"/><!-- BAMUM LETTER M -->
+      <map code="0xa6b4" name="bamum42676"/><!-- BAMUM LETTER SUU -->
+      <map code="0xa6b5" name="bamum42677"/><!-- BAMUM LETTER MU -->
+      <map code="0xa6b6" name="bamum42678"/><!-- BAMUM LETTER SHII -->
+      <map code="0xa6b7" name="bamum42679"/><!-- BAMUM LETTER SI -->
+      <map code="0xa6b8" name="bamum42680"/><!-- BAMUM LETTER SHEUX -->
+      <map code="0xa6b9" name="bamum42681"/><!-- BAMUM LETTER SEUX -->
+      <map code="0xa6ba" name="bamum42682"/><!-- BAMUM LETTER KYEE -->
+      <map code="0xa6bb" name="bamum42683"/><!-- BAMUM LETTER KET -->
+      <map code="0xa6bc" name="bamum42684"/><!-- BAMUM LETTER NUAE -->
+      <map code="0xa6bd" name="bamum42685"/><!-- BAMUM LETTER NU -->
+      <map code="0xa6be" name="bamum42686"/><!-- BAMUM LETTER NJUAE -->
+      <map code="0xa6bf" name="bamum42687"/><!-- BAMUM LETTER YOQ -->
+      <map code="0xa6c0" name="bamum42688"/><!-- BAMUM LETTER SHU -->
+      <map code="0xa6c1" name="bamum42689"/><!-- BAMUM LETTER YUQ -->
+      <map code="0xa6c2" name="bamum42690"/><!-- BAMUM LETTER YA -->
+      <map code="0xa6c3" name="bamum42691"/><!-- BAMUM LETTER NSHA -->
+      <map code="0xa6c4" name="bamum42692"/><!-- BAMUM LETTER KEUX -->
+      <map code="0xa6c5" name="bamum42693"/><!-- BAMUM LETTER PEUX -->
+      <map code="0xa6c6" name="bamum42694"/><!-- BAMUM LETTER NJEE -->
+      <map code="0xa6c7" name="bamum42695"/><!-- BAMUM LETTER NTEE -->
+      <map code="0xa6c8" name="bamum42696"/><!-- BAMUM LETTER PUE -->
+      <map code="0xa6c9" name="bamum42697"/><!-- BAMUM LETTER WUE -->
+      <map code="0xa6ca" name="bamum42698"/><!-- BAMUM LETTER PEE -->
+      <map code="0xa6cb" name="bamum42699"/><!-- BAMUM LETTER FEE -->
+      <map code="0xa6cc" name="bamum42700"/><!-- BAMUM LETTER RU -->
+      <map code="0xa6cd" name="bamum42701"/><!-- BAMUM LETTER LU -->
+      <map code="0xa6ce" name="bamum42702"/><!-- BAMUM LETTER MI -->
+      <map code="0xa6cf" name="bamum42703"/><!-- BAMUM LETTER NI -->
+      <map code="0xa6d0" name="bamum42704"/><!-- BAMUM LETTER REUX -->
+      <map code="0xa6d1" name="bamum42705"/><!-- BAMUM LETTER RAE -->
+      <map code="0xa6d2" name="bamum42706"/><!-- BAMUM LETTER KEN -->
+      <map code="0xa6d3" name="bamum42707"/><!-- BAMUM LETTER NGKWAEN -->
+      <map code="0xa6d4" name="bamum42708"/><!-- BAMUM LETTER NGGA -->
+      <map code="0xa6d5" name="bamum42709"/><!-- BAMUM LETTER NGA -->
+      <map code="0xa6d6" name="bamum42710"/><!-- BAMUM LETTER SHO -->
+      <map code="0xa6d7" name="bamum42711"/><!-- BAMUM LETTER PUAE -->
+      <map code="0xa6d8" name="bamum42712"/><!-- BAMUM LETTER FU -->
+      <map code="0xa6d9" name="bamum42713"/><!-- BAMUM LETTER FOM -->
+      <map code="0xa6da" name="bamum42714"/><!-- BAMUM LETTER WA -->
+      <map code="0xa6db" name="bamum42715"/><!-- BAMUM LETTER NA -->
+      <map code="0xa6dc" name="bamum42716"/><!-- BAMUM LETTER LI -->
+      <map code="0xa6dd" name="bamum42717"/><!-- BAMUM LETTER PI -->
+      <map code="0xa6de" name="bamum42718"/><!-- BAMUM LETTER LOQ -->
+      <map code="0xa6df" name="bamum42719"/><!-- BAMUM LETTER KO -->
+      <map code="0xa6e0" name="bamum42720"/><!-- BAMUM LETTER MBEN -->
+      <map code="0xa6e1" name="bamum42721"/><!-- BAMUM LETTER REN -->
+      <map code="0xa6e2" name="bamum42722"/><!-- BAMUM LETTER MEN -->
+      <map code="0xa6e3" name="bamum42723"/><!-- BAMUM LETTER MA -->
+      <map code="0xa6e4" name="bamum42724"/><!-- BAMUM LETTER TI -->
+      <map code="0xa6e5" name="bamum42725"/><!-- BAMUM LETTER KI -->
+      <map code="0xa6e6" name="bamum42726"/><!-- BAMUM LETTER MO -->
+      <map code="0xa6e7" name="bamum42727"/><!-- BAMUM LETTER MBAA -->
+      <map code="0xa6e8" name="bamum42728"/><!-- BAMUM LETTER TET -->
+      <map code="0xa6e9" name="bamum42729"/><!-- BAMUM LETTER KPA -->
+      <map code="0xa6ea" name="bamum42730"/><!-- BAMUM LETTER TEN -->
+      <map code="0xa6eb" name="bamum42731"/><!-- BAMUM LETTER NTUU -->
+      <map code="0xa6ec" name="bamum42732"/><!-- BAMUM LETTER SAMBA -->
+      <map code="0xa6ed" name="bamum42733"/><!-- BAMUM LETTER FAAMAE -->
+      <map code="0xa6ee" name="bamum42734"/><!-- BAMUM LETTER KOVUU -->
+      <map code="0xa6ef" name="bamum42735"/><!-- BAMUM LETTER KOGHOM -->
+      <map code="0xa6f0" name="bamum42736"/><!-- BAMUM COMBINING MARK KOQNDON -->
+      <map code="0xa6f1" name="bamum42737"/><!-- BAMUM COMBINING MARK TUKWENTIS -->
+      <map code="0xa6f2" name="bamum42738"/><!-- BAMUM NJAEMLI -->
+      <map code="0xa6f3" name="bamum42739"/><!-- BAMUM FULL STOP -->
+      <map code="0xa6f4" name="bamum42740"/><!-- BAMUM COLON -->
+      <map code="0xa6f5" name="bamum42741"/><!-- BAMUM COMMA -->
+      <map code="0xa6f6" name="bamum42742"/><!-- BAMUM SEMICOLON -->
+      <map code="0xa6f7" name="bamum42743"/><!-- BAMUM QUESTION MARK -->
+      <map code="0x16800" name="bamum92160"/><!-- BAMUM LETTER PHASE-A NGKUE MFON -->
+      <map code="0x16801" name="bamum92161"/><!-- BAMUM LETTER PHASE-A GBIEE FON -->
+      <map code="0x16802" name="bamum92162"/><!-- BAMUM LETTER PHASE-A PON MFON PIPAEMGBIEE -->
+      <map code="0x16803" name="bamum92163"/><!-- BAMUM LETTER PHASE-A PON MFON PIPAEMBA -->
+      <map code="0x16804" name="bamum92164"/><!-- BAMUM LETTER PHASE-A NAA MFON -->
+      <map code="0x16805" name="bamum92165"/><!-- BAMUM LETTER PHASE-A SHUENSHUET -->
+      <map code="0x16806" name="bamum92166"/><!-- BAMUM LETTER PHASE-A TITA MFON -->
+      <map code="0x16807" name="bamum92167"/><!-- BAMUM LETTER PHASE-A NZA MFON -->
+      <map code="0x16808" name="bamum92168"/><!-- BAMUM LETTER PHASE-A SHINDA PA NJI -->
+      <map code="0x16809" name="bamum92169"/><!-- BAMUM LETTER PHASE-A PON PA NJI PIPAEMGBIEE -->
+      <map code="0x1680a" name="bamum92170"/><!-- BAMUM LETTER PHASE-A PON PA NJI PIPAEMBA -->
+      <map code="0x1680b" name="bamum92171"/><!-- BAMUM LETTER PHASE-A MAEMBGBIEE -->
+      <map code="0x1680c" name="bamum92172"/><!-- BAMUM LETTER PHASE-A TU MAEMBA -->
+      <map code="0x1680d" name="bamum92173"/><!-- BAMUM LETTER PHASE-A NGANGU -->
+      <map code="0x1680e" name="bamum92174"/><!-- BAMUM LETTER PHASE-A MAEMVEUX -->
+      <map code="0x1680f" name="bamum92175"/><!-- BAMUM LETTER PHASE-A MANSUAE -->
+      <map code="0x16810" name="bamum92176"/><!-- BAMUM LETTER PHASE-A MVEUAENGAM -->
+      <map code="0x16811" name="bamum92177"/><!-- BAMUM LETTER PHASE-A SEUNYAM -->
+      <map code="0x16812" name="bamum92178"/><!-- BAMUM LETTER PHASE-A NTOQPEN -->
+      <map code="0x16813" name="bamum92179"/><!-- BAMUM LETTER PHASE-A KEUKEUTNDA -->
+      <map code="0x16814" name="bamum92180"/><!-- BAMUM LETTER PHASE-A NKINDI -->
+      <map code="0x16815" name="bamum92181"/><!-- BAMUM LETTER PHASE-A SUU -->
+      <map code="0x16816" name="bamum92182"/><!-- BAMUM LETTER PHASE-A NGKUENZEUM -->
+      <map code="0x16817" name="bamum92183"/><!-- BAMUM LETTER PHASE-A LAPAQ -->
+      <map code="0x16818" name="bamum92184"/><!-- BAMUM LETTER PHASE-A LET KUT -->
+      <map code="0x16819" name="bamum92185"/><!-- BAMUM LETTER PHASE-A NTAP MFAA -->
+      <map code="0x1681a" name="bamum92186"/><!-- BAMUM LETTER PHASE-A MAEKEUP -->
+      <map code="0x1681b" name="bamum92187"/><!-- BAMUM LETTER PHASE-A PASHAE -->
+      <map code="0x1681c" name="bamum92188"/><!-- BAMUM LETTER PHASE-A GHEUAERAE -->
+      <map code="0x1681d" name="bamum92189"/><!-- BAMUM LETTER PHASE-A PAMSHAE -->
+      <map code="0x1681e" name="bamum92190"/><!-- BAMUM LETTER PHASE-A MON NGGEUAET -->
+      <map code="0x1681f" name="bamum92191"/><!-- BAMUM LETTER PHASE-A NZUN MEUT -->
+      <map code="0x16820" name="bamum92192"/><!-- BAMUM LETTER PHASE-A U YUQ NAE -->
+      <map code="0x16821" name="bamum92193"/><!-- BAMUM LETTER PHASE-A GHEUAEGHEUAE -->
+      <map code="0x16822" name="bamum92194"/><!-- BAMUM LETTER PHASE-A NTAP NTAA -->
+      <map code="0x16823" name="bamum92195"/><!-- BAMUM LETTER PHASE-A SISA -->
+      <map code="0x16824" name="bamum92196"/><!-- BAMUM LETTER PHASE-A MGBASA -->
+      <map code="0x16825" name="bamum92197"/><!-- BAMUM LETTER PHASE-A MEUNJOMNDEUQ -->
+      <map code="0x16826" name="bamum92198"/><!-- BAMUM LETTER PHASE-A MOOMPUQ -->
+      <map code="0x16827" name="bamum92199"/><!-- BAMUM LETTER PHASE-A KAFA -->
+      <map code="0x16828" name="bamum92200"/><!-- BAMUM LETTER PHASE-A PA LEERAEWA -->
+      <map code="0x16829" name="bamum92201"/><!-- BAMUM LETTER PHASE-A NDA LEERAEWA -->
+      <map code="0x1682a" name="bamum92202"/><!-- BAMUM LETTER PHASE-A PET -->
+      <map code="0x1682b" name="bamum92203"/><!-- BAMUM LETTER PHASE-A MAEMKPEN -->
+      <map code="0x1682c" name="bamum92204"/><!-- BAMUM LETTER PHASE-A NIKA -->
+      <map code="0x1682d" name="bamum92205"/><!-- BAMUM LETTER PHASE-A PUP -->
+      <map code="0x1682e" name="bamum92206"/><!-- BAMUM LETTER PHASE-A TUAEP -->
+      <map code="0x1682f" name="bamum92207"/><!-- BAMUM LETTER PHASE-A LUAEP -->
+      <map code="0x16830" name="bamum92208"/><!-- BAMUM LETTER PHASE-A SONJAM -->
+      <map code="0x16831" name="bamum92209"/><!-- BAMUM LETTER PHASE-A TEUTEUWEN -->
+      <map code="0x16832" name="bamum92210"/><!-- BAMUM LETTER PHASE-A MAENYI -->
+      <map code="0x16833" name="bamum92211"/><!-- BAMUM LETTER PHASE-A KET -->
+      <map code="0x16834" name="bamum92212"/><!-- BAMUM LETTER PHASE-A NDAANGGEUAET -->
+      <map code="0x16835" name="bamum92213"/><!-- BAMUM LETTER PHASE-A KUOQ -->
+      <map code="0x16836" name="bamum92214"/><!-- BAMUM LETTER PHASE-A MOOMEUT -->
+      <map code="0x16837" name="bamum92215"/><!-- BAMUM LETTER PHASE-A SHUM -->
+      <map code="0x16838" name="bamum92216"/><!-- BAMUM LETTER PHASE-A LOMMAE -->
+      <map code="0x16839" name="bamum92217"/><!-- BAMUM LETTER PHASE-A FIRI -->
+      <map code="0x1683a" name="bamum92218"/><!-- BAMUM LETTER PHASE-A ROM -->
+      <map code="0x1683b" name="bamum92219"/><!-- BAMUM LETTER PHASE-A KPOQ -->
+      <map code="0x1683c" name="bamum92220"/><!-- BAMUM LETTER PHASE-A SOQ -->
+      <map code="0x1683d" name="bamum92221"/><!-- BAMUM LETTER PHASE-A MAP PIEET -->
+      <map code="0x1683e" name="bamum92222"/><!-- BAMUM LETTER PHASE-A SHIRAE -->
+      <map code="0x1683f" name="bamum92223"/><!-- BAMUM LETTER PHASE-A NTAP -->
+      <map code="0x16840" name="bamum92224"/><!-- BAMUM LETTER PHASE-A SHOQ NSHUT YUM -->
+      <map code="0x16841" name="bamum92225"/><!-- BAMUM LETTER PHASE-A NYIT MONGKEUAEQ -->
+      <map code="0x16842" name="bamum92226"/><!-- BAMUM LETTER PHASE-A PAARAE -->
+      <map code="0x16843" name="bamum92227"/><!-- BAMUM LETTER PHASE-A NKAARAE -->
+      <map code="0x16844" name="bamum92228"/><!-- BAMUM LETTER PHASE-A UNKNOWN -->
+      <map code="0x16845" name="bamum92229"/><!-- BAMUM LETTER PHASE-A NGGEN -->
+      <map code="0x16846" name="bamum92230"/><!-- BAMUM LETTER PHASE-A MAESI -->
+      <map code="0x16847" name="bamum92231"/><!-- BAMUM LETTER PHASE-A NJAM -->
+      <map code="0x16848" name="bamum92232"/><!-- BAMUM LETTER PHASE-A MBANYI -->
+      <map code="0x16849" name="bamum92233"/><!-- BAMUM LETTER PHASE-A NYET -->
+      <map code="0x1684a" name="bamum92234"/><!-- BAMUM LETTER PHASE-A TEUAEN -->
+      <map code="0x1684b" name="bamum92235"/><!-- BAMUM LETTER PHASE-A SOT -->
+      <map code="0x1684c" name="bamum92236"/><!-- BAMUM LETTER PHASE-A PAAM -->
+      <map code="0x1684d" name="bamum92237"/><!-- BAMUM LETTER PHASE-A NSHIEE -->
+      <map code="0x1684e" name="bamum92238"/><!-- BAMUM LETTER PHASE-A MAEM -->
+      <map code="0x1684f" name="bamum92239"/><!-- BAMUM LETTER PHASE-A NYI -->
+      <map code="0x16850" name="bamum92240"/><!-- BAMUM LETTER PHASE-A KAQ -->
+      <map code="0x16851" name="bamum92241"/><!-- BAMUM LETTER PHASE-A NSHA -->
+      <map code="0x16852" name="bamum92242"/><!-- BAMUM LETTER PHASE-A VEE -->
+      <map code="0x16853" name="bamum92243"/><!-- BAMUM LETTER PHASE-A LU -->
+      <map code="0x16854" name="bamum92244"/><!-- BAMUM LETTER PHASE-A NEN -->
+      <map code="0x16855" name="bamum92245"/><!-- BAMUM LETTER PHASE-A NAQ -->
+      <map code="0x16856" name="bamum92246"/><!-- BAMUM LETTER PHASE-A MBAQ -->
+      <map code="0x16857" name="bamum92247"/><!-- BAMUM LETTER PHASE-B NSHUET -->
+      <map code="0x16858" name="bamum92248"/><!-- BAMUM LETTER PHASE-B TU MAEMGBIEE -->
+      <map code="0x16859" name="bamum92249"/><!-- BAMUM LETTER PHASE-B SIEE -->
+      <map code="0x1685a" name="bamum92250"/><!-- BAMUM LETTER PHASE-B SET TU -->
+      <map code="0x1685b" name="bamum92251"/><!-- BAMUM LETTER PHASE-B LOM NTEUM -->
+      <map code="0x1685c" name="bamum92252"/><!-- BAMUM LETTER PHASE-B MBA MAELEE -->
+      <map code="0x1685d" name="bamum92253"/><!-- BAMUM LETTER PHASE-B KIEEM -->
+      <map code="0x1685e" name="bamum92254"/><!-- BAMUM LETTER PHASE-B YEURAE -->
+      <map code="0x1685f" name="bamum92255"/><!-- BAMUM LETTER PHASE-B MBAARAE -->
+      <map code="0x16860" name="bamum92256"/><!-- BAMUM LETTER PHASE-B KAM -->
+      <map code="0x16861" name="bamum92257"/><!-- BAMUM LETTER PHASE-B PEESHI -->
+      <map code="0x16862" name="bamum92258"/><!-- BAMUM LETTER PHASE-B YAFU LEERAEWA -->
+      <map code="0x16863" name="bamum92259"/><!-- BAMUM LETTER PHASE-B LAM NSHUT NYAM -->
+      <map code="0x16864" name="bamum92260"/><!-- BAMUM LETTER PHASE-B NTIEE SHEUOQ -->
+      <map code="0x16865" name="bamum92261"/><!-- BAMUM LETTER PHASE-B NDU NJAA -->
+      <map code="0x16866" name="bamum92262"/><!-- BAMUM LETTER PHASE-B GHEUGHEUAEM -->
+      <map code="0x16867" name="bamum92263"/><!-- BAMUM LETTER PHASE-B PIT -->
+      <map code="0x16868" name="bamum92264"/><!-- BAMUM LETTER PHASE-B TU NSIEE -->
+      <map code="0x16869" name="bamum92265"/><!-- BAMUM LETTER PHASE-B SHET NJAQ -->
+      <map code="0x1686a" name="bamum92266"/><!-- BAMUM LETTER PHASE-B SHEUAEQTU -->
+      <map code="0x1686b" name="bamum92267"/><!-- BAMUM LETTER PHASE-B MFON TEUAEQ -->
+      <map code="0x1686c" name="bamum92268"/><!-- BAMUM LETTER PHASE-B MBIT MBAAKET -->
+      <map code="0x1686d" name="bamum92269"/><!-- BAMUM LETTER PHASE-B NYI NTEUM -->
+      <map code="0x1686e" name="bamum92270"/><!-- BAMUM LETTER PHASE-B KEUPUQ -->
+      <map code="0x1686f" name="bamum92271"/><!-- BAMUM LETTER PHASE-B GHEUGHEN -->
+      <map code="0x16870" name="bamum92272"/><!-- BAMUM LETTER PHASE-B KEUYEUX -->
+      <map code="0x16871" name="bamum92273"/><!-- BAMUM LETTER PHASE-B LAANAE -->
+      <map code="0x16872" name="bamum92274"/><!-- BAMUM LETTER PHASE-B PARUM -->
+      <map code="0x16873" name="bamum92275"/><!-- BAMUM LETTER PHASE-B VEUM -->
+      <map code="0x16874" name="bamum92276"/><!-- BAMUM LETTER PHASE-B NGKINDI MVOP -->
+      <map code="0x16875" name="bamum92277"/><!-- BAMUM LETTER PHASE-B NGGEU MBU -->
+      <map code="0x16876" name="bamum92278"/><!-- BAMUM LETTER PHASE-B WUAET -->
+      <map code="0x16877" name="bamum92279"/><!-- BAMUM LETTER PHASE-B SAKEUAE -->
+      <map code="0x16878" name="bamum92280"/><!-- BAMUM LETTER PHASE-B TAAM -->
+      <map code="0x16879" name="bamum92281"/><!-- BAMUM LETTER PHASE-B MEUQ -->
+      <map code="0x1687a" name="bamum92282"/><!-- BAMUM LETTER PHASE-B NGGUOQ -->
+      <map code="0x1687b" name="bamum92283"/><!-- BAMUM LETTER PHASE-B NGGUOQ LARGE -->
+      <map code="0x1687c" name="bamum92284"/><!-- BAMUM LETTER PHASE-B MFIYAQ -->
+      <map code="0x1687d" name="bamum92285"/><!-- BAMUM LETTER PHASE-B SUE -->
+      <map code="0x1687e" name="bamum92286"/><!-- BAMUM LETTER PHASE-B MBEURI -->
+      <map code="0x1687f" name="bamum92287"/><!-- BAMUM LETTER PHASE-B MONTIEEN -->
+      <map code="0x16880" name="bamum92288"/><!-- BAMUM LETTER PHASE-B NYAEMAE -->
+      <map code="0x16881" name="bamum92289"/><!-- BAMUM LETTER PHASE-B PUNGAAM -->
+      <map code="0x16882" name="bamum92290"/><!-- BAMUM LETTER PHASE-B MEUT NGGEET -->
+      <map code="0x16883" name="bamum92291"/><!-- BAMUM LETTER PHASE-B FEUX -->
+      <map code="0x16884" name="bamum92292"/><!-- BAMUM LETTER PHASE-B MBUOQ -->
+      <map code="0x16885" name="bamum92293"/><!-- BAMUM LETTER PHASE-B FEE -->
+      <map code="0x16886" name="bamum92294"/><!-- BAMUM LETTER PHASE-B KEUAEM -->
+      <map code="0x16887" name="bamum92295"/><!-- BAMUM LETTER PHASE-B MA NJEUAENA -->
+      <map code="0x16888" name="bamum92296"/><!-- BAMUM LETTER PHASE-B MA NJUQA -->
+      <map code="0x16889" name="bamum92297"/><!-- BAMUM LETTER PHASE-B LET -->
+      <map code="0x1688a" name="bamum92298"/><!-- BAMUM LETTER PHASE-B NGGAAM -->
+      <map code="0x1688b" name="bamum92299"/><!-- BAMUM LETTER PHASE-B NSEN -->
+      <map code="0x1688c" name="bamum92300"/><!-- BAMUM LETTER PHASE-B MA -->
+      <map code="0x1688d" name="bamum92301"/><!-- BAMUM LETTER PHASE-B KIQ -->
+      <map code="0x1688e" name="bamum92302"/><!-- BAMUM LETTER PHASE-B NGOM -->
+      <map code="0x1688f" name="bamum92303"/><!-- BAMUM LETTER PHASE-C NGKUE MAEMBA -->
+      <map code="0x16890" name="bamum92304"/><!-- BAMUM LETTER PHASE-C NZA -->
+      <map code="0x16891" name="bamum92305"/><!-- BAMUM LETTER PHASE-C YUM -->
+      <map code="0x16892" name="bamum92306"/><!-- BAMUM LETTER PHASE-C WANGKUOQ -->
+      <map code="0x16893" name="bamum92307"/><!-- BAMUM LETTER PHASE-C NGGEN -->
+      <map code="0x16894" name="bamum92308"/><!-- BAMUM LETTER PHASE-C NDEUAEREE -->
+      <map code="0x16895" name="bamum92309"/><!-- BAMUM LETTER PHASE-C NGKAQ -->
+      <map code="0x16896" name="bamum92310"/><!-- BAMUM LETTER PHASE-C GHARAE -->
+      <map code="0x16897" name="bamum92311"/><!-- BAMUM LETTER PHASE-C MBEEKEET -->
+      <map code="0x16898" name="bamum92312"/><!-- BAMUM LETTER PHASE-C GBAYI -->
+      <map code="0x16899" name="bamum92313"/><!-- BAMUM LETTER PHASE-C NYIR MKPARAQ MEUN -->
+      <map code="0x1689a" name="bamum92314"/><!-- BAMUM LETTER PHASE-C NTU MBIT -->
+      <map code="0x1689b" name="bamum92315"/><!-- BAMUM LETTER PHASE-C MBEUM -->
+      <map code="0x1689c" name="bamum92316"/><!-- BAMUM LETTER PHASE-C PIRIEEN -->
+      <map code="0x1689d" name="bamum92317"/><!-- BAMUM LETTER PHASE-C NDOMBU -->
+      <map code="0x1689e" name="bamum92318"/><!-- BAMUM LETTER PHASE-C MBAA CABBAGE-TREE -->
+      <map code="0x1689f" name="bamum92319"/><!-- BAMUM LETTER PHASE-C KEUSHEUAEP -->
+      <map code="0x168a0" name="bamum92320"/><!-- BAMUM LETTER PHASE-C GHAP -->
+      <map code="0x168a1" name="bamum92321"/><!-- BAMUM LETTER PHASE-C KEUKAQ -->
+      <map code="0x168a2" name="bamum92322"/><!-- BAMUM LETTER PHASE-C YU MUOMAE -->
+      <map code="0x168a3" name="bamum92323"/><!-- BAMUM LETTER PHASE-C NZEUM -->
+      <map code="0x168a4" name="bamum92324"/><!-- BAMUM LETTER PHASE-C MBUE -->
+      <map code="0x168a5" name="bamum92325"/><!-- BAMUM LETTER PHASE-C NSEUAEN -->
+      <map code="0x168a6" name="bamum92326"/><!-- BAMUM LETTER PHASE-C MBIT -->
+      <map code="0x168a7" name="bamum92327"/><!-- BAMUM LETTER PHASE-C YEUQ -->
+      <map code="0x168a8" name="bamum92328"/><!-- BAMUM LETTER PHASE-C KPARAQ -->
+      <map code="0x168a9" name="bamum92329"/><!-- BAMUM LETTER PHASE-C KAA -->
+      <map code="0x168aa" name="bamum92330"/><!-- BAMUM LETTER PHASE-C SEUX -->
+      <map code="0x168ab" name="bamum92331"/><!-- BAMUM LETTER PHASE-C NDIDA -->
+      <map code="0x168ac" name="bamum92332"/><!-- BAMUM LETTER PHASE-C TAASHAE -->
+      <map code="0x168ad" name="bamum92333"/><!-- BAMUM LETTER PHASE-C NJUEQ -->
+      <map code="0x168ae" name="bamum92334"/><!-- BAMUM LETTER PHASE-C TITA YUE -->
+      <map code="0x168af" name="bamum92335"/><!-- BAMUM LETTER PHASE-C SUAET -->
+      <map code="0x168b0" name="bamum92336"/><!-- BAMUM LETTER PHASE-C NGGUAEN NYAM -->
+      <map code="0x168b1" name="bamum92337"/><!-- BAMUM LETTER PHASE-C VEUX -->
+      <map code="0x168b2" name="bamum92338"/><!-- BAMUM LETTER PHASE-C NANSANAQ -->
+      <map code="0x168b3" name="bamum92339"/><!-- BAMUM LETTER PHASE-C MA KEUAERI -->
+      <map code="0x168b4" name="bamum92340"/><!-- BAMUM LETTER PHASE-C NTAA -->
+      <map code="0x168b5" name="bamum92341"/><!-- BAMUM LETTER PHASE-C NGGUON -->
+      <map code="0x168b6" name="bamum92342"/><!-- BAMUM LETTER PHASE-C LAP -->
+      <map code="0x168b7" name="bamum92343"/><!-- BAMUM LETTER PHASE-C MBIRIEEN -->
+      <map code="0x168b8" name="bamum92344"/><!-- BAMUM LETTER PHASE-C MGBASAQ -->
+      <map code="0x168b9" name="bamum92345"/><!-- BAMUM LETTER PHASE-C NTEUNGBA -->
+      <map code="0x168ba" name="bamum92346"/><!-- BAMUM LETTER PHASE-C TEUTEUX -->
+      <map code="0x168bb" name="bamum92347"/><!-- BAMUM LETTER PHASE-C NGGUM -->
+      <map code="0x168bc" name="bamum92348"/><!-- BAMUM LETTER PHASE-C FUE -->
+      <map code="0x168bd" name="bamum92349"/><!-- BAMUM LETTER PHASE-C NDEUT -->
+      <map code="0x168be" name="bamum92350"/><!-- BAMUM LETTER PHASE-C NSA -->
+      <map code="0x168bf" name="bamum92351"/><!-- BAMUM LETTER PHASE-C NSHAQ -->
+      <map code="0x168c0" name="bamum92352"/><!-- BAMUM LETTER PHASE-C BUNG -->
+      <map code="0x168c1" name="bamum92353"/><!-- BAMUM LETTER PHASE-C VEUAEPEN -->
+      <map code="0x168c2" name="bamum92354"/><!-- BAMUM LETTER PHASE-C MBERAE -->
+      <map code="0x168c3" name="bamum92355"/><!-- BAMUM LETTER PHASE-C RU -->
+      <map code="0x168c4" name="bamum92356"/><!-- BAMUM LETTER PHASE-C NJAEM -->
+      <map code="0x168c5" name="bamum92357"/><!-- BAMUM LETTER PHASE-C LAM -->
+      <map code="0x168c6" name="bamum92358"/><!-- BAMUM LETTER PHASE-C TITUAEP -->
+      <map code="0x168c7" name="bamum92359"/><!-- BAMUM LETTER PHASE-C NSUOT NGOM -->
+      <map code="0x168c8" name="bamum92360"/><!-- BAMUM LETTER PHASE-C NJEEEE -->
+      <map code="0x168c9" name="bamum92361"/><!-- BAMUM LETTER PHASE-C KET -->
+      <map code="0x168ca" name="bamum92362"/><!-- BAMUM LETTER PHASE-C NGGU -->
+      <map code="0x168cb" name="bamum92363"/><!-- BAMUM LETTER PHASE-C MAESI -->
+      <map code="0x168cc" name="bamum92364"/><!-- BAMUM LETTER PHASE-C MBUAEM -->
+      <map code="0x168cd" name="bamum92365"/><!-- BAMUM LETTER PHASE-C LU -->
+      <map code="0x168ce" name="bamum92366"/><!-- BAMUM LETTER PHASE-C KUT -->
+      <map code="0x168cf" name="bamum92367"/><!-- BAMUM LETTER PHASE-C NJAM -->
+      <map code="0x168d0" name="bamum92368"/><!-- BAMUM LETTER PHASE-C NGOM -->
+      <map code="0x168d1" name="bamum92369"/><!-- BAMUM LETTER PHASE-C WUP -->
+      <map code="0x168d2" name="bamum92370"/><!-- BAMUM LETTER PHASE-C NGGUEET -->
+      <map code="0x168d3" name="bamum92371"/><!-- BAMUM LETTER PHASE-C NSOM -->
+      <map code="0x168d4" name="bamum92372"/><!-- BAMUM LETTER PHASE-C NTEN -->
+      <map code="0x168d5" name="bamum92373"/><!-- BAMUM LETTER PHASE-C KUOP NKAARAE -->
+      <map code="0x168d6" name="bamum92374"/><!-- BAMUM LETTER PHASE-C NSUN -->
+      <map code="0x168d7" name="bamum92375"/><!-- BAMUM LETTER PHASE-C NDAM -->
+      <map code="0x168d8" name="bamum92376"/><!-- BAMUM LETTER PHASE-C MA NSIEE -->
+      <map code="0x168d9" name="bamum92377"/><!-- BAMUM LETTER PHASE-C YAA -->
+      <map code="0x168da" name="bamum92378"/><!-- BAMUM LETTER PHASE-C NDAP -->
+      <map code="0x168db" name="bamum92379"/><!-- BAMUM LETTER PHASE-C SHUEQ -->
+      <map code="0x168dc" name="bamum92380"/><!-- BAMUM LETTER PHASE-C SETFON -->
+      <map code="0x168dd" name="bamum92381"/><!-- BAMUM LETTER PHASE-C MBI -->
+      <map code="0x168de" name="bamum92382"/><!-- BAMUM LETTER PHASE-C MAEMBA -->
+      <map code="0x168df" name="bamum92383"/><!-- BAMUM LETTER PHASE-C MBANYI -->
+      <map code="0x168e0" name="bamum92384"/><!-- BAMUM LETTER PHASE-C KEUSEUX -->
+      <map code="0x168e1" name="bamum92385"/><!-- BAMUM LETTER PHASE-C MBEUX -->
+      <map code="0x168e2" name="bamum92386"/><!-- BAMUM LETTER PHASE-C KEUM -->
+      <map code="0x168e3" name="bamum92387"/><!-- BAMUM LETTER PHASE-C MBAA PICKET -->
+      <map code="0x168e4" name="bamum92388"/><!-- BAMUM LETTER PHASE-C YUWOQ -->
+      <map code="0x168e5" name="bamum92389"/><!-- BAMUM LETTER PHASE-C NJEUX -->
+      <map code="0x168e6" name="bamum92390"/><!-- BAMUM LETTER PHASE-C MIEE -->
+      <map code="0x168e7" name="bamum92391"/><!-- BAMUM LETTER PHASE-C MUAE -->
+      <map code="0x168e8" name="bamum92392"/><!-- BAMUM LETTER PHASE-C SHIQ -->
+      <map code="0x168e9" name="bamum92393"/><!-- BAMUM LETTER PHASE-C KEN LAW -->
+      <map code="0x168ea" name="bamum92394"/><!-- BAMUM LETTER PHASE-C KEN FATIGUE -->
+      <map code="0x168eb" name="bamum92395"/><!-- BAMUM LETTER PHASE-C NGAQ -->
+      <map code="0x168ec" name="bamum92396"/><!-- BAMUM LETTER PHASE-C NAQ -->
+      <map code="0x168ed" name="bamum92397"/><!-- BAMUM LETTER PHASE-C LIQ -->
+      <map code="0x168ee" name="bamum92398"/><!-- BAMUM LETTER PHASE-C PIN -->
+      <map code="0x168ef" name="bamum92399"/><!-- BAMUM LETTER PHASE-C PEN -->
+      <map code="0x168f0" name="bamum92400"/><!-- BAMUM LETTER PHASE-C TET -->
+      <map code="0x168f1" name="bamum92401"/><!-- BAMUM LETTER PHASE-D MBUO -->
+      <map code="0x168f2" name="bamum92402"/><!-- BAMUM LETTER PHASE-D WAP -->
+      <map code="0x168f3" name="bamum92403"/><!-- BAMUM LETTER PHASE-D NJI -->
+      <map code="0x168f4" name="bamum92404"/><!-- BAMUM LETTER PHASE-D MFON -->
+      <map code="0x168f5" name="bamum92405"/><!-- BAMUM LETTER PHASE-D NJIEE -->
+      <map code="0x168f6" name="bamum92406"/><!-- BAMUM LETTER PHASE-D LIEE -->
+      <map code="0x168f7" name="bamum92407"/><!-- BAMUM LETTER PHASE-D NJEUT -->
+      <map code="0x168f8" name="bamum92408"/><!-- BAMUM LETTER PHASE-D NSHEE -->
+      <map code="0x168f9" name="bamum92409"/><!-- BAMUM LETTER PHASE-D NGGAAMAE -->
+      <map code="0x168fa" name="bamum92410"/><!-- BAMUM LETTER PHASE-D NYAM -->
+      <map code="0x168fb" name="bamum92411"/><!-- BAMUM LETTER PHASE-D WUAEN -->
+      <map code="0x168fc" name="bamum92412"/><!-- BAMUM LETTER PHASE-D NGKUN -->
+      <map code="0x168fd" name="bamum92413"/><!-- BAMUM LETTER PHASE-D SHEE -->
+      <map code="0x168fe" name="bamum92414"/><!-- BAMUM LETTER PHASE-D NGKAP -->
+      <map code="0x168ff" name="bamum92415"/><!-- BAMUM LETTER PHASE-D KEUAETMEUN -->
+      <map code="0x16900" name="bamum92416"/><!-- BAMUM LETTER PHASE-D TEUT -->
+      <map code="0x16901" name="bamum92417"/><!-- BAMUM LETTER PHASE-D SHEUAE -->
+      <map code="0x16902" name="bamum92418"/><!-- BAMUM LETTER PHASE-D NJAP -->
+      <map code="0x16903" name="bamum92419"/><!-- BAMUM LETTER PHASE-D SUE -->
+      <map code="0x16904" name="bamum92420"/><!-- BAMUM LETTER PHASE-D KET -->
+      <map code="0x16905" name="bamum92421"/><!-- BAMUM LETTER PHASE-D YAEMMAE -->
+      <map code="0x16906" name="bamum92422"/><!-- BAMUM LETTER PHASE-D KUOM -->
+      <map code="0x16907" name="bamum92423"/><!-- BAMUM LETTER PHASE-D SAP -->
+      <map code="0x16908" name="bamum92424"/><!-- BAMUM LETTER PHASE-D MFEUT -->
+      <map code="0x16909" name="bamum92425"/><!-- BAMUM LETTER PHASE-D NDEUX -->
+      <map code="0x1690a" name="bamum92426"/><!-- BAMUM LETTER PHASE-D MALEERI -->
+      <map code="0x1690b" name="bamum92427"/><!-- BAMUM LETTER PHASE-D MEUT -->
+      <map code="0x1690c" name="bamum92428"/><!-- BAMUM LETTER PHASE-D SEUAEQ -->
+      <map code="0x1690d" name="bamum92429"/><!-- BAMUM LETTER PHASE-D YEN -->
+      <map code="0x1690e" name="bamum92430"/><!-- BAMUM LETTER PHASE-D NJEUAEM -->
+      <map code="0x1690f" name="bamum92431"/><!-- BAMUM LETTER PHASE-D KEUOT MBUAE -->
+      <map code="0x16910" name="bamum92432"/><!-- BAMUM LETTER PHASE-D NGKEURI -->
+      <map code="0x16911" name="bamum92433"/><!-- BAMUM LETTER PHASE-D TU -->
+      <map code="0x16912" name="bamum92434"/><!-- BAMUM LETTER PHASE-D GHAA -->
+      <map code="0x16913" name="bamum92435"/><!-- BAMUM LETTER PHASE-D NGKYEE -->
+      <map code="0x16914" name="bamum92436"/><!-- BAMUM LETTER PHASE-D FEUFEUAET -->
+      <map code="0x16915" name="bamum92437"/><!-- BAMUM LETTER PHASE-D NDEE -->
+      <map code="0x16916" name="bamum92438"/><!-- BAMUM LETTER PHASE-D MGBOFUM -->
+      <map code="0x16917" name="bamum92439"/><!-- BAMUM LETTER PHASE-D LEUAEP -->
+      <map code="0x16918" name="bamum92440"/><!-- BAMUM LETTER PHASE-D NDON -->
+      <map code="0x16919" name="bamum92441"/><!-- BAMUM LETTER PHASE-D MONI -->
+      <map code="0x1691a" name="bamum92442"/><!-- BAMUM LETTER PHASE-D MGBEUN -->
+      <map code="0x1691b" name="bamum92443"/><!-- BAMUM LETTER PHASE-D PUUT -->
+      <map code="0x1691c" name="bamum92444"/><!-- BAMUM LETTER PHASE-D MGBIEE -->
+      <map code="0x1691d" name="bamum92445"/><!-- BAMUM LETTER PHASE-D MFO -->
+      <map code="0x1691e" name="bamum92446"/><!-- BAMUM LETTER PHASE-D LUM -->
+      <map code="0x1691f" name="bamum92447"/><!-- BAMUM LETTER PHASE-D NSIEEP -->
+      <map code="0x16920" name="bamum92448"/><!-- BAMUM LETTER PHASE-D MBAA -->
+      <map code="0x16921" name="bamum92449"/><!-- BAMUM LETTER PHASE-D KWAET -->
+      <map code="0x16922" name="bamum92450"/><!-- BAMUM LETTER PHASE-D NYET -->
+      <map code="0x16923" name="bamum92451"/><!-- BAMUM LETTER PHASE-D TEUAEN -->
+      <map code="0x16924" name="bamum92452"/><!-- BAMUM LETTER PHASE-D SOT -->
+      <map code="0x16925" name="bamum92453"/><!-- BAMUM LETTER PHASE-D YUWOQ -->
+      <map code="0x16926" name="bamum92454"/><!-- BAMUM LETTER PHASE-D KEUM -->
+      <map code="0x16927" name="bamum92455"/><!-- BAMUM LETTER PHASE-D RAEM -->
+      <map code="0x16928" name="bamum92456"/><!-- BAMUM LETTER PHASE-D TEEEE -->
+      <map code="0x16929" name="bamum92457"/><!-- BAMUM LETTER PHASE-D NGKEUAEQ -->
+      <map code="0x1692a" name="bamum92458"/><!-- BAMUM LETTER PHASE-D MFEUAE -->
+      <map code="0x1692b" name="bamum92459"/><!-- BAMUM LETTER PHASE-D NSIEET -->
+      <map code="0x1692c" name="bamum92460"/><!-- BAMUM LETTER PHASE-D KEUP -->
+      <map code="0x1692d" name="bamum92461"/><!-- BAMUM LETTER PHASE-D PIP -->
+      <map code="0x1692e" name="bamum92462"/><!-- BAMUM LETTER PHASE-D PEUTAE -->
+      <map code="0x1692f" name="bamum92463"/><!-- BAMUM LETTER PHASE-D NYUE -->
+      <map code="0x16930" name="bamum92464"/><!-- BAMUM LETTER PHASE-D LET -->
+      <map code="0x16931" name="bamum92465"/><!-- BAMUM LETTER PHASE-D NGGAAM -->
+      <map code="0x16932" name="bamum92466"/><!-- BAMUM LETTER PHASE-D MFIEE -->
+      <map code="0x16933" name="bamum92467"/><!-- BAMUM LETTER PHASE-D NGGWAEN -->
+      <map code="0x16934" name="bamum92468"/><!-- BAMUM LETTER PHASE-D YUOM -->
+      <map code="0x16935" name="bamum92469"/><!-- BAMUM LETTER PHASE-D PAP -->
+      <map code="0x16936" name="bamum92470"/><!-- BAMUM LETTER PHASE-D YUOP -->
+      <map code="0x16937" name="bamum92471"/><!-- BAMUM LETTER PHASE-D NDAM -->
+      <map code="0x16938" name="bamum92472"/><!-- BAMUM LETTER PHASE-D NTEUM -->
+      <map code="0x16939" name="bamum92473"/><!-- BAMUM LETTER PHASE-D SUAE -->
+      <map code="0x1693a" name="bamum92474"/><!-- BAMUM LETTER PHASE-D KUN -->
+      <map code="0x1693b" name="bamum92475"/><!-- BAMUM LETTER PHASE-D NGGEUX -->
+      <map code="0x1693c" name="bamum92476"/><!-- BAMUM LETTER PHASE-D NGKIEE -->
+      <map code="0x1693d" name="bamum92477"/><!-- BAMUM LETTER PHASE-D TUOT -->
+      <map code="0x1693e" name="bamum92478"/><!-- BAMUM LETTER PHASE-D MEUN -->
+      <map code="0x1693f" name="bamum92479"/><!-- BAMUM LETTER PHASE-D KUQ -->
+      <map code="0x16940" name="bamum92480"/><!-- BAMUM LETTER PHASE-D NSUM -->
+      <map code="0x16941" name="bamum92481"/><!-- BAMUM LETTER PHASE-D TEUN -->
+      <map code="0x16942" name="bamum92482"/><!-- BAMUM LETTER PHASE-D MAENJET -->
+      <map code="0x16943" name="bamum92483"/><!-- BAMUM LETTER PHASE-D NGGAP -->
+      <map code="0x16944" name="bamum92484"/><!-- BAMUM LETTER PHASE-D LEUM -->
+      <map code="0x16945" name="bamum92485"/><!-- BAMUM LETTER PHASE-D NGGUOM -->
+      <map code="0x16946" name="bamum92486"/><!-- BAMUM LETTER PHASE-D NSHUT -->
+      <map code="0x16947" name="bamum92487"/><!-- BAMUM LETTER PHASE-D NJUEQ -->
+      <map code="0x16948" name="bamum92488"/><!-- BAMUM LETTER PHASE-D GHEUAE -->
+      <map code="0x16949" name="bamum92489"/><!-- BAMUM LETTER PHASE-D KU -->
+      <map code="0x1694a" name="bamum92490"/><!-- BAMUM LETTER PHASE-D REN OLD -->
+      <map code="0x1694b" name="bamum92491"/><!-- BAMUM LETTER PHASE-D TAE -->
+      <map code="0x1694c" name="bamum92492"/><!-- BAMUM LETTER PHASE-D TOQ -->
+      <map code="0x1694d" name="bamum92493"/><!-- BAMUM LETTER PHASE-D NYI -->
+      <map code="0x1694e" name="bamum92494"/><!-- BAMUM LETTER PHASE-D RII -->
+      <map code="0x1694f" name="bamum92495"/><!-- BAMUM LETTER PHASE-D LEEEE -->
+      <map code="0x16950" name="bamum92496"/><!-- BAMUM LETTER PHASE-D MEEEE -->
+      <map code="0x16951" name="bamum92497"/><!-- BAMUM LETTER PHASE-D M -->
+      <map code="0x16952" name="bamum92498"/><!-- BAMUM LETTER PHASE-D SUU -->
+      <map code="0x16953" name="bamum92499"/><!-- BAMUM LETTER PHASE-D MU -->
+      <map code="0x16954" name="bamum92500"/><!-- BAMUM LETTER PHASE-D SHII -->
+      <map code="0x16955" name="bamum92501"/><!-- BAMUM LETTER PHASE-D SHEUX -->
+      <map code="0x16956" name="bamum92502"/><!-- BAMUM LETTER PHASE-D KYEE -->
+      <map code="0x16957" name="bamum92503"/><!-- BAMUM LETTER PHASE-D NU -->
+      <map code="0x16958" name="bamum92504"/><!-- BAMUM LETTER PHASE-D SHU -->
+      <map code="0x16959" name="bamum92505"/><!-- BAMUM LETTER PHASE-D NTEE -->
+      <map code="0x1695a" name="bamum92506"/><!-- BAMUM LETTER PHASE-D PEE -->
+      <map code="0x1695b" name="bamum92507"/><!-- BAMUM LETTER PHASE-D NI -->
+      <map code="0x1695c" name="bamum92508"/><!-- BAMUM LETTER PHASE-D SHOQ -->
+      <map code="0x1695d" name="bamum92509"/><!-- BAMUM LETTER PHASE-D PUQ -->
+      <map code="0x1695e" name="bamum92510"/><!-- BAMUM LETTER PHASE-D MVOP -->
+      <map code="0x1695f" name="bamum92511"/><!-- BAMUM LETTER PHASE-D LOQ -->
+      <map code="0x16960" name="bamum92512"/><!-- BAMUM LETTER PHASE-D REN MUCH -->
+      <map code="0x16961" name="bamum92513"/><!-- BAMUM LETTER PHASE-D TI -->
+      <map code="0x16962" name="bamum92514"/><!-- BAMUM LETTER PHASE-D NTUU -->
+      <map code="0x16963" name="bamum92515"/><!-- BAMUM LETTER PHASE-D MBAA SEVEN -->
+      <map code="0x16964" name="bamum92516"/><!-- BAMUM LETTER PHASE-D SAQ -->
+      <map code="0x16965" name="bamum92517"/><!-- BAMUM LETTER PHASE-D FAA -->
+      <map code="0x16966" name="bamum92518"/><!-- BAMUM LETTER PHASE-E NDAP -->
+      <map code="0x16967" name="bamum92519"/><!-- BAMUM LETTER PHASE-E TOON -->
+      <map code="0x16968" name="bamum92520"/><!-- BAMUM LETTER PHASE-E MBEUM -->
+      <map code="0x16969" name="bamum92521"/><!-- BAMUM LETTER PHASE-E LAP -->
+      <map code="0x1696a" name="bamum92522"/><!-- BAMUM LETTER PHASE-E VOM -->
+      <map code="0x1696b" name="bamum92523"/><!-- BAMUM LETTER PHASE-E LOON -->
+      <map code="0x1696c" name="bamum92524"/><!-- BAMUM LETTER PHASE-E PAA -->
+      <map code="0x1696d" name="bamum92525"/><!-- BAMUM LETTER PHASE-E SOM -->
+      <map code="0x1696e" name="bamum92526"/><!-- BAMUM LETTER PHASE-E RAQ -->
+      <map code="0x1696f" name="bamum92527"/><!-- BAMUM LETTER PHASE-E NSHUOP -->
+      <map code="0x16970" name="bamum92528"/><!-- BAMUM LETTER PHASE-E NDUN -->
+      <map code="0x16971" name="bamum92529"/><!-- BAMUM LETTER PHASE-E PUAE -->
+      <map code="0x16972" name="bamum92530"/><!-- BAMUM LETTER PHASE-E TAM -->
+      <map code="0x16973" name="bamum92531"/><!-- BAMUM LETTER PHASE-E NGKA -->
+      <map code="0x16974" name="bamum92532"/><!-- BAMUM LETTER PHASE-E KPEUX -->
+      <map code="0x16975" name="bamum92533"/><!-- BAMUM LETTER PHASE-E WUO -->
+      <map code="0x16976" name="bamum92534"/><!-- BAMUM LETTER PHASE-E SEE -->
+      <map code="0x16977" name="bamum92535"/><!-- BAMUM LETTER PHASE-E NGGEUAET -->
+      <map code="0x16978" name="bamum92536"/><!-- BAMUM LETTER PHASE-E PAAM -->
+      <map code="0x16979" name="bamum92537"/><!-- BAMUM LETTER PHASE-E TOO -->
+      <map code="0x1697a" name="bamum92538"/><!-- BAMUM LETTER PHASE-E KUOP -->
+      <map code="0x1697b" name="bamum92539"/><!-- BAMUM LETTER PHASE-E LOM -->
+      <map code="0x1697c" name="bamum92540"/><!-- BAMUM LETTER PHASE-E NSHIEE -->
+      <map code="0x1697d" name="bamum92541"/><!-- BAMUM LETTER PHASE-E NGOP -->
+      <map code="0x1697e" name="bamum92542"/><!-- BAMUM LETTER PHASE-E MAEM -->
+      <map code="0x1697f" name="bamum92543"/><!-- BAMUM LETTER PHASE-E NGKEUX -->
+      <map code="0x16980" name="bamum92544"/><!-- BAMUM LETTER PHASE-E NGOQ -->
+      <map code="0x16981" name="bamum92545"/><!-- BAMUM LETTER PHASE-E NSHUE -->
+      <map code="0x16982" name="bamum92546"/><!-- BAMUM LETTER PHASE-E RIMGBA -->
+      <map code="0x16983" name="bamum92547"/><!-- BAMUM LETTER PHASE-E NJEUX -->
+      <map code="0x16984" name="bamum92548"/><!-- BAMUM LETTER PHASE-E PEEM -->
+      <map code="0x16985" name="bamum92549"/><!-- BAMUM LETTER PHASE-E SAA -->
+      <map code="0x16986" name="bamum92550"/><!-- BAMUM LETTER PHASE-E NGGURAE -->
+      <map code="0x16987" name="bamum92551"/><!-- BAMUM LETTER PHASE-E MGBA -->
+      <map code="0x16988" name="bamum92552"/><!-- BAMUM LETTER PHASE-E GHEUX -->
+      <map code="0x16989" name="bamum92553"/><!-- BAMUM LETTER PHASE-E NGKEUAEM -->
+      <map code="0x1698a" name="bamum92554"/><!-- BAMUM LETTER PHASE-E NJAEMLI -->
+      <map code="0x1698b" name="bamum92555"/><!-- BAMUM LETTER PHASE-E MAP -->
+      <map code="0x1698c" name="bamum92556"/><!-- BAMUM LETTER PHASE-E LOOT -->
+      <map code="0x1698d" name="bamum92557"/><!-- BAMUM LETTER PHASE-E NGGEEEE -->
+      <map code="0x1698e" name="bamum92558"/><!-- BAMUM LETTER PHASE-E NDIQ -->
+      <map code="0x1698f" name="bamum92559"/><!-- BAMUM LETTER PHASE-E TAEN NTEUM -->
+      <map code="0x16990" name="bamum92560"/><!-- BAMUM LETTER PHASE-E SET -->
+      <map code="0x16991" name="bamum92561"/><!-- BAMUM LETTER PHASE-E PUM -->
+      <map code="0x16992" name="bamum92562"/><!-- BAMUM LETTER PHASE-E NDAA SOFTNESS -->
+      <map code="0x16993" name="bamum92563"/><!-- BAMUM LETTER PHASE-E NGGUAESHAE NYAM -->
+      <map code="0x16994" name="bamum92564"/><!-- BAMUM LETTER PHASE-E YIEE -->
+      <map code="0x16995" name="bamum92565"/><!-- BAMUM LETTER PHASE-E GHEUN -->
+      <map code="0x16996" name="bamum92566"/><!-- BAMUM LETTER PHASE-E TUAE -->
+      <map code="0x16997" name="bamum92567"/><!-- BAMUM LETTER PHASE-E YEUAE -->
+      <map code="0x16998" name="bamum92568"/><!-- BAMUM LETTER PHASE-E PO -->
+      <map code="0x16999" name="bamum92569"/><!-- BAMUM LETTER PHASE-E TUMAE -->
+      <map code="0x1699a" name="bamum92570"/><!-- BAMUM LETTER PHASE-E KEUAE -->
+      <map code="0x1699b" name="bamum92571"/><!-- BAMUM LETTER PHASE-E SUAEN -->
+      <map code="0x1699c" name="bamum92572"/><!-- BAMUM LETTER PHASE-E TEUAEQ -->
+      <map code="0x1699d" name="bamum92573"/><!-- BAMUM LETTER PHASE-E VEUAE -->
+      <map code="0x1699e" name="bamum92574"/><!-- BAMUM LETTER PHASE-E WEUX -->
+      <map code="0x1699f" name="bamum92575"/><!-- BAMUM LETTER PHASE-E LAAM -->
+      <map code="0x169a0" name="bamum92576"/><!-- BAMUM LETTER PHASE-E PU -->
+      <map code="0x169a1" name="bamum92577"/><!-- BAMUM LETTER PHASE-E TAAQ -->
+      <map code="0x169a2" name="bamum92578"/><!-- BAMUM LETTER PHASE-E GHAAMAE -->
+      <map code="0x169a3" name="bamum92579"/><!-- BAMUM LETTER PHASE-E NGEUREUT -->
+      <map code="0x169a4" name="bamum92580"/><!-- BAMUM LETTER PHASE-E SHEUAEQ -->
+      <map code="0x169a5" name="bamum92581"/><!-- BAMUM LETTER PHASE-E MGBEN -->
+      <map code="0x169a6" name="bamum92582"/><!-- BAMUM LETTER PHASE-E MBEE -->
+      <map code="0x169a7" name="bamum92583"/><!-- BAMUM LETTER PHASE-E NZAQ -->
+      <map code="0x169a8" name="bamum92584"/><!-- BAMUM LETTER PHASE-E NKOM -->
+      <map code="0x169a9" name="bamum92585"/><!-- BAMUM LETTER PHASE-E GBET -->
+      <map code="0x169aa" name="bamum92586"/><!-- BAMUM LETTER PHASE-E TUM -->
+      <map code="0x169ab" name="bamum92587"/><!-- BAMUM LETTER PHASE-E KUET -->
+      <map code="0x169ac" name="bamum92588"/><!-- BAMUM LETTER PHASE-E YAP -->
+      <map code="0x169ad" name="bamum92589"/><!-- BAMUM LETTER PHASE-E NYI CLEAVER -->
+      <map code="0x169ae" name="bamum92590"/><!-- BAMUM LETTER PHASE-E YIT -->
+      <map code="0x169af" name="bamum92591"/><!-- BAMUM LETTER PHASE-E MFEUQ -->
+      <map code="0x169b0" name="bamum92592"/><!-- BAMUM LETTER PHASE-E NDIAQ -->
+      <map code="0x169b1" name="bamum92593"/><!-- BAMUM LETTER PHASE-E PIEEQ -->
+      <map code="0x169b2" name="bamum92594"/><!-- BAMUM LETTER PHASE-E YUEQ -->
+      <map code="0x169b3" name="bamum92595"/><!-- BAMUM LETTER PHASE-E LEUAEM -->
+      <map code="0x169b4" name="bamum92596"/><!-- BAMUM LETTER PHASE-E FUE -->
+      <map code="0x169b5" name="bamum92597"/><!-- BAMUM LETTER PHASE-E GBEUX -->
+      <map code="0x169b6" name="bamum92598"/><!-- BAMUM LETTER PHASE-E NGKUP -->
+      <map code="0x169b7" name="bamum92599"/><!-- BAMUM LETTER PHASE-E KET -->
+      <map code="0x169b8" name="bamum92600"/><!-- BAMUM LETTER PHASE-E MAE -->
+      <map code="0x169b9" name="bamum92601"/><!-- BAMUM LETTER PHASE-E NGKAAMI -->
+      <map code="0x169ba" name="bamum92602"/><!-- BAMUM LETTER PHASE-E GHET -->
+      <map code="0x169bb" name="bamum92603"/><!-- BAMUM LETTER PHASE-E FA -->
+      <map code="0x169bc" name="bamum92604"/><!-- BAMUM LETTER PHASE-E NTUM -->
+      <map code="0x169bd" name="bamum92605"/><!-- BAMUM LETTER PHASE-E PEUT -->
+      <map code="0x169be" name="bamum92606"/><!-- BAMUM LETTER PHASE-E YEUM -->
+      <map code="0x169bf" name="bamum92607"/><!-- BAMUM LETTER PHASE-E NGGEUAE -->
+      <map code="0x169c0" name="bamum92608"/><!-- BAMUM LETTER PHASE-E NYI BETWEEN -->
+      <map code="0x169c1" name="bamum92609"/><!-- BAMUM LETTER PHASE-E NZUQ -->
+      <map code="0x169c2" name="bamum92610"/><!-- BAMUM LETTER PHASE-E POON -->
+      <map code="0x169c3" name="bamum92611"/><!-- BAMUM LETTER PHASE-E MIEE -->
+      <map code="0x169c4" name="bamum92612"/><!-- BAMUM LETTER PHASE-E FUET -->
+      <map code="0x169c5" name="bamum92613"/><!-- BAMUM LETTER PHASE-E NAE -->
+      <map code="0x169c6" name="bamum92614"/><!-- BAMUM LETTER PHASE-E MUAE -->
+      <map code="0x169c7" name="bamum92615"/><!-- BAMUM LETTER PHASE-E GHEUAE -->
+      <map code="0x169c8" name="bamum92616"/><!-- BAMUM LETTER PHASE-E FU I -->
+      <map code="0x169c9" name="bamum92617"/><!-- BAMUM LETTER PHASE-E MVI -->
+      <map code="0x169ca" name="bamum92618"/><!-- BAMUM LETTER PHASE-E PUAQ -->
+      <map code="0x169cb" name="bamum92619"/><!-- BAMUM LETTER PHASE-E NGKUM -->
+      <map code="0x169cc" name="bamum92620"/><!-- BAMUM LETTER PHASE-E KUT -->
+      <map code="0x169cd" name="bamum92621"/><!-- BAMUM LETTER PHASE-E PIET -->
+      <map code="0x169ce" name="bamum92622"/><!-- BAMUM LETTER PHASE-E NTAP -->
+      <map code="0x169cf" name="bamum92623"/><!-- BAMUM LETTER PHASE-E YEUAET -->
+      <map code="0x169d0" name="bamum92624"/><!-- BAMUM LETTER PHASE-E NGGUP -->
+      <map code="0x169d1" name="bamum92625"/><!-- BAMUM LETTER PHASE-E PA PEOPLE -->
+      <map code="0x169d2" name="bamum92626"/><!-- BAMUM LETTER PHASE-E FU CALL -->
+      <map code="0x169d3" name="bamum92627"/><!-- BAMUM LETTER PHASE-E FOM -->
+      <map code="0x169d4" name="bamum92628"/><!-- BAMUM LETTER PHASE-E NJEE -->
+      <map code="0x169d5" name="bamum92629"/><!-- BAMUM LETTER PHASE-E A -->
+      <map code="0x169d6" name="bamum92630"/><!-- BAMUM LETTER PHASE-E TOQ -->
+      <map code="0x169d7" name="bamum92631"/><!-- BAMUM LETTER PHASE-E O -->
+      <map code="0x169d8" name="bamum92632"/><!-- BAMUM LETTER PHASE-E I -->
+      <map code="0x169d9" name="bamum92633"/><!-- BAMUM LETTER PHASE-E LAQ -->
+      <map code="0x169da" name="bamum92634"/><!-- BAMUM LETTER PHASE-E PA PLURAL -->
+      <map code="0x169db" name="bamum92635"/><!-- BAMUM LETTER PHASE-E TAA -->
+      <map code="0x169dc" name="bamum92636"/><!-- BAMUM LETTER PHASE-E TAQ -->
+      <map code="0x169dd" name="bamum92637"/><!-- BAMUM LETTER PHASE-E NDAA MY HOUSE -->
+      <map code="0x169de" name="bamum92638"/><!-- BAMUM LETTER PHASE-E SHIQ -->
+      <map code="0x169df" name="bamum92639"/><!-- BAMUM LETTER PHASE-E YEUX -->
+      <map code="0x169e0" name="bamum92640"/><!-- BAMUM LETTER PHASE-E NGUAE -->
+      <map code="0x169e1" name="bamum92641"/><!-- BAMUM LETTER PHASE-E YUAEN -->
+      <map code="0x169e2" name="bamum92642"/><!-- BAMUM LETTER PHASE-E YOQ SWIMMING -->
+      <map code="0x169e3" name="bamum92643"/><!-- BAMUM LETTER PHASE-E YOQ COVER -->
+      <map code="0x169e4" name="bamum92644"/><!-- BAMUM LETTER PHASE-E YUQ -->
+      <map code="0x169e5" name="bamum92645"/><!-- BAMUM LETTER PHASE-E YUN -->
+      <map code="0x169e6" name="bamum92646"/><!-- BAMUM LETTER PHASE-E KEUX -->
+      <map code="0x169e7" name="bamum92647"/><!-- BAMUM LETTER PHASE-E PEUX -->
+      <map code="0x169e8" name="bamum92648"/><!-- BAMUM LETTER PHASE-E NJEE EPOCH -->
+      <map code="0x169e9" name="bamum92649"/><!-- BAMUM LETTER PHASE-E PUE -->
+      <map code="0x169ea" name="bamum92650"/><!-- BAMUM LETTER PHASE-E WUE -->
+      <map code="0x169eb" name="bamum92651"/><!-- BAMUM LETTER PHASE-E FEE -->
+      <map code="0x169ec" name="bamum92652"/><!-- BAMUM LETTER PHASE-E VEE -->
+      <map code="0x169ed" name="bamum92653"/><!-- BAMUM LETTER PHASE-E LU -->
+      <map code="0x169ee" name="bamum92654"/><!-- BAMUM LETTER PHASE-E MI -->
+      <map code="0x169ef" name="bamum92655"/><!-- BAMUM LETTER PHASE-E REUX -->
+      <map code="0x169f0" name="bamum92656"/><!-- BAMUM LETTER PHASE-E RAE -->
+      <map code="0x169f1" name="bamum92657"/><!-- BAMUM LETTER PHASE-E NGUAET -->
+      <map code="0x169f2" name="bamum92658"/><!-- BAMUM LETTER PHASE-E NGA -->
+      <map code="0x169f3" name="bamum92659"/><!-- BAMUM LETTER PHASE-E SHO -->
+      <map code="0x169f4" name="bamum92660"/><!-- BAMUM LETTER PHASE-E SHOQ -->
+      <map code="0x169f5" name="bamum92661"/><!-- BAMUM LETTER PHASE-E FU REMEDY -->
+      <map code="0x169f6" name="bamum92662"/><!-- BAMUM LETTER PHASE-E NA -->
+      <map code="0x169f7" name="bamum92663"/><!-- BAMUM LETTER PHASE-E PI -->
+      <map code="0x169f8" name="bamum92664"/><!-- BAMUM LETTER PHASE-E LOQ -->
+      <map code="0x169f9" name="bamum92665"/><!-- BAMUM LETTER PHASE-E KO -->
+      <map code="0x169fa" name="bamum92666"/><!-- BAMUM LETTER PHASE-E MEN -->
+      <map code="0x169fb" name="bamum92667"/><!-- BAMUM LETTER PHASE-E MA -->
+      <map code="0x169fc" name="bamum92668"/><!-- BAMUM LETTER PHASE-E MAQ -->
+      <map code="0x169fd" name="bamum92669"/><!-- BAMUM LETTER PHASE-E TEU -->
+      <map code="0x169fe" name="bamum92670"/><!-- BAMUM LETTER PHASE-E KI -->
+      <map code="0x169ff" name="bamum92671"/><!-- BAMUM LETTER PHASE-E MON -->
+      <map code="0x16a00" name="bamum92672"/><!-- BAMUM LETTER PHASE-E TEN -->
+      <map code="0x16a01" name="bamum92673"/><!-- BAMUM LETTER PHASE-E FAQ -->
+      <map code="0x16a02" name="bamum92674"/><!-- BAMUM LETTER PHASE-E GHOM -->
+      <map code="0x16a03" name="bamum92675"/><!-- BAMUM LETTER PHASE-F KA -->
+      <map code="0x16a04" name="bamum92676"/><!-- BAMUM LETTER PHASE-F U -->
+      <map code="0x16a05" name="bamum92677"/><!-- BAMUM LETTER PHASE-F KU -->
+      <map code="0x16a06" name="bamum92678"/><!-- BAMUM LETTER PHASE-F EE -->
+      <map code="0x16a07" name="bamum92679"/><!-- BAMUM LETTER PHASE-F REE -->
+      <map code="0x16a08" name="bamum92680"/><!-- BAMUM LETTER PHASE-F TAE -->
+      <map code="0x16a09" name="bamum92681"/><!-- BAMUM LETTER PHASE-F NYI -->
+      <map code="0x16a0a" name="bamum92682"/><!-- BAMUM LETTER PHASE-F LA -->
+      <map code="0x16a0b" name="bamum92683"/><!-- BAMUM LETTER PHASE-F RII -->
+      <map code="0x16a0c" name="bamum92684"/><!-- BAMUM LETTER PHASE-F RIEE -->
+      <map code="0x16a0d" name="bamum92685"/><!-- BAMUM LETTER PHASE-F MEEEE -->
+      <map code="0x16a0e" name="bamum92686"/><!-- BAMUM LETTER PHASE-F TAA -->
+      <map code="0x16a0f" name="bamum92687"/><!-- BAMUM LETTER PHASE-F NDAA -->
+      <map code="0x16a10" name="bamum92688"/><!-- BAMUM LETTER PHASE-F NJAEM -->
+      <map code="0x16a11" name="bamum92689"/><!-- BAMUM LETTER PHASE-F M -->
+      <map code="0x16a12" name="bamum92690"/><!-- BAMUM LETTER PHASE-F SUU -->
+      <map code="0x16a13" name="bamum92691"/><!-- BAMUM LETTER PHASE-F SHII -->
+      <map code="0x16a14" name="bamum92692"/><!-- BAMUM LETTER PHASE-F SI -->
+      <map code="0x16a15" name="bamum92693"/><!-- BAMUM LETTER PHASE-F SEUX -->
+      <map code="0x16a16" name="bamum92694"/><!-- BAMUM LETTER PHASE-F KYEE -->
+      <map code="0x16a17" name="bamum92695"/><!-- BAMUM LETTER PHASE-F KET -->
+      <map code="0x16a18" name="bamum92696"/><!-- BAMUM LETTER PHASE-F NUAE -->
+      <map code="0x16a19" name="bamum92697"/><!-- BAMUM LETTER PHASE-F NU -->
+      <map code="0x16a1a" name="bamum92698"/><!-- BAMUM LETTER PHASE-F NJUAE -->
+      <map code="0x16a1b" name="bamum92699"/><!-- BAMUM LETTER PHASE-F YOQ -->
+      <map code="0x16a1c" name="bamum92700"/><!-- BAMUM LETTER PHASE-F SHU -->
+      <map code="0x16a1d" name="bamum92701"/><!-- BAMUM LETTER PHASE-F YA -->
+      <map code="0x16a1e" name="bamum92702"/><!-- BAMUM LETTER PHASE-F NSHA -->
+      <map code="0x16a1f" name="bamum92703"/><!-- BAMUM LETTER PHASE-F PEUX -->
+      <map code="0x16a20" name="bamum92704"/><!-- BAMUM LETTER PHASE-F NTEE -->
+      <map code="0x16a21" name="bamum92705"/><!-- BAMUM LETTER PHASE-F WUE -->
+      <map code="0x16a22" name="bamum92706"/><!-- BAMUM LETTER PHASE-F PEE -->
+      <map code="0x16a23" name="bamum92707"/><!-- BAMUM LETTER PHASE-F RU -->
+      <map code="0x16a24" name="bamum92708"/><!-- BAMUM LETTER PHASE-F NI -->
+      <map code="0x16a25" name="bamum92709"/><!-- BAMUM LETTER PHASE-F REUX -->
+      <map code="0x16a26" name="bamum92710"/><!-- BAMUM LETTER PHASE-F KEN -->
+      <map code="0x16a27" name="bamum92711"/><!-- BAMUM LETTER PHASE-F NGKWAEN -->
+      <map code="0x16a28" name="bamum92712"/><!-- BAMUM LETTER PHASE-F NGGA -->
+      <map code="0x16a29" name="bamum92713"/><!-- BAMUM LETTER PHASE-F SHO -->
+      <map code="0x16a2a" name="bamum92714"/><!-- BAMUM LETTER PHASE-F PUAE -->
+      <map code="0x16a2b" name="bamum92715"/><!-- BAMUM LETTER PHASE-F FOM -->
+      <map code="0x16a2c" name="bamum92716"/><!-- BAMUM LETTER PHASE-F WA -->
+      <map code="0x16a2d" name="bamum92717"/><!-- BAMUM LETTER PHASE-F LI -->
+      <map code="0x16a2e" name="bamum92718"/><!-- BAMUM LETTER PHASE-F LOQ -->
+      <map code="0x16a2f" name="bamum92719"/><!-- BAMUM LETTER PHASE-F KO -->
+      <map code="0x16a30" name="bamum92720"/><!-- BAMUM LETTER PHASE-F MBEN -->
+      <map code="0x16a31" name="bamum92721"/><!-- BAMUM LETTER PHASE-F REN -->
+      <map code="0x16a32" name="bamum92722"/><!-- BAMUM LETTER PHASE-F MA -->
+      <map code="0x16a33" name="bamum92723"/><!-- BAMUM LETTER PHASE-F MO -->
+      <map code="0x16a34" name="bamum92724"/><!-- BAMUM LETTER PHASE-F MBAA -->
+      <map code="0x16a35" name="bamum92725"/><!-- BAMUM LETTER PHASE-F TET -->
+      <map code="0x16a36" name="bamum92726"/><!-- BAMUM LETTER PHASE-F KPA -->
+      <map code="0x16a37" name="bamum92727"/><!-- BAMUM LETTER PHASE-F SAMBA -->
+      <map code="0x16a38" name="bamum92728"/><!-- BAMUM LETTER PHASE-F VUEQ -->
+    </cmap_format_12>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1600" lsb="0"/>
+    <mtx name="bamum42656" width="1462" lsb="62"/>
+    <mtx name="bamum42657" width="1636" lsb="180"/>
+    <mtx name="bamum42658" width="1134" lsb="96"/>
+    <mtx name="bamum42659" width="1372" lsb="87"/>
+    <mtx name="bamum42660" width="1486" lsb="50"/>
+    <mtx name="bamum42661" width="1234" lsb="85"/>
+    <mtx name="bamum42662" width="1204" lsb="108"/>
+    <mtx name="bamum42663" width="1282" lsb="50"/>
+    <mtx name="bamum42664" width="1134" lsb="67"/>
+    <mtx name="bamum42665" width="1450" lsb="69"/>
+    <mtx name="bamum42666" width="1334" lsb="50"/>
+    <mtx name="bamum42667" width="1292" lsb="50"/>
+    <mtx name="bamum42668" width="1430" lsb="101"/>
+    <mtx name="bamum42669" width="1234" lsb="130"/>
+    <mtx name="bamum42670" width="1202" lsb="127"/>
+    <mtx name="bamum42671" width="1128" lsb="134"/>
+    <mtx name="bamum42672" width="1366" lsb="123"/>
+    <mtx name="bamum42673" width="1168" lsb="130"/>
+    <mtx name="bamum42674" width="1248" lsb="50"/>
+    <mtx name="bamum42675" width="1142" lsb="120"/>
+    <mtx name="bamum42676" width="1476" lsb="50"/>
+    <mtx name="bamum42677" width="1242" lsb="140"/>
+    <mtx name="bamum42678" width="1552" lsb="107"/>
+    <mtx name="bamum42679" width="1504" lsb="50"/>
+    <mtx name="bamum42680" width="1614" lsb="144"/>
+    <mtx name="bamum42681" width="1022" lsb="108"/>
+    <mtx name="bamum42682" width="1306" lsb="97"/>
+    <mtx name="bamum42683" width="1296" lsb="50"/>
+    <mtx name="bamum42684" width="1296" lsb="88"/>
+    <mtx name="bamum42685" width="1272" lsb="87"/>
+    <mtx name="bamum42686" width="1546" lsb="180"/>
+    <mtx name="bamum42687" width="1326" lsb="119"/>
+    <mtx name="bamum42688" width="1316" lsb="144"/>
+    <mtx name="bamum42689" width="1316" lsb="144"/>
+    <mtx name="bamum42690" width="1066" lsb="50"/>
+    <mtx name="bamum42691" width="1592" lsb="50"/>
+    <mtx name="bamum42692" width="1490" lsb="162"/>
+    <mtx name="bamum42693" width="1302" lsb="97"/>
+    <mtx name="bamum42694" width="1130" lsb="122"/>
+    <mtx name="bamum42695" width="1286" lsb="74"/>
+    <mtx name="bamum42696" width="1450" lsb="144"/>
+    <mtx name="bamum42697" width="1158" lsb="50"/>
+    <mtx name="bamum42698" width="1568" lsb="50"/>
+    <mtx name="bamum42699" width="1174" lsb="50"/>
+    <mtx name="bamum42700" width="1000" lsb="62"/>
+    <mtx name="bamum42701" width="1146" lsb="93"/>
+    <mtx name="bamum42702" width="1300" lsb="50"/>
+    <mtx name="bamum42703" width="1420" lsb="65"/>
+    <mtx name="bamum42704" width="992" lsb="126"/>
+    <mtx name="bamum42705" width="1306" lsb="97"/>
+    <mtx name="bamum42706" width="1074" lsb="50"/>
+    <mtx name="bamum42707" width="1334" lsb="50"/>
+    <mtx name="bamum42708" width="1518" lsb="146"/>
+    <mtx name="bamum42709" width="1134" lsb="148"/>
+    <mtx name="bamum42710" width="1208" lsb="160"/>
+    <mtx name="bamum42711" width="1458" lsb="128"/>
+    <mtx name="bamum42712" width="1492" lsb="56"/>
+    <mtx name="bamum42713" width="1200" lsb="50"/>
+    <mtx name="bamum42714" width="1098" lsb="108"/>
+    <mtx name="bamum42715" width="1356" lsb="180"/>
+    <mtx name="bamum42716" width="1270" lsb="127"/>
+    <mtx name="bamum42717" width="1506" lsb="72"/>
+    <mtx name="bamum42718" width="1214" lsb="160"/>
+    <mtx name="bamum42719" width="1300" lsb="50"/>
+    <mtx name="bamum42720" width="1418" lsb="50"/>
+    <mtx name="bamum42721" width="1870" lsb="56"/>
+    <mtx name="bamum42722" width="1112" lsb="84"/>
+    <mtx name="bamum42723" width="1216" lsb="160"/>
+    <mtx name="bamum42724" width="1290" lsb="50"/>
+    <mtx name="bamum42725" width="1380" lsb="131"/>
+    <mtx name="bamum42726" width="1068" lsb="74"/>
+    <mtx name="bamum42727" width="1068" lsb="74"/>
+    <mtx name="bamum42728" width="1032" lsb="51"/>
+    <mtx name="bamum42729" width="1068" lsb="74"/>
+    <mtx name="bamum42730" width="1068" lsb="74"/>
+    <mtx name="bamum42731" width="1106" lsb="64"/>
+    <mtx name="bamum42732" width="970" lsb="54"/>
+    <mtx name="bamum42733" width="1124" lsb="67"/>
+    <mtx name="bamum42734" width="1172" lsb="102"/>
+    <mtx name="bamum42735" width="1112" lsb="63"/>
+    <mtx name="bamum42736" width="200" lsb="50"/>
+    <mtx name="bamum42737" width="200" lsb="50"/>
+    <mtx name="bamum42738" width="1264" lsb="144"/>
+    <mtx name="bamum42739" width="854" lsb="50"/>
+    <mtx name="bamum42740" width="1556" lsb="50"/>
+    <mtx name="bamum42741" width="1006" lsb="84"/>
+    <mtx name="bamum42742" width="1620" lsb="61"/>
+    <mtx name="bamum42743" width="1422" lsb="58"/>
+    <mtx name="bamum92160" width="1488" lsb="82"/>
+    <mtx name="bamum92161" width="1842" lsb="82"/>
+    <mtx name="bamum92162" width="1478" lsb="82"/>
+    <mtx name="bamum92163" width="1076" lsb="82"/>
+    <mtx name="bamum92164" width="2040" lsb="88"/>
+    <mtx name="bamum92165" width="1496" lsb="82"/>
+    <mtx name="bamum92166" width="1874" lsb="82"/>
+    <mtx name="bamum92167" width="1554" lsb="82"/>
+    <mtx name="bamum92168" width="1426" lsb="82"/>
+    <mtx name="bamum92169" width="1478" lsb="82"/>
+    <mtx name="bamum92170" width="1540" lsb="82"/>
+    <mtx name="bamum92171" width="1254" lsb="82"/>
+    <mtx name="bamum92172" width="1774" lsb="82"/>
+    <mtx name="bamum92173" width="1268" lsb="52"/>
+    <mtx name="bamum92174" width="868" lsb="82"/>
+    <mtx name="bamum92175" width="1442" lsb="82"/>
+    <mtx name="bamum92176" width="1508" lsb="82"/>
+    <mtx name="bamum92177" width="2200" lsb="82"/>
+    <mtx name="bamum92178" width="1884" lsb="82"/>
+    <mtx name="bamum92179" width="1106" lsb="122"/>
+    <mtx name="bamum92180" width="1646" lsb="162"/>
+    <mtx name="bamum92181" width="1266" lsb="82"/>
+    <mtx name="bamum92182" width="1454" lsb="82"/>
+    <mtx name="bamum92183" width="966" lsb="82"/>
+    <mtx name="bamum92184" width="1146" lsb="52"/>
+    <mtx name="bamum92185" width="890" lsb="82"/>
+    <mtx name="bamum92186" width="1288" lsb="82"/>
+    <mtx name="bamum92187" width="1150" lsb="122"/>
+    <mtx name="bamum92188" width="850" lsb="82"/>
+    <mtx name="bamum92189" width="1542" lsb="82"/>
+    <mtx name="bamum92190" width="1070" lsb="82"/>
+    <mtx name="bamum92191" width="1608" lsb="82"/>
+    <mtx name="bamum92192" width="2172" lsb="82"/>
+    <mtx name="bamum92193" width="1988" lsb="82"/>
+    <mtx name="bamum92194" width="1150" lsb="122"/>
+    <mtx name="bamum92195" width="812" lsb="82"/>
+    <mtx name="bamum92196" width="1216" lsb="82"/>
+    <mtx name="bamum92197" width="2292" lsb="82"/>
+    <mtx name="bamum92198" width="2354" lsb="82"/>
+    <mtx name="bamum92199" width="1076" lsb="82"/>
+    <mtx name="bamum92200" width="1724" lsb="93"/>
+    <mtx name="bamum92201" width="1578" lsb="162"/>
+    <mtx name="bamum92202" width="1484" lsb="82"/>
+    <mtx name="bamum92203" width="1392" lsb="162"/>
+    <mtx name="bamum92204" width="1176" lsb="82"/>
+    <mtx name="bamum92205" width="1448" lsb="82"/>
+    <mtx name="bamum92206" width="1074" lsb="82"/>
+    <mtx name="bamum92207" width="1480" lsb="82"/>
+    <mtx name="bamum92208" width="1412" lsb="82"/>
+    <mtx name="bamum92209" width="988" lsb="91"/>
+    <mtx name="bamum92210" width="1108" lsb="82"/>
+    <mtx name="bamum92211" width="1656" lsb="88"/>
+    <mtx name="bamum92212" width="980" lsb="82"/>
+    <mtx name="bamum92213" width="908" lsb="82"/>
+    <mtx name="bamum92214" width="1220" lsb="82"/>
+    <mtx name="bamum92215" width="1122" lsb="82"/>
+    <mtx name="bamum92216" width="1740" lsb="82"/>
+    <mtx name="bamum92217" width="1482" lsb="82"/>
+    <mtx name="bamum92218" width="1660" lsb="93"/>
+    <mtx name="bamum92219" width="1568" lsb="82"/>
+    <mtx name="bamum92220" width="1264" lsb="82"/>
+    <mtx name="bamum92221" width="1120" lsb="82"/>
+    <mtx name="bamum92222" width="1476" lsb="82"/>
+    <mtx name="bamum92223" width="1528" lsb="82"/>
+    <mtx name="bamum92224" width="1568" lsb="122"/>
+    <mtx name="bamum92225" width="2288" lsb="82"/>
+    <mtx name="bamum92226" width="1192" lsb="82"/>
+    <mtx name="bamum92227" width="2084" lsb="82"/>
+    <mtx name="bamum92228" width="1368" lsb="52"/>
+    <mtx name="bamum92229" width="1216" lsb="82"/>
+    <mtx name="bamum92230" width="1500" lsb="82"/>
+    <mtx name="bamum92231" width="1076" lsb="82"/>
+    <mtx name="bamum92232" width="1528" lsb="82"/>
+    <mtx name="bamum92233" width="958" lsb="68"/>
+    <mtx name="bamum92234" width="1306" lsb="82"/>
+    <mtx name="bamum92235" width="1654" lsb="82"/>
+    <mtx name="bamum92236" width="1350" lsb="82"/>
+    <mtx name="bamum92237" width="1792" lsb="82"/>
+    <mtx name="bamum92238" width="1714" lsb="96"/>
+    <mtx name="bamum92239" width="936" lsb="122"/>
+    <mtx name="bamum92240" width="860" lsb="88"/>
+    <mtx name="bamum92241" width="1040" lsb="82"/>
+    <mtx name="bamum92242" width="1820" lsb="82"/>
+    <mtx name="bamum92243" width="1048" lsb="162"/>
+    <mtx name="bamum92244" width="1100" lsb="82"/>
+    <mtx name="bamum92245" width="1342" lsb="82"/>
+    <mtx name="bamum92246" width="1310" lsb="162"/>
+    <mtx name="bamum92247" width="1566" lsb="82"/>
+    <mtx name="bamum92248" width="1542" lsb="82"/>
+    <mtx name="bamum92249" width="1458" lsb="82"/>
+    <mtx name="bamum92250" width="1580" lsb="82"/>
+    <mtx name="bamum92251" width="1888" lsb="82"/>
+    <mtx name="bamum92252" width="1710" lsb="82"/>
+    <mtx name="bamum92253" width="1824" lsb="82"/>
+    <mtx name="bamum92254" width="1918" lsb="50"/>
+    <mtx name="bamum92255" width="1786" lsb="82"/>
+    <mtx name="bamum92256" width="1368" lsb="52"/>
+    <mtx name="bamum92257" width="658" lsb="82"/>
+    <mtx name="bamum92258" width="1766" lsb="82"/>
+    <mtx name="bamum92259" width="1868" lsb="82"/>
+    <mtx name="bamum92260" width="1382" lsb="162"/>
+    <mtx name="bamum92261" width="1166" lsb="82"/>
+    <mtx name="bamum92262" width="1820" lsb="50"/>
+    <mtx name="bamum92263" width="1584" lsb="162"/>
+    <mtx name="bamum92264" width="1724" lsb="82"/>
+    <mtx name="bamum92265" width="1476" lsb="82"/>
+    <mtx name="bamum92266" width="1034" lsb="82"/>
+    <mtx name="bamum92267" width="2018" lsb="82"/>
+    <mtx name="bamum92268" width="2264" lsb="50"/>
+    <mtx name="bamum92269" width="1346" lsb="82"/>
+    <mtx name="bamum92270" width="1302" lsb="82"/>
+    <mtx name="bamum92271" width="1100" lsb="82"/>
+    <mtx name="bamum92272" width="1186" lsb="82"/>
+    <mtx name="bamum92273" width="1388" lsb="82"/>
+    <mtx name="bamum92274" width="1152" lsb="82"/>
+    <mtx name="bamum92275" width="1260" lsb="82"/>
+    <mtx name="bamum92276" width="1428" lsb="162"/>
+    <mtx name="bamum92277" width="1664" lsb="82"/>
+    <mtx name="bamum92278" width="1786" lsb="88"/>
+    <mtx name="bamum92279" width="1934" lsb="82"/>
+    <mtx name="bamum92280" width="1904" lsb="82"/>
+    <mtx name="bamum92281" width="2102" lsb="82"/>
+    <mtx name="bamum92282" width="1506" lsb="82"/>
+    <mtx name="bamum92283" width="1140" lsb="162"/>
+    <mtx name="bamum92284" width="1232" lsb="82"/>
+    <mtx name="bamum92285" width="1500" lsb="93"/>
+    <mtx name="bamum92286" width="1766" lsb="82"/>
+    <mtx name="bamum92287" width="1276" lsb="82"/>
+    <mtx name="bamum92288" width="1236" lsb="162"/>
+    <mtx name="bamum92289" width="1504" lsb="162"/>
+    <mtx name="bamum92290" width="1444" lsb="82"/>
+    <mtx name="bamum92291" width="1412" lsb="82"/>
+    <mtx name="bamum92292" width="1474" lsb="82"/>
+    <mtx name="bamum92293" width="2132" lsb="93"/>
+    <mtx name="bamum92294" width="1004" lsb="122"/>
+    <mtx name="bamum92295" width="1328" lsb="82"/>
+    <mtx name="bamum92296" width="1336" lsb="99"/>
+    <mtx name="bamum92297" width="1036" lsb="82"/>
+    <mtx name="bamum92298" width="1632" lsb="82"/>
+    <mtx name="bamum92299" width="2040" lsb="162"/>
+    <mtx name="bamum92300" width="2206" lsb="82"/>
+    <mtx name="bamum92301" width="1736" lsb="82"/>
+    <mtx name="bamum92302" width="1462" lsb="82"/>
+    <mtx name="bamum92303" width="1032" lsb="82"/>
+    <mtx name="bamum92304" width="1676" lsb="82"/>
+    <mtx name="bamum92305" width="2622" lsb="82"/>
+    <mtx name="bamum92306" width="1900" lsb="162"/>
+    <mtx name="bamum92307" width="1654" lsb="83"/>
+    <mtx name="bamum92308" width="948" lsb="82"/>
+    <mtx name="bamum92309" width="1854" lsb="82"/>
+    <mtx name="bamum92310" width="1714" lsb="82"/>
+    <mtx name="bamum92311" width="1768" lsb="82"/>
+    <mtx name="bamum92312" width="2832" lsb="82"/>
+    <mtx name="bamum92313" width="2500" lsb="162"/>
+    <mtx name="bamum92314" width="2058" lsb="82"/>
+    <mtx name="bamum92315" width="1612" lsb="82"/>
+    <mtx name="bamum92316" width="1110" lsb="122"/>
+    <mtx name="bamum92317" width="1268" lsb="162"/>
+    <mtx name="bamum92318" width="836" lsb="82"/>
+    <mtx name="bamum92319" width="888" lsb="82"/>
+    <mtx name="bamum92320" width="1932" lsb="82"/>
+    <mtx name="bamum92321" width="1562" lsb="162"/>
+    <mtx name="bamum92322" width="1370" lsb="82"/>
+    <mtx name="bamum92323" width="1726" lsb="82"/>
+    <mtx name="bamum92324" width="1296" lsb="82"/>
+    <mtx name="bamum92325" width="1390" lsb="82"/>
+    <mtx name="bamum92326" width="1072" lsb="92"/>
+    <mtx name="bamum92327" width="1556" lsb="82"/>
+    <mtx name="bamum92328" width="1498" lsb="82"/>
+    <mtx name="bamum92329" width="1642" lsb="162"/>
+    <mtx name="bamum92330" width="1482" lsb="82"/>
+    <mtx name="bamum92331" width="1762" lsb="162"/>
+    <mtx name="bamum92332" width="1416" lsb="162"/>
+    <mtx name="bamum92333" width="1912" lsb="82"/>
+    <mtx name="bamum92334" width="1488" lsb="82"/>
+    <mtx name="bamum92335" width="1276" lsb="82"/>
+    <mtx name="bamum92336" width="1836" lsb="88"/>
+    <mtx name="bamum92337" width="1288" lsb="122"/>
+    <mtx name="bamum92338" width="1424" lsb="82"/>
+    <mtx name="bamum92339" width="1140" lsb="82"/>
+    <mtx name="bamum92340" width="916" lsb="122"/>
+    <mtx name="bamum92341" width="1710" lsb="82"/>
+    <mtx name="bamum92342" width="1520" lsb="82"/>
+    <mtx name="bamum92343" width="1518" lsb="82"/>
+    <mtx name="bamum92344" width="1944" lsb="82"/>
+    <mtx name="bamum92345" width="1346" lsb="82"/>
+    <mtx name="bamum92346" width="1648" lsb="82"/>
+    <mtx name="bamum92347" width="1412" lsb="88"/>
+    <mtx name="bamum92348" width="1466" lsb="82"/>
+    <mtx name="bamum92349" width="1844" lsb="122"/>
+    <mtx name="bamum92350" width="1778" lsb="82"/>
+    <mtx name="bamum92351" width="1762" lsb="82"/>
+    <mtx name="bamum92352" width="1538" lsb="82"/>
+    <mtx name="bamum92353" width="2230" lsb="82"/>
+    <mtx name="bamum92354" width="1588" lsb="82"/>
+    <mtx name="bamum92355" width="1068" lsb="162"/>
+    <mtx name="bamum92356" width="1312" lsb="82"/>
+    <mtx name="bamum92357" width="900" lsb="82"/>
+    <mtx name="bamum92358" width="2408" lsb="82"/>
+    <mtx name="bamum92359" width="1684" lsb="82"/>
+    <mtx name="bamum92360" width="1752" lsb="82"/>
+    <mtx name="bamum92361" width="1590" lsb="82"/>
+    <mtx name="bamum92362" width="2018" lsb="82"/>
+    <mtx name="bamum92363" width="1844" lsb="82"/>
+    <mtx name="bamum92364" width="1398" lsb="82"/>
+    <mtx name="bamum92365" width="1452" lsb="162"/>
+    <mtx name="bamum92366" width="1182" lsb="82"/>
+    <mtx name="bamum92367" width="1042" lsb="82"/>
+    <mtx name="bamum92368" width="1864" lsb="82"/>
+    <mtx name="bamum92369" width="1746" lsb="82"/>
+    <mtx name="bamum92370" width="1118" lsb="82"/>
+    <mtx name="bamum92371" width="1692" lsb="82"/>
+    <mtx name="bamum92372" width="1918" lsb="82"/>
+    <mtx name="bamum92373" width="1440" lsb="162"/>
+    <mtx name="bamum92374" width="1604" lsb="162"/>
+    <mtx name="bamum92375" width="1582" lsb="162"/>
+    <mtx name="bamum92376" width="2138" lsb="90"/>
+    <mtx name="bamum92377" width="1544" lsb="82"/>
+    <mtx name="bamum92378" width="1038" lsb="82"/>
+    <mtx name="bamum92379" width="1138" lsb="82"/>
+    <mtx name="bamum92380" width="2120" lsb="82"/>
+    <mtx name="bamum92381" width="1740" lsb="82"/>
+    <mtx name="bamum92382" width="1914" lsb="82"/>
+    <mtx name="bamum92383" width="1322" lsb="162"/>
+    <mtx name="bamum92384" width="1568" lsb="82"/>
+    <mtx name="bamum92385" width="1900" lsb="162"/>
+    <mtx name="bamum92386" width="918" lsb="82"/>
+    <mtx name="bamum92387" width="764" lsb="82"/>
+    <mtx name="bamum92388" width="1160" lsb="82"/>
+    <mtx name="bamum92389" width="1854" lsb="82"/>
+    <mtx name="bamum92390" width="1824" lsb="82"/>
+    <mtx name="bamum92391" width="1514" lsb="82"/>
+    <mtx name="bamum92392" width="1472" lsb="82"/>
+    <mtx name="bamum92393" width="1184" lsb="82"/>
+    <mtx name="bamum92394" width="1266" lsb="122"/>
+    <mtx name="bamum92395" width="1192" lsb="82"/>
+    <mtx name="bamum92396" width="1140" lsb="82"/>
+    <mtx name="bamum92397" width="1544" lsb="82"/>
+    <mtx name="bamum92398" width="1312" lsb="82"/>
+    <mtx name="bamum92399" width="1672" lsb="180"/>
+    <mtx name="bamum92400" width="1756" lsb="82"/>
+    <mtx name="bamum92401" width="1556" lsb="82"/>
+    <mtx name="bamum92402" width="1644" lsb="82"/>
+    <mtx name="bamum92403" width="1454" lsb="82"/>
+    <mtx name="bamum92404" width="1660" lsb="82"/>
+    <mtx name="bamum92405" width="1484" lsb="82"/>
+    <mtx name="bamum92406" width="1442" lsb="82"/>
+    <mtx name="bamum92407" width="1450" lsb="82"/>
+    <mtx name="bamum92408" width="1140" lsb="82"/>
+    <mtx name="bamum92409" width="1290" lsb="82"/>
+    <mtx name="bamum92410" width="1200" lsb="82"/>
+    <mtx name="bamum92411" width="934" lsb="82"/>
+    <mtx name="bamum92412" width="1144" lsb="82"/>
+    <mtx name="bamum92413" width="1620" lsb="82"/>
+    <mtx name="bamum92414" width="1068" lsb="82"/>
+    <mtx name="bamum92415" width="1428" lsb="122"/>
+    <mtx name="bamum92416" width="1288" lsb="82"/>
+    <mtx name="bamum92417" width="1140" lsb="82"/>
+    <mtx name="bamum92418" width="1340" lsb="82"/>
+    <mtx name="bamum92419" width="978" lsb="82"/>
+    <mtx name="bamum92420" width="1676" lsb="82"/>
+    <mtx name="bamum92421" width="1302" lsb="162"/>
+    <mtx name="bamum92422" width="1978" lsb="82"/>
+    <mtx name="bamum92423" width="1650" lsb="83"/>
+    <mtx name="bamum92424" width="1976" lsb="82"/>
+    <mtx name="bamum92425" width="1030" lsb="82"/>
+    <mtx name="bamum92426" width="1534" lsb="82"/>
+    <mtx name="bamum92427" width="1472" lsb="82"/>
+    <mtx name="bamum92428" width="1340" lsb="82"/>
+    <mtx name="bamum92429" width="1918" lsb="82"/>
+    <mtx name="bamum92430" width="1144" lsb="82"/>
+    <mtx name="bamum92431" width="1662" lsb="82"/>
+    <mtx name="bamum92432" width="1796" lsb="82"/>
+    <mtx name="bamum92433" width="1438" lsb="82"/>
+    <mtx name="bamum92434" width="1324" lsb="82"/>
+    <mtx name="bamum92435" width="1892" lsb="88"/>
+    <mtx name="bamum92436" width="1314" lsb="82"/>
+    <mtx name="bamum92437" width="1482" lsb="82"/>
+    <mtx name="bamum92438" width="1340" lsb="78"/>
+    <mtx name="bamum92439" width="1814" lsb="82"/>
+    <mtx name="bamum92440" width="1280" lsb="162"/>
+    <mtx name="bamum92441" width="1474" lsb="82"/>
+    <mtx name="bamum92442" width="1376" lsb="82"/>
+    <mtx name="bamum92443" width="1896" lsb="82"/>
+    <mtx name="bamum92444" width="1724" lsb="82"/>
+    <mtx name="bamum92445" width="1308" lsb="82"/>
+    <mtx name="bamum92446" width="1568" lsb="82"/>
+    <mtx name="bamum92447" width="1308" lsb="82"/>
+    <mtx name="bamum92448" width="1316" lsb="82"/>
+    <mtx name="bamum92449" width="1744" lsb="122"/>
+    <mtx name="bamum92450" width="1152" lsb="122"/>
+    <mtx name="bamum92451" width="982" lsb="82"/>
+    <mtx name="bamum92452" width="1136" lsb="82"/>
+    <mtx name="bamum92453" width="982" lsb="88"/>
+    <mtx name="bamum92454" width="1258" lsb="162"/>
+    <mtx name="bamum92455" width="1404" lsb="82"/>
+    <mtx name="bamum92456" width="1342" lsb="162"/>
+    <mtx name="bamum92457" width="1612" lsb="82"/>
+    <mtx name="bamum92458" width="1688" lsb="82"/>
+    <mtx name="bamum92459" width="1766" lsb="82"/>
+    <mtx name="bamum92460" width="1544" lsb="82"/>
+    <mtx name="bamum92461" width="1494" lsb="82"/>
+    <mtx name="bamum92462" width="1426" lsb="162"/>
+    <mtx name="bamum92463" width="1552" lsb="82"/>
+    <mtx name="bamum92464" width="1022" lsb="83"/>
+    <mtx name="bamum92465" width="686" lsb="82"/>
+    <mtx name="bamum92466" width="936" lsb="82"/>
+    <mtx name="bamum92467" width="1924" lsb="162"/>
+    <mtx name="bamum92468" width="1184" lsb="82"/>
+    <mtx name="bamum92469" width="1192" lsb="82"/>
+    <mtx name="bamum92470" width="2222" lsb="82"/>
+    <mtx name="bamum92471" width="1598" lsb="162"/>
+    <mtx name="bamum92472" width="1452" lsb="82"/>
+    <mtx name="bamum92473" width="1526" lsb="82"/>
+    <mtx name="bamum92474" width="1444" lsb="162"/>
+    <mtx name="bamum92475" width="1144" lsb="82"/>
+    <mtx name="bamum92476" width="1460" lsb="82"/>
+    <mtx name="bamum92477" width="1552" lsb="82"/>
+    <mtx name="bamum92478" width="1222" lsb="82"/>
+    <mtx name="bamum92479" width="1790" lsb="122"/>
+    <mtx name="bamum92480" width="1996" lsb="82"/>
+    <mtx name="bamum92481" width="1062" lsb="162"/>
+    <mtx name="bamum92482" width="1806" lsb="82"/>
+    <mtx name="bamum92483" width="2348" lsb="82"/>
+    <mtx name="bamum92484" width="1420" lsb="122"/>
+    <mtx name="bamum92485" width="1308" lsb="162"/>
+    <mtx name="bamum92486" width="1144" lsb="82"/>
+    <mtx name="bamum92487" width="1144" lsb="82"/>
+    <mtx name="bamum92488" width="954" lsb="82"/>
+    <mtx name="bamum92489" width="974" lsb="82"/>
+    <mtx name="bamum92490" width="2032" lsb="82"/>
+    <mtx name="bamum92491" width="1604" lsb="82"/>
+    <mtx name="bamum92492" width="1242" lsb="122"/>
+    <mtx name="bamum92493" width="996" lsb="82"/>
+    <mtx name="bamum92494" width="1376" lsb="93"/>
+    <mtx name="bamum92495" width="938" lsb="122"/>
+    <mtx name="bamum92496" width="1328" lsb="122"/>
+    <mtx name="bamum92497" width="1274" lsb="88"/>
+    <mtx name="bamum92498" width="1238" lsb="162"/>
+    <mtx name="bamum92499" width="1792" lsb="82"/>
+    <mtx name="bamum92500" width="1516" lsb="82"/>
+    <mtx name="bamum92501" width="1568" lsb="82"/>
+    <mtx name="bamum92502" width="1694" lsb="162"/>
+    <mtx name="bamum92503" width="1112" lsb="82"/>
+    <mtx name="bamum92504" width="1450" lsb="82"/>
+    <mtx name="bamum92505" width="1684" lsb="88"/>
+    <mtx name="bamum92506" width="1578" lsb="82"/>
+    <mtx name="bamum92507" width="1256" lsb="82"/>
+    <mtx name="bamum92508" width="1602" lsb="82"/>
+    <mtx name="bamum92509" width="1438" lsb="162"/>
+    <mtx name="bamum92510" width="1862" lsb="82"/>
+    <mtx name="bamum92511" width="2068" lsb="82"/>
+    <mtx name="bamum92512" width="1804" lsb="82"/>
+    <mtx name="bamum92513" width="1908" lsb="90"/>
+    <mtx name="bamum92514" width="1386" lsb="82"/>
+    <mtx name="bamum92515" width="748" lsb="82"/>
+    <mtx name="bamum92516" width="1878" lsb="82"/>
+    <mtx name="bamum92517" width="1562" lsb="82"/>
+    <mtx name="bamum92518" width="1516" lsb="82"/>
+    <mtx name="bamum92519" width="1028" lsb="82"/>
+    <mtx name="bamum92520" width="1290" lsb="82"/>
+    <mtx name="bamum92521" width="1172" lsb="82"/>
+    <mtx name="bamum92522" width="1030" lsb="82"/>
+    <mtx name="bamum92523" width="914" lsb="82"/>
+    <mtx name="bamum92524" width="1556" lsb="82"/>
+    <mtx name="bamum92525" width="1630" lsb="162"/>
+    <mtx name="bamum92526" width="996" lsb="122"/>
+    <mtx name="bamum92527" width="2028" lsb="82"/>
+    <mtx name="bamum92528" width="1334" lsb="82"/>
+    <mtx name="bamum92529" width="1406" lsb="82"/>
+    <mtx name="bamum92530" width="1342" lsb="82"/>
+    <mtx name="bamum92531" width="1058" lsb="82"/>
+    <mtx name="bamum92532" width="1086" lsb="82"/>
+    <mtx name="bamum92533" width="1260" lsb="162"/>
+    <mtx name="bamum92534" width="2880" lsb="82"/>
+    <mtx name="bamum92535" width="1294" lsb="122"/>
+    <mtx name="bamum92536" width="2604" lsb="82"/>
+    <mtx name="bamum92537" width="1650" lsb="82"/>
+    <mtx name="bamum92538" width="1556" lsb="82"/>
+    <mtx name="bamum92539" width="1296" lsb="82"/>
+    <mtx name="bamum92540" width="1356" lsb="122"/>
+    <mtx name="bamum92541" width="1212" lsb="82"/>
+    <mtx name="bamum92542" width="876" lsb="83"/>
+    <mtx name="bamum92543" width="1520" lsb="162"/>
+    <mtx name="bamum92544" width="1058" lsb="122"/>
+    <mtx name="bamum92545" width="1924" lsb="82"/>
+    <mtx name="bamum92546" width="1368" lsb="82"/>
+    <mtx name="bamum92547" width="1556" lsb="82"/>
+    <mtx name="bamum92548" width="1192" lsb="88"/>
+    <mtx name="bamum92549" width="852" lsb="82"/>
+    <mtx name="bamum92550" width="1910" lsb="82"/>
+    <mtx name="bamum92551" width="1504" lsb="82"/>
+    <mtx name="bamum92552" width="1518" lsb="82"/>
+    <mtx name="bamum92553" width="1256" lsb="122"/>
+    <mtx name="bamum92554" width="1994" lsb="82"/>
+    <mtx name="bamum92555" width="906" lsb="82"/>
+    <mtx name="bamum92556" width="1628" lsb="162"/>
+    <mtx name="bamum92557" width="1538" lsb="82"/>
+    <mtx name="bamum92558" width="1364" lsb="82"/>
+    <mtx name="bamum92559" width="1492" lsb="82"/>
+    <mtx name="bamum92560" width="1256" lsb="162"/>
+    <mtx name="bamum92561" width="1240" lsb="82"/>
+    <mtx name="bamum92562" width="1224" lsb="82"/>
+    <mtx name="bamum92563" width="1316" lsb="82"/>
+    <mtx name="bamum92564" width="820" lsb="82"/>
+    <mtx name="bamum92565" width="842" lsb="82"/>
+    <mtx name="bamum92566" width="1454" lsb="82"/>
+    <mtx name="bamum92567" width="1410" lsb="82"/>
+    <mtx name="bamum92568" width="1312" lsb="84"/>
+    <mtx name="bamum92569" width="1262" lsb="82"/>
+    <mtx name="bamum92570" width="1502" lsb="82"/>
+    <mtx name="bamum92571" width="1186" lsb="82"/>
+    <mtx name="bamum92572" width="1688" lsb="82"/>
+    <mtx name="bamum92573" width="1144" lsb="82"/>
+    <mtx name="bamum92574" width="1246" lsb="82"/>
+    <mtx name="bamum92575" width="1206" lsb="82"/>
+    <mtx name="bamum92576" width="2046" lsb="93"/>
+    <mtx name="bamum92577" width="1124" lsb="82"/>
+    <mtx name="bamum92578" width="1516" lsb="82"/>
+    <mtx name="bamum92579" width="2064" lsb="123"/>
+    <mtx name="bamum92580" width="1820" lsb="82"/>
+    <mtx name="bamum92581" width="1248" lsb="82"/>
+    <mtx name="bamum92582" width="2342" lsb="82"/>
+    <mtx name="bamum92583" width="984" lsb="82"/>
+    <mtx name="bamum92584" width="1072" lsb="82"/>
+    <mtx name="bamum92585" width="1132" lsb="82"/>
+    <mtx name="bamum92586" width="1298" lsb="82"/>
+    <mtx name="bamum92587" width="1144" lsb="122"/>
+    <mtx name="bamum92588" width="988" lsb="128"/>
+    <mtx name="bamum92589" width="1624" lsb="162"/>
+    <mtx name="bamum92590" width="1828" lsb="82"/>
+    <mtx name="bamum92591" width="1512" lsb="82"/>
+    <mtx name="bamum92592" width="1278" lsb="82"/>
+    <mtx name="bamum92593" width="1256" lsb="82"/>
+    <mtx name="bamum92594" width="1650" lsb="82"/>
+    <mtx name="bamum92595" width="1384" lsb="82"/>
+    <mtx name="bamum92596" width="1856" lsb="82"/>
+    <mtx name="bamum92597" width="1546" lsb="162"/>
+    <mtx name="bamum92598" width="1454" lsb="133"/>
+    <mtx name="bamum92599" width="1658" lsb="82"/>
+    <mtx name="bamum92600" width="944" lsb="82"/>
+    <mtx name="bamum92601" width="1336" lsb="83"/>
+    <mtx name="bamum92602" width="1862" lsb="82"/>
+    <mtx name="bamum92603" width="872" lsb="82"/>
+    <mtx name="bamum92604" width="1164" lsb="82"/>
+    <mtx name="bamum92605" width="1332" lsb="82"/>
+    <mtx name="bamum92606" width="950" lsb="82"/>
+    <mtx name="bamum92607" width="1228" lsb="122"/>
+    <mtx name="bamum92608" width="1052" lsb="82"/>
+    <mtx name="bamum92609" width="1082" lsb="82"/>
+    <mtx name="bamum92610" width="1090" lsb="82"/>
+    <mtx name="bamum92611" width="1198" lsb="82"/>
+    <mtx name="bamum92612" width="1252" lsb="82"/>
+    <mtx name="bamum92613" width="1366" lsb="82"/>
+    <mtx name="bamum92614" width="1342" lsb="82"/>
+    <mtx name="bamum92615" width="1714" lsb="82"/>
+    <mtx name="bamum92616" width="1238" lsb="82"/>
+    <mtx name="bamum92617" width="1588" lsb="82"/>
+    <mtx name="bamum92618" width="1678" lsb="82"/>
+    <mtx name="bamum92619" width="1316" lsb="82"/>
+    <mtx name="bamum92620" width="1672" lsb="82"/>
+    <mtx name="bamum92621" width="1144" lsb="82"/>
+    <mtx name="bamum92622" width="1234" lsb="162"/>
+    <mtx name="bamum92623" width="1476" lsb="82"/>
+    <mtx name="bamum92624" width="1480" lsb="82"/>
+    <mtx name="bamum92625" width="1596" lsb="82"/>
+    <mtx name="bamum92626" width="1470" lsb="82"/>
+    <mtx name="bamum92627" width="2160" lsb="82"/>
+    <mtx name="bamum92628" width="1404" lsb="82"/>
+    <mtx name="bamum92629" width="1286" lsb="162"/>
+    <mtx name="bamum92630" width="894" lsb="122"/>
+    <mtx name="bamum92631" width="1408" lsb="82"/>
+    <mtx name="bamum92632" width="1554" lsb="82"/>
+    <mtx name="bamum92633" width="1056" lsb="82"/>
+    <mtx name="bamum92634" width="1276" lsb="82"/>
+    <mtx name="bamum92635" width="1176" lsb="122"/>
+    <mtx name="bamum92636" width="1450" lsb="88"/>
+    <mtx name="bamum92637" width="1416" lsb="122"/>
+    <mtx name="bamum92638" width="1314" lsb="82"/>
+    <mtx name="bamum92639" width="1172" lsb="82"/>
+    <mtx name="bamum92640" width="1120" lsb="82"/>
+    <mtx name="bamum92641" width="1328" lsb="82"/>
+    <mtx name="bamum92642" width="1840" lsb="82"/>
+    <mtx name="bamum92643" width="1266" lsb="82"/>
+    <mtx name="bamum92644" width="1266" lsb="82"/>
+    <mtx name="bamum92645" width="1512" lsb="82"/>
+    <mtx name="bamum92646" width="1570" lsb="82"/>
+    <mtx name="bamum92647" width="1454" lsb="82"/>
+    <mtx name="bamum92648" width="1424" lsb="82"/>
+    <mtx name="bamum92649" width="978" lsb="122"/>
+    <mtx name="bamum92650" width="1090" lsb="82"/>
+    <mtx name="bamum92651" width="1508" lsb="82"/>
+    <mtx name="bamum92652" width="1350" lsb="82"/>
+    <mtx name="bamum92653" width="1214" lsb="162"/>
+    <mtx name="bamum92654" width="1824" lsb="82"/>
+    <mtx name="bamum92655" width="1636" lsb="162"/>
+    <mtx name="bamum92656" width="914" lsb="82"/>
+    <mtx name="bamum92657" width="962" lsb="82"/>
+    <mtx name="bamum92658" width="1556" lsb="82"/>
+    <mtx name="bamum92659" width="874" lsb="122"/>
+    <mtx name="bamum92660" width="1612" lsb="82"/>
+    <mtx name="bamum92661" width="1664" lsb="82"/>
+    <mtx name="bamum92662" width="1288" lsb="82"/>
+    <mtx name="bamum92663" width="1856" lsb="82"/>
+    <mtx name="bamum92664" width="1118" lsb="82"/>
+    <mtx name="bamum92665" width="854" lsb="82"/>
+    <mtx name="bamum92666" width="1058" lsb="82"/>
+    <mtx name="bamum92667" width="840" lsb="82"/>
+    <mtx name="bamum92668" width="1896" lsb="82"/>
+    <mtx name="bamum92669" width="1118" lsb="82"/>
+    <mtx name="bamum92670" width="928" lsb="82"/>
+    <mtx name="bamum92671" width="1908" lsb="82"/>
+    <mtx name="bamum92672" width="1332" lsb="122"/>
+    <mtx name="bamum92673" width="1178" lsb="82"/>
+    <mtx name="bamum92674" width="914" lsb="82"/>
+    <mtx name="bamum92675" width="1626" lsb="122"/>
+    <mtx name="bamum92676" width="740" lsb="82"/>
+    <mtx name="bamum92677" width="1598" lsb="82"/>
+    <mtx name="bamum92678" width="916" lsb="82"/>
+    <mtx name="bamum92679" width="1194" lsb="82"/>
+    <mtx name="bamum92680" width="888" lsb="122"/>
+    <mtx name="bamum92681" width="1256" lsb="82"/>
+    <mtx name="bamum92682" width="1092" lsb="82"/>
+    <mtx name="bamum92683" width="912" lsb="122"/>
+    <mtx name="bamum92684" width="1304" lsb="82"/>
+    <mtx name="bamum92685" width="1658" lsb="82"/>
+    <mtx name="bamum92686" width="1178" lsb="122"/>
+    <mtx name="bamum92687" width="1016" lsb="162"/>
+    <mtx name="bamum92688" width="1418" lsb="82"/>
+    <mtx name="bamum92689" width="1292" lsb="82"/>
+    <mtx name="bamum92690" width="1644" lsb="162"/>
+    <mtx name="bamum92691" width="1448" lsb="162"/>
+    <mtx name="bamum92692" width="1472" lsb="82"/>
+    <mtx name="bamum92693" width="1172" lsb="122"/>
+    <mtx name="bamum92694" width="1334" lsb="82"/>
+    <mtx name="bamum92695" width="1410" lsb="82"/>
+    <mtx name="bamum92696" width="736" lsb="82"/>
+    <mtx name="bamum92697" width="912" lsb="122"/>
+    <mtx name="bamum92698" width="990" lsb="82"/>
+    <mtx name="bamum92699" width="1146" lsb="122"/>
+    <mtx name="bamum92700" width="1146" lsb="122"/>
+    <mtx name="bamum92701" width="1456" lsb="82"/>
+    <mtx name="bamum92702" width="2560" lsb="82"/>
+    <mtx name="bamum92703" width="1636" lsb="162"/>
+    <mtx name="bamum92704" width="1958" lsb="82"/>
+    <mtx name="bamum92705" width="1110" lsb="82"/>
+    <mtx name="bamum92706" width="1844" lsb="82"/>
+    <mtx name="bamum92707" width="878" lsb="122"/>
+    <mtx name="bamum92708" width="1216" lsb="82"/>
+    <mtx name="bamum92709" width="1062" lsb="82"/>
+    <mtx name="bamum92710" width="1296" lsb="82"/>
+    <mtx name="bamum92711" width="1264" lsb="122"/>
+    <mtx name="bamum92712" width="1102" lsb="82"/>
+    <mtx name="bamum92713" width="1042" lsb="123"/>
+    <mtx name="bamum92714" width="1760" lsb="82"/>
+    <mtx name="bamum92715" width="1454" lsb="82"/>
+    <mtx name="bamum92716" width="1412" lsb="82"/>
+    <mtx name="bamum92717" width="1126" lsb="82"/>
+    <mtx name="bamum92718" width="862" lsb="82"/>
+    <mtx name="bamum92719" width="1326" lsb="82"/>
+    <mtx name="bamum92720" width="1836" lsb="82"/>
+    <mtx name="bamum92721" width="1060" lsb="81"/>
+    <mtx name="bamum92722" width="1938" lsb="82"/>
+    <mtx name="bamum92723" width="1126" lsb="82"/>
+    <mtx name="bamum92724" width="1126" lsb="82"/>
+    <mtx name="bamum92725" width="1024" lsb="82"/>
+    <mtx name="bamum92726" width="1132" lsb="82"/>
+    <mtx name="bamum92727" width="844" lsb="82"/>
+    <mtx name="bamum92728" width="1100" lsb="82"/>
+  </hmtx>
+
+</ttFont>

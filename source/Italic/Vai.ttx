@@ -1,0 +1,1221 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="vai42240"/>
+    <GlyphID id="2" name="vai42241"/>
+    <GlyphID id="3" name="vai42242"/>
+    <GlyphID id="4" name="vai42243"/>
+    <GlyphID id="5" name="vai42244"/>
+    <GlyphID id="6" name="vai42245"/>
+    <GlyphID id="7" name="vai42246"/>
+    <GlyphID id="8" name="vai42247"/>
+    <GlyphID id="9" name="vai42248"/>
+    <GlyphID id="10" name="vai42249"/>
+    <GlyphID id="11" name="vai42250"/>
+    <GlyphID id="12" name="vai42251"/>
+    <GlyphID id="13" name="vai42252"/>
+    <GlyphID id="14" name="vai42253"/>
+    <GlyphID id="15" name="vai42254"/>
+    <GlyphID id="16" name="vai42255"/>
+    <GlyphID id="17" name="vai42256"/>
+    <GlyphID id="18" name="vai42257"/>
+    <GlyphID id="19" name="vai42258"/>
+    <GlyphID id="20" name="vai42259"/>
+    <GlyphID id="21" name="vai42260"/>
+    <GlyphID id="22" name="vai42261"/>
+    <GlyphID id="23" name="vai42262"/>
+    <GlyphID id="24" name="vai42263"/>
+    <GlyphID id="25" name="vai42264"/>
+    <GlyphID id="26" name="vai42265"/>
+    <GlyphID id="27" name="vai42266"/>
+    <GlyphID id="28" name="vai42267"/>
+    <GlyphID id="29" name="vai42268"/>
+    <GlyphID id="30" name="vai42269"/>
+    <GlyphID id="31" name="vai42270"/>
+    <GlyphID id="32" name="vai42271"/>
+    <GlyphID id="33" name="vai42272"/>
+    <GlyphID id="34" name="vai42273"/>
+    <GlyphID id="35" name="vai42274"/>
+    <GlyphID id="36" name="vai42275"/>
+    <GlyphID id="37" name="vai42276"/>
+    <GlyphID id="38" name="vai42277"/>
+    <GlyphID id="39" name="vai42278"/>
+    <GlyphID id="40" name="vai42279"/>
+    <GlyphID id="41" name="vai42280"/>
+    <GlyphID id="42" name="vai42281"/>
+    <GlyphID id="43" name="vai42282"/>
+    <GlyphID id="44" name="vai42283"/>
+    <GlyphID id="45" name="vai42284"/>
+    <GlyphID id="46" name="vai42285"/>
+    <GlyphID id="47" name="vai42286"/>
+    <GlyphID id="48" name="vai42287"/>
+    <GlyphID id="49" name="vai42288"/>
+    <GlyphID id="50" name="vai42289"/>
+    <GlyphID id="51" name="vai42290"/>
+    <GlyphID id="52" name="vai42291"/>
+    <GlyphID id="53" name="vai42292"/>
+    <GlyphID id="54" name="vai42293"/>
+    <GlyphID id="55" name="vai42294"/>
+    <GlyphID id="56" name="vai42295"/>
+    <GlyphID id="57" name="vai42296"/>
+    <GlyphID id="58" name="vai42297"/>
+    <GlyphID id="59" name="vai42298"/>
+    <GlyphID id="60" name="vai42299"/>
+    <GlyphID id="61" name="vai42300"/>
+    <GlyphID id="62" name="vai42301"/>
+    <GlyphID id="63" name="vai42302"/>
+    <GlyphID id="64" name="vai42303"/>
+    <GlyphID id="65" name="vai42304"/>
+    <GlyphID id="66" name="vai42305"/>
+    <GlyphID id="67" name="vai42306"/>
+    <GlyphID id="68" name="vai42307"/>
+    <GlyphID id="69" name="vai42308"/>
+    <GlyphID id="70" name="vai42309"/>
+    <GlyphID id="71" name="vai42310"/>
+    <GlyphID id="72" name="vai42311"/>
+    <GlyphID id="73" name="vai42312"/>
+    <GlyphID id="74" name="vai42313"/>
+    <GlyphID id="75" name="vai42314"/>
+    <GlyphID id="76" name="vai42315"/>
+    <GlyphID id="77" name="vai42316"/>
+    <GlyphID id="78" name="vai42317"/>
+    <GlyphID id="79" name="vai42318"/>
+    <GlyphID id="80" name="vai42319"/>
+    <GlyphID id="81" name="vai42320"/>
+    <GlyphID id="82" name="vai42321"/>
+    <GlyphID id="83" name="vai42322"/>
+    <GlyphID id="84" name="vai42323"/>
+    <GlyphID id="85" name="vai42324"/>
+    <GlyphID id="86" name="vai42325"/>
+    <GlyphID id="87" name="vai42326"/>
+    <GlyphID id="88" name="vai42327"/>
+    <GlyphID id="89" name="vai42328"/>
+    <GlyphID id="90" name="vai42329"/>
+    <GlyphID id="91" name="vai42330"/>
+    <GlyphID id="92" name="vai42331"/>
+    <GlyphID id="93" name="vai42332"/>
+    <GlyphID id="94" name="vai42333"/>
+    <GlyphID id="95" name="vai42334"/>
+    <GlyphID id="96" name="vai42335"/>
+    <GlyphID id="97" name="vai42336"/>
+    <GlyphID id="98" name="vai42337"/>
+    <GlyphID id="99" name="vai42338"/>
+    <GlyphID id="100" name="vai42339"/>
+    <GlyphID id="101" name="vai42340"/>
+    <GlyphID id="102" name="vai42341"/>
+    <GlyphID id="103" name="vai42342"/>
+    <GlyphID id="104" name="vai42343"/>
+    <GlyphID id="105" name="vai42344"/>
+    <GlyphID id="106" name="vai42345"/>
+    <GlyphID id="107" name="vai42346"/>
+    <GlyphID id="108" name="vai42347"/>
+    <GlyphID id="109" name="vai42348"/>
+    <GlyphID id="110" name="vai42349"/>
+    <GlyphID id="111" name="vai42350"/>
+    <GlyphID id="112" name="vai42351"/>
+    <GlyphID id="113" name="vai42352"/>
+    <GlyphID id="114" name="vai42353"/>
+    <GlyphID id="115" name="vai42354"/>
+    <GlyphID id="116" name="vai42355"/>
+    <GlyphID id="117" name="vai42356"/>
+    <GlyphID id="118" name="vai42357"/>
+    <GlyphID id="119" name="vai42358"/>
+    <GlyphID id="120" name="vai42359"/>
+    <GlyphID id="121" name="vai42360"/>
+    <GlyphID id="122" name="vai42361"/>
+    <GlyphID id="123" name="vai42362"/>
+    <GlyphID id="124" name="vai42363"/>
+    <GlyphID id="125" name="vai42364"/>
+    <GlyphID id="126" name="vai42365"/>
+    <GlyphID id="127" name="vai42366"/>
+    <GlyphID id="128" name="vai42367"/>
+    <GlyphID id="129" name="vai42368"/>
+    <GlyphID id="130" name="vai42369"/>
+    <GlyphID id="131" name="vai42370"/>
+    <GlyphID id="132" name="vai42371"/>
+    <GlyphID id="133" name="vai42372"/>
+    <GlyphID id="134" name="vai42373"/>
+    <GlyphID id="135" name="vai42374"/>
+    <GlyphID id="136" name="vai42375"/>
+    <GlyphID id="137" name="vai42376"/>
+    <GlyphID id="138" name="vai42377"/>
+    <GlyphID id="139" name="vai42378"/>
+    <GlyphID id="140" name="vai42379"/>
+    <GlyphID id="141" name="vai42380"/>
+    <GlyphID id="142" name="vai42381"/>
+    <GlyphID id="143" name="vai42382"/>
+    <GlyphID id="144" name="vai42383"/>
+    <GlyphID id="145" name="vai42384"/>
+    <GlyphID id="146" name="vai42385"/>
+    <GlyphID id="147" name="vai42386"/>
+    <GlyphID id="148" name="vai42387"/>
+    <GlyphID id="149" name="vai42388"/>
+    <GlyphID id="150" name="vai42389"/>
+    <GlyphID id="151" name="vai42390"/>
+    <GlyphID id="152" name="vai42391"/>
+    <GlyphID id="153" name="vai42392"/>
+    <GlyphID id="154" name="vai42393"/>
+    <GlyphID id="155" name="vai42394"/>
+    <GlyphID id="156" name="vai42395"/>
+    <GlyphID id="157" name="vai42396"/>
+    <GlyphID id="158" name="vai42397"/>
+    <GlyphID id="159" name="vai42398"/>
+    <GlyphID id="160" name="vai42399"/>
+    <GlyphID id="161" name="vai42400"/>
+    <GlyphID id="162" name="vai42401"/>
+    <GlyphID id="163" name="vai42402"/>
+    <GlyphID id="164" name="vai42403"/>
+    <GlyphID id="165" name="vai42404"/>
+    <GlyphID id="166" name="vai42405"/>
+    <GlyphID id="167" name="vai42406"/>
+    <GlyphID id="168" name="vai42407"/>
+    <GlyphID id="169" name="vai42408"/>
+    <GlyphID id="170" name="vai42409"/>
+    <GlyphID id="171" name="vai42410"/>
+    <GlyphID id="172" name="vai42411"/>
+    <GlyphID id="173" name="vai42412"/>
+    <GlyphID id="174" name="vai42413"/>
+    <GlyphID id="175" name="vai42414"/>
+    <GlyphID id="176" name="vai42415"/>
+    <GlyphID id="177" name="vai42416"/>
+    <GlyphID id="178" name="vai42417"/>
+    <GlyphID id="179" name="vai42418"/>
+    <GlyphID id="180" name="vai42419"/>
+    <GlyphID id="181" name="vai42420"/>
+    <GlyphID id="182" name="vai42421"/>
+    <GlyphID id="183" name="vai42422"/>
+    <GlyphID id="184" name="vai42423"/>
+    <GlyphID id="185" name="vai42424"/>
+    <GlyphID id="186" name="vai42425"/>
+    <GlyphID id="187" name="vai42426"/>
+    <GlyphID id="188" name="vai42427"/>
+    <GlyphID id="189" name="vai42428"/>
+    <GlyphID id="190" name="vai42429"/>
+    <GlyphID id="191" name="vai42430"/>
+    <GlyphID id="192" name="vai42431"/>
+    <GlyphID id="193" name="vai42432"/>
+    <GlyphID id="194" name="vai42433"/>
+    <GlyphID id="195" name="vai42434"/>
+    <GlyphID id="196" name="vai42435"/>
+    <GlyphID id="197" name="vai42436"/>
+    <GlyphID id="198" name="vai42437"/>
+    <GlyphID id="199" name="vai42438"/>
+    <GlyphID id="200" name="vai42439"/>
+    <GlyphID id="201" name="vai42440"/>
+    <GlyphID id="202" name="vai42441"/>
+    <GlyphID id="203" name="vai42442"/>
+    <GlyphID id="204" name="vai42443"/>
+    <GlyphID id="205" name="vai42444"/>
+    <GlyphID id="206" name="vai42445"/>
+    <GlyphID id="207" name="vai42446"/>
+    <GlyphID id="208" name="vai42447"/>
+    <GlyphID id="209" name="vai42448"/>
+    <GlyphID id="210" name="vai42449"/>
+    <GlyphID id="211" name="vai42450"/>
+    <GlyphID id="212" name="vai42451"/>
+    <GlyphID id="213" name="vai42452"/>
+    <GlyphID id="214" name="vai42453"/>
+    <GlyphID id="215" name="vai42454"/>
+    <GlyphID id="216" name="vai42455"/>
+    <GlyphID id="217" name="vai42456"/>
+    <GlyphID id="218" name="vai42457"/>
+    <GlyphID id="219" name="vai42458"/>
+    <GlyphID id="220" name="vai42459"/>
+    <GlyphID id="221" name="vai42460"/>
+    <GlyphID id="222" name="vai42461"/>
+    <GlyphID id="223" name="vai42462"/>
+    <GlyphID id="224" name="vai42463"/>
+    <GlyphID id="225" name="vai42464"/>
+    <GlyphID id="226" name="vai42465"/>
+    <GlyphID id="227" name="vai42466"/>
+    <GlyphID id="228" name="vai42467"/>
+    <GlyphID id="229" name="vai42468"/>
+    <GlyphID id="230" name="vai42469"/>
+    <GlyphID id="231" name="vai42470"/>
+    <GlyphID id="232" name="vai42471"/>
+    <GlyphID id="233" name="vai42472"/>
+    <GlyphID id="234" name="vai42473"/>
+    <GlyphID id="235" name="vai42474"/>
+    <GlyphID id="236" name="vai42475"/>
+    <GlyphID id="237" name="vai42476"/>
+    <GlyphID id="238" name="vai42477"/>
+    <GlyphID id="239" name="vai42478"/>
+    <GlyphID id="240" name="vai42479"/>
+    <GlyphID id="241" name="vai42480"/>
+    <GlyphID id="242" name="vai42481"/>
+    <GlyphID id="243" name="vai42482"/>
+    <GlyphID id="244" name="vai42483"/>
+    <GlyphID id="245" name="vai42484"/>
+    <GlyphID id="246" name="vai42485"/>
+    <GlyphID id="247" name="vai42486"/>
+    <GlyphID id="248" name="vai42487"/>
+    <GlyphID id="249" name="vai42488"/>
+    <GlyphID id="250" name="vai42489"/>
+    <GlyphID id="251" name="vai42490"/>
+    <GlyphID id="252" name="vai42491"/>
+    <GlyphID id="253" name="vai42492"/>
+    <GlyphID id="254" name="vai42493"/>
+    <GlyphID id="255" name="vai42494"/>
+    <GlyphID id="256" name="vai42495"/>
+    <GlyphID id="257" name="vai42496"/>
+    <GlyphID id="258" name="vai42497"/>
+    <GlyphID id="259" name="vai42498"/>
+    <GlyphID id="260" name="vai42499"/>
+    <GlyphID id="261" name="vai42500"/>
+    <GlyphID id="262" name="vai42501"/>
+    <GlyphID id="263" name="vai42502"/>
+    <GlyphID id="264" name="vai42503"/>
+    <GlyphID id="265" name="vai42504"/>
+    <GlyphID id="266" name="vai42505"/>
+    <GlyphID id="267" name="vai42506"/>
+    <GlyphID id="268" name="vai42507"/>
+    <GlyphID id="269" name="vai42508"/>
+    <GlyphID id="270" name="vai42509"/>
+    <GlyphID id="271" name="vai42510"/>
+    <GlyphID id="272" name="vai42511"/>
+    <GlyphID id="273" name="vai42512"/>
+    <GlyphID id="274" name="vai42513"/>
+    <GlyphID id="275" name="vai42514"/>
+    <GlyphID id="276" name="vai42515"/>
+    <GlyphID id="277" name="vai42516"/>
+    <GlyphID id="278" name="vai42517"/>
+    <GlyphID id="279" name="vai42518"/>
+    <GlyphID id="280" name="vai42519"/>
+    <GlyphID id="281" name="vai42520"/>
+    <GlyphID id="282" name="vai42521"/>
+    <GlyphID id="283" name="vai42522"/>
+    <GlyphID id="284" name="vai42523"/>
+    <GlyphID id="285" name="vai42524"/>
+    <GlyphID id="286" name="vai42525"/>
+    <GlyphID id="287" name="vai42526"/>
+    <GlyphID id="288" name="vai42527"/>
+    <GlyphID id="289" name="vai42528"/>
+    <GlyphID id="290" name="vai42529"/>
+    <GlyphID id="291" name="vai42530"/>
+    <GlyphID id="292" name="vai42531"/>
+    <GlyphID id="293" name="vai42532"/>
+    <GlyphID id="294" name="vai42533"/>
+    <GlyphID id="295" name="vai42534"/>
+    <GlyphID id="296" name="vai42535"/>
+    <GlyphID id="297" name="vai42536"/>
+    <GlyphID id="298" name="vai42537"/>
+    <GlyphID id="299" name="vai42538"/>
+    <GlyphID id="300" name="vai42539"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0xa500" name="vai42240"/><!-- VAI SYLLABLE EE -->
+      <map code="0xa501" name="vai42241"/><!-- VAI SYLLABLE EEN -->
+      <map code="0xa502" name="vai42242"/><!-- VAI SYLLABLE HEE -->
+      <map code="0xa503" name="vai42243"/><!-- VAI SYLLABLE WEE -->
+      <map code="0xa504" name="vai42244"/><!-- VAI SYLLABLE WEEN -->
+      <map code="0xa505" name="vai42245"/><!-- VAI SYLLABLE PEE -->
+      <map code="0xa506" name="vai42246"/><!-- VAI SYLLABLE BHEE -->
+      <map code="0xa507" name="vai42247"/><!-- VAI SYLLABLE BEE -->
+      <map code="0xa508" name="vai42248"/><!-- VAI SYLLABLE MBEE -->
+      <map code="0xa509" name="vai42249"/><!-- VAI SYLLABLE KPEE -->
+      <map code="0xa50a" name="vai42250"/><!-- VAI SYLLABLE MGBEE -->
+      <map code="0xa50b" name="vai42251"/><!-- VAI SYLLABLE GBEE -->
+      <map code="0xa50c" name="vai42252"/><!-- VAI SYLLABLE FEE -->
+      <map code="0xa50d" name="vai42253"/><!-- VAI SYLLABLE VEE -->
+      <map code="0xa50e" name="vai42254"/><!-- VAI SYLLABLE TEE -->
+      <map code="0xa50f" name="vai42255"/><!-- VAI SYLLABLE THEE -->
+      <map code="0xa510" name="vai42256"/><!-- VAI SYLLABLE DHEE -->
+      <map code="0xa511" name="vai42257"/><!-- VAI SYLLABLE DHHEE -->
+      <map code="0xa512" name="vai42258"/><!-- VAI SYLLABLE LEE -->
+      <map code="0xa513" name="vai42259"/><!-- VAI SYLLABLE REE -->
+      <map code="0xa514" name="vai42260"/><!-- VAI SYLLABLE DEE -->
+      <map code="0xa515" name="vai42261"/><!-- VAI SYLLABLE NDEE -->
+      <map code="0xa516" name="vai42262"/><!-- VAI SYLLABLE SEE -->
+      <map code="0xa517" name="vai42263"/><!-- VAI SYLLABLE SHEE -->
+      <map code="0xa518" name="vai42264"/><!-- VAI SYLLABLE ZEE -->
+      <map code="0xa519" name="vai42265"/><!-- VAI SYLLABLE ZHEE -->
+      <map code="0xa51a" name="vai42266"/><!-- VAI SYLLABLE CEE -->
+      <map code="0xa51b" name="vai42267"/><!-- VAI SYLLABLE JEE -->
+      <map code="0xa51c" name="vai42268"/><!-- VAI SYLLABLE NJEE -->
+      <map code="0xa51d" name="vai42269"/><!-- VAI SYLLABLE YEE -->
+      <map code="0xa51e" name="vai42270"/><!-- VAI SYLLABLE KEE -->
+      <map code="0xa51f" name="vai42271"/><!-- VAI SYLLABLE NGGEE -->
+      <map code="0xa520" name="vai42272"/><!-- VAI SYLLABLE GEE -->
+      <map code="0xa521" name="vai42273"/><!-- VAI SYLLABLE MEE -->
+      <map code="0xa522" name="vai42274"/><!-- VAI SYLLABLE NEE -->
+      <map code="0xa523" name="vai42275"/><!-- VAI SYLLABLE NYEE -->
+      <map code="0xa524" name="vai42276"/><!-- VAI SYLLABLE I -->
+      <map code="0xa525" name="vai42277"/><!-- VAI SYLLABLE IN -->
+      <map code="0xa526" name="vai42278"/><!-- VAI SYLLABLE HI -->
+      <map code="0xa527" name="vai42279"/><!-- VAI SYLLABLE HIN -->
+      <map code="0xa528" name="vai42280"/><!-- VAI SYLLABLE WI -->
+      <map code="0xa529" name="vai42281"/><!-- VAI SYLLABLE WIN -->
+      <map code="0xa52a" name="vai42282"/><!-- VAI SYLLABLE PI -->
+      <map code="0xa52b" name="vai42283"/><!-- VAI SYLLABLE BHI -->
+      <map code="0xa52c" name="vai42284"/><!-- VAI SYLLABLE BI -->
+      <map code="0xa52d" name="vai42285"/><!-- VAI SYLLABLE MBI -->
+      <map code="0xa52e" name="vai42286"/><!-- VAI SYLLABLE KPI -->
+      <map code="0xa52f" name="vai42287"/><!-- VAI SYLLABLE MGBI -->
+      <map code="0xa530" name="vai42288"/><!-- VAI SYLLABLE GBI -->
+      <map code="0xa531" name="vai42289"/><!-- VAI SYLLABLE FI -->
+      <map code="0xa532" name="vai42290"/><!-- VAI SYLLABLE VI -->
+      <map code="0xa533" name="vai42291"/><!-- VAI SYLLABLE TI -->
+      <map code="0xa534" name="vai42292"/><!-- VAI SYLLABLE THI -->
+      <map code="0xa535" name="vai42293"/><!-- VAI SYLLABLE DHI -->
+      <map code="0xa536" name="vai42294"/><!-- VAI SYLLABLE DHHI -->
+      <map code="0xa537" name="vai42295"/><!-- VAI SYLLABLE LI -->
+      <map code="0xa538" name="vai42296"/><!-- VAI SYLLABLE RI -->
+      <map code="0xa539" name="vai42297"/><!-- VAI SYLLABLE DI -->
+      <map code="0xa53a" name="vai42298"/><!-- VAI SYLLABLE NDI -->
+      <map code="0xa53b" name="vai42299"/><!-- VAI SYLLABLE SI -->
+      <map code="0xa53c" name="vai42300"/><!-- VAI SYLLABLE SHI -->
+      <map code="0xa53d" name="vai42301"/><!-- VAI SYLLABLE ZI -->
+      <map code="0xa53e" name="vai42302"/><!-- VAI SYLLABLE ZHI -->
+      <map code="0xa53f" name="vai42303"/><!-- VAI SYLLABLE CI -->
+      <map code="0xa540" name="vai42304"/><!-- VAI SYLLABLE JI -->
+      <map code="0xa541" name="vai42305"/><!-- VAI SYLLABLE NJI -->
+      <map code="0xa542" name="vai42306"/><!-- VAI SYLLABLE YI -->
+      <map code="0xa543" name="vai42307"/><!-- VAI SYLLABLE KI -->
+      <map code="0xa544" name="vai42308"/><!-- VAI SYLLABLE NGGI -->
+      <map code="0xa545" name="vai42309"/><!-- VAI SYLLABLE GI -->
+      <map code="0xa546" name="vai42310"/><!-- VAI SYLLABLE MI -->
+      <map code="0xa547" name="vai42311"/><!-- VAI SYLLABLE NI -->
+      <map code="0xa548" name="vai42312"/><!-- VAI SYLLABLE NYI -->
+      <map code="0xa549" name="vai42313"/><!-- VAI SYLLABLE A -->
+      <map code="0xa54a" name="vai42314"/><!-- VAI SYLLABLE AN -->
+      <map code="0xa54b" name="vai42315"/><!-- VAI SYLLABLE NGAN -->
+      <map code="0xa54c" name="vai42316"/><!-- VAI SYLLABLE HA -->
+      <map code="0xa54d" name="vai42317"/><!-- VAI SYLLABLE HAN -->
+      <map code="0xa54e" name="vai42318"/><!-- VAI SYLLABLE WA -->
+      <map code="0xa54f" name="vai42319"/><!-- VAI SYLLABLE WAN -->
+      <map code="0xa550" name="vai42320"/><!-- VAI SYLLABLE PA -->
+      <map code="0xa551" name="vai42321"/><!-- VAI SYLLABLE BHA -->
+      <map code="0xa552" name="vai42322"/><!-- VAI SYLLABLE BA -->
+      <map code="0xa553" name="vai42323"/><!-- VAI SYLLABLE MBA -->
+      <map code="0xa554" name="vai42324"/><!-- VAI SYLLABLE KPA -->
+      <map code="0xa555" name="vai42325"/><!-- VAI SYLLABLE KPAN -->
+      <map code="0xa556" name="vai42326"/><!-- VAI SYLLABLE MGBA -->
+      <map code="0xa557" name="vai42327"/><!-- VAI SYLLABLE GBA -->
+      <map code="0xa558" name="vai42328"/><!-- VAI SYLLABLE FA -->
+      <map code="0xa559" name="vai42329"/><!-- VAI SYLLABLE VA -->
+      <map code="0xa55a" name="vai42330"/><!-- VAI SYLLABLE TA -->
+      <map code="0xa55b" name="vai42331"/><!-- VAI SYLLABLE THA -->
+      <map code="0xa55c" name="vai42332"/><!-- VAI SYLLABLE DHA -->
+      <map code="0xa55d" name="vai42333"/><!-- VAI SYLLABLE DHHA -->
+      <map code="0xa55e" name="vai42334"/><!-- VAI SYLLABLE LA -->
+      <map code="0xa55f" name="vai42335"/><!-- VAI SYLLABLE RA -->
+      <map code="0xa560" name="vai42336"/><!-- VAI SYLLABLE DA -->
+      <map code="0xa561" name="vai42337"/><!-- VAI SYLLABLE NDA -->
+      <map code="0xa562" name="vai42338"/><!-- VAI SYLLABLE SA -->
+      <map code="0xa563" name="vai42339"/><!-- VAI SYLLABLE SHA -->
+      <map code="0xa564" name="vai42340"/><!-- VAI SYLLABLE ZA -->
+      <map code="0xa565" name="vai42341"/><!-- VAI SYLLABLE ZHA -->
+      <map code="0xa566" name="vai42342"/><!-- VAI SYLLABLE CA -->
+      <map code="0xa567" name="vai42343"/><!-- VAI SYLLABLE JA -->
+      <map code="0xa568" name="vai42344"/><!-- VAI SYLLABLE NJA -->
+      <map code="0xa569" name="vai42345"/><!-- VAI SYLLABLE YA -->
+      <map code="0xa56a" name="vai42346"/><!-- VAI SYLLABLE KA -->
+      <map code="0xa56b" name="vai42347"/><!-- VAI SYLLABLE KAN -->
+      <map code="0xa56c" name="vai42348"/><!-- VAI SYLLABLE NGGA -->
+      <map code="0xa56d" name="vai42349"/><!-- VAI SYLLABLE GA -->
+      <map code="0xa56e" name="vai42350"/><!-- VAI SYLLABLE MA -->
+      <map code="0xa56f" name="vai42351"/><!-- VAI SYLLABLE NA -->
+      <map code="0xa570" name="vai42352"/><!-- VAI SYLLABLE NYA -->
+      <map code="0xa571" name="vai42353"/><!-- VAI SYLLABLE OO -->
+      <map code="0xa572" name="vai42354"/><!-- VAI SYLLABLE OON -->
+      <map code="0xa573" name="vai42355"/><!-- VAI SYLLABLE HOO -->
+      <map code="0xa574" name="vai42356"/><!-- VAI SYLLABLE WOO -->
+      <map code="0xa575" name="vai42357"/><!-- VAI SYLLABLE WOON -->
+      <map code="0xa576" name="vai42358"/><!-- VAI SYLLABLE POO -->
+      <map code="0xa577" name="vai42359"/><!-- VAI SYLLABLE BHOO -->
+      <map code="0xa578" name="vai42360"/><!-- VAI SYLLABLE BOO -->
+      <map code="0xa579" name="vai42361"/><!-- VAI SYLLABLE MBOO -->
+      <map code="0xa57a" name="vai42362"/><!-- VAI SYLLABLE KPOO -->
+      <map code="0xa57b" name="vai42363"/><!-- VAI SYLLABLE MGBOO -->
+      <map code="0xa57c" name="vai42364"/><!-- VAI SYLLABLE GBOO -->
+      <map code="0xa57d" name="vai42365"/><!-- VAI SYLLABLE FOO -->
+      <map code="0xa57e" name="vai42366"/><!-- VAI SYLLABLE VOO -->
+      <map code="0xa57f" name="vai42367"/><!-- VAI SYLLABLE TOO -->
+      <map code="0xa580" name="vai42368"/><!-- VAI SYLLABLE THOO -->
+      <map code="0xa581" name="vai42369"/><!-- VAI SYLLABLE DHOO -->
+      <map code="0xa582" name="vai42370"/><!-- VAI SYLLABLE DHHOO -->
+      <map code="0xa583" name="vai42371"/><!-- VAI SYLLABLE LOO -->
+      <map code="0xa584" name="vai42372"/><!-- VAI SYLLABLE ROO -->
+      <map code="0xa585" name="vai42373"/><!-- VAI SYLLABLE DOO -->
+      <map code="0xa586" name="vai42374"/><!-- VAI SYLLABLE NDOO -->
+      <map code="0xa587" name="vai42375"/><!-- VAI SYLLABLE SOO -->
+      <map code="0xa588" name="vai42376"/><!-- VAI SYLLABLE SHOO -->
+      <map code="0xa589" name="vai42377"/><!-- VAI SYLLABLE ZOO -->
+      <map code="0xa58a" name="vai42378"/><!-- VAI SYLLABLE ZHOO -->
+      <map code="0xa58b" name="vai42379"/><!-- VAI SYLLABLE COO -->
+      <map code="0xa58c" name="vai42380"/><!-- VAI SYLLABLE JOO -->
+      <map code="0xa58d" name="vai42381"/><!-- VAI SYLLABLE NJOO -->
+      <map code="0xa58e" name="vai42382"/><!-- VAI SYLLABLE YOO -->
+      <map code="0xa58f" name="vai42383"/><!-- VAI SYLLABLE KOO -->
+      <map code="0xa590" name="vai42384"/><!-- VAI SYLLABLE NGGOO -->
+      <map code="0xa591" name="vai42385"/><!-- VAI SYLLABLE GOO -->
+      <map code="0xa592" name="vai42386"/><!-- VAI SYLLABLE MOO -->
+      <map code="0xa593" name="vai42387"/><!-- VAI SYLLABLE NOO -->
+      <map code="0xa594" name="vai42388"/><!-- VAI SYLLABLE NYOO -->
+      <map code="0xa595" name="vai42389"/><!-- VAI SYLLABLE U -->
+      <map code="0xa596" name="vai42390"/><!-- VAI SYLLABLE UN -->
+      <map code="0xa597" name="vai42391"/><!-- VAI SYLLABLE HU -->
+      <map code="0xa598" name="vai42392"/><!-- VAI SYLLABLE HUN -->
+      <map code="0xa599" name="vai42393"/><!-- VAI SYLLABLE WU -->
+      <map code="0xa59a" name="vai42394"/><!-- VAI SYLLABLE WUN -->
+      <map code="0xa59b" name="vai42395"/><!-- VAI SYLLABLE PU -->
+      <map code="0xa59c" name="vai42396"/><!-- VAI SYLLABLE BHU -->
+      <map code="0xa59d" name="vai42397"/><!-- VAI SYLLABLE BU -->
+      <map code="0xa59e" name="vai42398"/><!-- VAI SYLLABLE MBU -->
+      <map code="0xa59f" name="vai42399"/><!-- VAI SYLLABLE KPU -->
+      <map code="0xa5a0" name="vai42400"/><!-- VAI SYLLABLE MGBU -->
+      <map code="0xa5a1" name="vai42401"/><!-- VAI SYLLABLE GBU -->
+      <map code="0xa5a2" name="vai42402"/><!-- VAI SYLLABLE FU -->
+      <map code="0xa5a3" name="vai42403"/><!-- VAI SYLLABLE VU -->
+      <map code="0xa5a4" name="vai42404"/><!-- VAI SYLLABLE TU -->
+      <map code="0xa5a5" name="vai42405"/><!-- VAI SYLLABLE THU -->
+      <map code="0xa5a6" name="vai42406"/><!-- VAI SYLLABLE DHU -->
+      <map code="0xa5a7" name="vai42407"/><!-- VAI SYLLABLE DHHU -->
+      <map code="0xa5a8" name="vai42408"/><!-- VAI SYLLABLE LU -->
+      <map code="0xa5a9" name="vai42409"/><!-- VAI SYLLABLE RU -->
+      <map code="0xa5aa" name="vai42410"/><!-- VAI SYLLABLE DU -->
+      <map code="0xa5ab" name="vai42411"/><!-- VAI SYLLABLE NDU -->
+      <map code="0xa5ac" name="vai42412"/><!-- VAI SYLLABLE SU -->
+      <map code="0xa5ad" name="vai42413"/><!-- VAI SYLLABLE SHU -->
+      <map code="0xa5ae" name="vai42414"/><!-- VAI SYLLABLE ZU -->
+      <map code="0xa5af" name="vai42415"/><!-- VAI SYLLABLE ZHU -->
+      <map code="0xa5b0" name="vai42416"/><!-- VAI SYLLABLE CU -->
+      <map code="0xa5b1" name="vai42417"/><!-- VAI SYLLABLE JU -->
+      <map code="0xa5b2" name="vai42418"/><!-- VAI SYLLABLE NJU -->
+      <map code="0xa5b3" name="vai42419"/><!-- VAI SYLLABLE YU -->
+      <map code="0xa5b4" name="vai42420"/><!-- VAI SYLLABLE KU -->
+      <map code="0xa5b5" name="vai42421"/><!-- VAI SYLLABLE NGGU -->
+      <map code="0xa5b6" name="vai42422"/><!-- VAI SYLLABLE GU -->
+      <map code="0xa5b7" name="vai42423"/><!-- VAI SYLLABLE MU -->
+      <map code="0xa5b8" name="vai42424"/><!-- VAI SYLLABLE NU -->
+      <map code="0xa5b9" name="vai42425"/><!-- VAI SYLLABLE NYU -->
+      <map code="0xa5ba" name="vai42426"/><!-- VAI SYLLABLE O -->
+      <map code="0xa5bb" name="vai42427"/><!-- VAI SYLLABLE ON -->
+      <map code="0xa5bc" name="vai42428"/><!-- VAI SYLLABLE NGON -->
+      <map code="0xa5bd" name="vai42429"/><!-- VAI SYLLABLE HO -->
+      <map code="0xa5be" name="vai42430"/><!-- VAI SYLLABLE HON -->
+      <map code="0xa5bf" name="vai42431"/><!-- VAI SYLLABLE WO -->
+      <map code="0xa5c0" name="vai42432"/><!-- VAI SYLLABLE WON -->
+      <map code="0xa5c1" name="vai42433"/><!-- VAI SYLLABLE PO -->
+      <map code="0xa5c2" name="vai42434"/><!-- VAI SYLLABLE BHO -->
+      <map code="0xa5c3" name="vai42435"/><!-- VAI SYLLABLE BO -->
+      <map code="0xa5c4" name="vai42436"/><!-- VAI SYLLABLE MBO -->
+      <map code="0xa5c5" name="vai42437"/><!-- VAI SYLLABLE KPO -->
+      <map code="0xa5c6" name="vai42438"/><!-- VAI SYLLABLE MGBO -->
+      <map code="0xa5c7" name="vai42439"/><!-- VAI SYLLABLE GBO -->
+      <map code="0xa5c8" name="vai42440"/><!-- VAI SYLLABLE GBON -->
+      <map code="0xa5c9" name="vai42441"/><!-- VAI SYLLABLE FO -->
+      <map code="0xa5ca" name="vai42442"/><!-- VAI SYLLABLE VO -->
+      <map code="0xa5cb" name="vai42443"/><!-- VAI SYLLABLE TO -->
+      <map code="0xa5cc" name="vai42444"/><!-- VAI SYLLABLE THO -->
+      <map code="0xa5cd" name="vai42445"/><!-- VAI SYLLABLE DHO -->
+      <map code="0xa5ce" name="vai42446"/><!-- VAI SYLLABLE DHHO -->
+      <map code="0xa5cf" name="vai42447"/><!-- VAI SYLLABLE LO -->
+      <map code="0xa5d0" name="vai42448"/><!-- VAI SYLLABLE RO -->
+      <map code="0xa5d1" name="vai42449"/><!-- VAI SYLLABLE DO -->
+      <map code="0xa5d2" name="vai42450"/><!-- VAI SYLLABLE NDO -->
+      <map code="0xa5d3" name="vai42451"/><!-- VAI SYLLABLE SO -->
+      <map code="0xa5d4" name="vai42452"/><!-- VAI SYLLABLE SHO -->
+      <map code="0xa5d5" name="vai42453"/><!-- VAI SYLLABLE ZO -->
+      <map code="0xa5d6" name="vai42454"/><!-- VAI SYLLABLE ZHO -->
+      <map code="0xa5d7" name="vai42455"/><!-- VAI SYLLABLE CO -->
+      <map code="0xa5d8" name="vai42456"/><!-- VAI SYLLABLE JO -->
+      <map code="0xa5d9" name="vai42457"/><!-- VAI SYLLABLE NJO -->
+      <map code="0xa5da" name="vai42458"/><!-- VAI SYLLABLE YO -->
+      <map code="0xa5db" name="vai42459"/><!-- VAI SYLLABLE KO -->
+      <map code="0xa5dc" name="vai42460"/><!-- VAI SYLLABLE NGGO -->
+      <map code="0xa5dd" name="vai42461"/><!-- VAI SYLLABLE GO -->
+      <map code="0xa5de" name="vai42462"/><!-- VAI SYLLABLE MO -->
+      <map code="0xa5df" name="vai42463"/><!-- VAI SYLLABLE NO -->
+      <map code="0xa5e0" name="vai42464"/><!-- VAI SYLLABLE NYO -->
+      <map code="0xa5e1" name="vai42465"/><!-- VAI SYLLABLE E -->
+      <map code="0xa5e2" name="vai42466"/><!-- VAI SYLLABLE EN -->
+      <map code="0xa5e3" name="vai42467"/><!-- VAI SYLLABLE NGEN -->
+      <map code="0xa5e4" name="vai42468"/><!-- VAI SYLLABLE HE -->
+      <map code="0xa5e5" name="vai42469"/><!-- VAI SYLLABLE HEN -->
+      <map code="0xa5e6" name="vai42470"/><!-- VAI SYLLABLE WE -->
+      <map code="0xa5e7" name="vai42471"/><!-- VAI SYLLABLE WEN -->
+      <map code="0xa5e8" name="vai42472"/><!-- VAI SYLLABLE PE -->
+      <map code="0xa5e9" name="vai42473"/><!-- VAI SYLLABLE BHE -->
+      <map code="0xa5ea" name="vai42474"/><!-- VAI SYLLABLE BE -->
+      <map code="0xa5eb" name="vai42475"/><!-- VAI SYLLABLE MBE -->
+      <map code="0xa5ec" name="vai42476"/><!-- VAI SYLLABLE KPE -->
+      <map code="0xa5ed" name="vai42477"/><!-- VAI SYLLABLE KPEN -->
+      <map code="0xa5ee" name="vai42478"/><!-- VAI SYLLABLE MGBE -->
+      <map code="0xa5ef" name="vai42479"/><!-- VAI SYLLABLE GBE -->
+      <map code="0xa5f0" name="vai42480"/><!-- VAI SYLLABLE GBEN -->
+      <map code="0xa5f1" name="vai42481"/><!-- VAI SYLLABLE FE -->
+      <map code="0xa5f2" name="vai42482"/><!-- VAI SYLLABLE VE -->
+      <map code="0xa5f3" name="vai42483"/><!-- VAI SYLLABLE TE -->
+      <map code="0xa5f4" name="vai42484"/><!-- VAI SYLLABLE THE -->
+      <map code="0xa5f5" name="vai42485"/><!-- VAI SYLLABLE DHE -->
+      <map code="0xa5f6" name="vai42486"/><!-- VAI SYLLABLE DHHE -->
+      <map code="0xa5f7" name="vai42487"/><!-- VAI SYLLABLE LE -->
+      <map code="0xa5f8" name="vai42488"/><!-- VAI SYLLABLE RE -->
+      <map code="0xa5f9" name="vai42489"/><!-- VAI SYLLABLE DE -->
+      <map code="0xa5fa" name="vai42490"/><!-- VAI SYLLABLE NDE -->
+      <map code="0xa5fb" name="vai42491"/><!-- VAI SYLLABLE SE -->
+      <map code="0xa5fc" name="vai42492"/><!-- VAI SYLLABLE SHE -->
+      <map code="0xa5fd" name="vai42493"/><!-- VAI SYLLABLE ZE -->
+      <map code="0xa5fe" name="vai42494"/><!-- VAI SYLLABLE ZHE -->
+      <map code="0xa5ff" name="vai42495"/><!-- VAI SYLLABLE CE -->
+      <map code="0xa600" name="vai42496"/><!-- VAI SYLLABLE JE -->
+      <map code="0xa601" name="vai42497"/><!-- VAI SYLLABLE NJE -->
+      <map code="0xa602" name="vai42498"/><!-- VAI SYLLABLE YE -->
+      <map code="0xa603" name="vai42499"/><!-- VAI SYLLABLE KE -->
+      <map code="0xa604" name="vai42500"/><!-- VAI SYLLABLE NGGE -->
+      <map code="0xa605" name="vai42501"/><!-- VAI SYLLABLE NGGEN -->
+      <map code="0xa606" name="vai42502"/><!-- VAI SYLLABLE GE -->
+      <map code="0xa607" name="vai42503"/><!-- VAI SYLLABLE GEN -->
+      <map code="0xa608" name="vai42504"/><!-- VAI SYLLABLE ME -->
+      <map code="0xa609" name="vai42505"/><!-- VAI SYLLABLE NE -->
+      <map code="0xa60a" name="vai42506"/><!-- VAI SYLLABLE NYE -->
+      <map code="0xa60b" name="vai42507"/><!-- VAI SYLLABLE NG -->
+      <map code="0xa60c" name="vai42508"/><!-- VAI SYLLABLE LENGTHENER -->
+      <map code="0xa60d" name="vai42509"/><!-- VAI COMMA -->
+      <map code="0xa60e" name="vai42510"/><!-- VAI FULL STOP -->
+      <map code="0xa60f" name="vai42511"/><!-- VAI QUESTION MARK -->
+      <map code="0xa610" name="vai42512"/><!-- VAI SYLLABLE NDOLE FA -->
+      <map code="0xa611" name="vai42513"/><!-- VAI SYLLABLE NDOLE KA -->
+      <map code="0xa612" name="vai42514"/><!-- VAI SYLLABLE NDOLE SOO -->
+      <map code="0xa613" name="vai42515"/><!-- VAI SYMBOL FEENG -->
+      <map code="0xa614" name="vai42516"/><!-- VAI SYMBOL KEENG -->
+      <map code="0xa615" name="vai42517"/><!-- VAI SYMBOL TING -->
+      <map code="0xa616" name="vai42518"/><!-- VAI SYMBOL NII -->
+      <map code="0xa617" name="vai42519"/><!-- VAI SYMBOL BANG -->
+      <map code="0xa618" name="vai42520"/><!-- VAI SYMBOL FAA -->
+      <map code="0xa619" name="vai42521"/><!-- VAI SYMBOL TAA -->
+      <map code="0xa61a" name="vai42522"/><!-- VAI SYMBOL DANG -->
+      <map code="0xa61b" name="vai42523"/><!-- VAI SYMBOL DOONG -->
+      <map code="0xa61c" name="vai42524"/><!-- VAI SYMBOL KUNG -->
+      <map code="0xa61d" name="vai42525"/><!-- VAI SYMBOL TONG -->
+      <map code="0xa61e" name="vai42526"/><!-- VAI SYMBOL DO-O -->
+      <map code="0xa61f" name="vai42527"/><!-- VAI SYMBOL JONG -->
+      <map code="0xa620" name="vai42528"/><!-- VAI DIGIT ZERO -->
+      <map code="0xa621" name="vai42529"/><!-- VAI DIGIT ONE -->
+      <map code="0xa622" name="vai42530"/><!-- VAI DIGIT TWO -->
+      <map code="0xa623" name="vai42531"/><!-- VAI DIGIT THREE -->
+      <map code="0xa624" name="vai42532"/><!-- VAI DIGIT FOUR -->
+      <map code="0xa625" name="vai42533"/><!-- VAI DIGIT FIVE -->
+      <map code="0xa626" name="vai42534"/><!-- VAI DIGIT SIX -->
+      <map code="0xa627" name="vai42535"/><!-- VAI DIGIT SEVEN -->
+      <map code="0xa628" name="vai42536"/><!-- VAI DIGIT EIGHT -->
+      <map code="0xa629" name="vai42537"/><!-- VAI DIGIT NINE -->
+      <map code="0xa62a" name="vai42538"/><!-- VAI SYLLABLE NDOLE MA -->
+      <map code="0xa62b" name="vai42539"/><!-- VAI SYLLABLE NDOLE DO -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0xa500" name="vai42240"/><!-- VAI SYLLABLE EE -->
+      <map code="0xa501" name="vai42241"/><!-- VAI SYLLABLE EEN -->
+      <map code="0xa502" name="vai42242"/><!-- VAI SYLLABLE HEE -->
+      <map code="0xa503" name="vai42243"/><!-- VAI SYLLABLE WEE -->
+      <map code="0xa504" name="vai42244"/><!-- VAI SYLLABLE WEEN -->
+      <map code="0xa505" name="vai42245"/><!-- VAI SYLLABLE PEE -->
+      <map code="0xa506" name="vai42246"/><!-- VAI SYLLABLE BHEE -->
+      <map code="0xa507" name="vai42247"/><!-- VAI SYLLABLE BEE -->
+      <map code="0xa508" name="vai42248"/><!-- VAI SYLLABLE MBEE -->
+      <map code="0xa509" name="vai42249"/><!-- VAI SYLLABLE KPEE -->
+      <map code="0xa50a" name="vai42250"/><!-- VAI SYLLABLE MGBEE -->
+      <map code="0xa50b" name="vai42251"/><!-- VAI SYLLABLE GBEE -->
+      <map code="0xa50c" name="vai42252"/><!-- VAI SYLLABLE FEE -->
+      <map code="0xa50d" name="vai42253"/><!-- VAI SYLLABLE VEE -->
+      <map code="0xa50e" name="vai42254"/><!-- VAI SYLLABLE TEE -->
+      <map code="0xa50f" name="vai42255"/><!-- VAI SYLLABLE THEE -->
+      <map code="0xa510" name="vai42256"/><!-- VAI SYLLABLE DHEE -->
+      <map code="0xa511" name="vai42257"/><!-- VAI SYLLABLE DHHEE -->
+      <map code="0xa512" name="vai42258"/><!-- VAI SYLLABLE LEE -->
+      <map code="0xa513" name="vai42259"/><!-- VAI SYLLABLE REE -->
+      <map code="0xa514" name="vai42260"/><!-- VAI SYLLABLE DEE -->
+      <map code="0xa515" name="vai42261"/><!-- VAI SYLLABLE NDEE -->
+      <map code="0xa516" name="vai42262"/><!-- VAI SYLLABLE SEE -->
+      <map code="0xa517" name="vai42263"/><!-- VAI SYLLABLE SHEE -->
+      <map code="0xa518" name="vai42264"/><!-- VAI SYLLABLE ZEE -->
+      <map code="0xa519" name="vai42265"/><!-- VAI SYLLABLE ZHEE -->
+      <map code="0xa51a" name="vai42266"/><!-- VAI SYLLABLE CEE -->
+      <map code="0xa51b" name="vai42267"/><!-- VAI SYLLABLE JEE -->
+      <map code="0xa51c" name="vai42268"/><!-- VAI SYLLABLE NJEE -->
+      <map code="0xa51d" name="vai42269"/><!-- VAI SYLLABLE YEE -->
+      <map code="0xa51e" name="vai42270"/><!-- VAI SYLLABLE KEE -->
+      <map code="0xa51f" name="vai42271"/><!-- VAI SYLLABLE NGGEE -->
+      <map code="0xa520" name="vai42272"/><!-- VAI SYLLABLE GEE -->
+      <map code="0xa521" name="vai42273"/><!-- VAI SYLLABLE MEE -->
+      <map code="0xa522" name="vai42274"/><!-- VAI SYLLABLE NEE -->
+      <map code="0xa523" name="vai42275"/><!-- VAI SYLLABLE NYEE -->
+      <map code="0xa524" name="vai42276"/><!-- VAI SYLLABLE I -->
+      <map code="0xa525" name="vai42277"/><!-- VAI SYLLABLE IN -->
+      <map code="0xa526" name="vai42278"/><!-- VAI SYLLABLE HI -->
+      <map code="0xa527" name="vai42279"/><!-- VAI SYLLABLE HIN -->
+      <map code="0xa528" name="vai42280"/><!-- VAI SYLLABLE WI -->
+      <map code="0xa529" name="vai42281"/><!-- VAI SYLLABLE WIN -->
+      <map code="0xa52a" name="vai42282"/><!-- VAI SYLLABLE PI -->
+      <map code="0xa52b" name="vai42283"/><!-- VAI SYLLABLE BHI -->
+      <map code="0xa52c" name="vai42284"/><!-- VAI SYLLABLE BI -->
+      <map code="0xa52d" name="vai42285"/><!-- VAI SYLLABLE MBI -->
+      <map code="0xa52e" name="vai42286"/><!-- VAI SYLLABLE KPI -->
+      <map code="0xa52f" name="vai42287"/><!-- VAI SYLLABLE MGBI -->
+      <map code="0xa530" name="vai42288"/><!-- VAI SYLLABLE GBI -->
+      <map code="0xa531" name="vai42289"/><!-- VAI SYLLABLE FI -->
+      <map code="0xa532" name="vai42290"/><!-- VAI SYLLABLE VI -->
+      <map code="0xa533" name="vai42291"/><!-- VAI SYLLABLE TI -->
+      <map code="0xa534" name="vai42292"/><!-- VAI SYLLABLE THI -->
+      <map code="0xa535" name="vai42293"/><!-- VAI SYLLABLE DHI -->
+      <map code="0xa536" name="vai42294"/><!-- VAI SYLLABLE DHHI -->
+      <map code="0xa537" name="vai42295"/><!-- VAI SYLLABLE LI -->
+      <map code="0xa538" name="vai42296"/><!-- VAI SYLLABLE RI -->
+      <map code="0xa539" name="vai42297"/><!-- VAI SYLLABLE DI -->
+      <map code="0xa53a" name="vai42298"/><!-- VAI SYLLABLE NDI -->
+      <map code="0xa53b" name="vai42299"/><!-- VAI SYLLABLE SI -->
+      <map code="0xa53c" name="vai42300"/><!-- VAI SYLLABLE SHI -->
+      <map code="0xa53d" name="vai42301"/><!-- VAI SYLLABLE ZI -->
+      <map code="0xa53e" name="vai42302"/><!-- VAI SYLLABLE ZHI -->
+      <map code="0xa53f" name="vai42303"/><!-- VAI SYLLABLE CI -->
+      <map code="0xa540" name="vai42304"/><!-- VAI SYLLABLE JI -->
+      <map code="0xa541" name="vai42305"/><!-- VAI SYLLABLE NJI -->
+      <map code="0xa542" name="vai42306"/><!-- VAI SYLLABLE YI -->
+      <map code="0xa543" name="vai42307"/><!-- VAI SYLLABLE KI -->
+      <map code="0xa544" name="vai42308"/><!-- VAI SYLLABLE NGGI -->
+      <map code="0xa545" name="vai42309"/><!-- VAI SYLLABLE GI -->
+      <map code="0xa546" name="vai42310"/><!-- VAI SYLLABLE MI -->
+      <map code="0xa547" name="vai42311"/><!-- VAI SYLLABLE NI -->
+      <map code="0xa548" name="vai42312"/><!-- VAI SYLLABLE NYI -->
+      <map code="0xa549" name="vai42313"/><!-- VAI SYLLABLE A -->
+      <map code="0xa54a" name="vai42314"/><!-- VAI SYLLABLE AN -->
+      <map code="0xa54b" name="vai42315"/><!-- VAI SYLLABLE NGAN -->
+      <map code="0xa54c" name="vai42316"/><!-- VAI SYLLABLE HA -->
+      <map code="0xa54d" name="vai42317"/><!-- VAI SYLLABLE HAN -->
+      <map code="0xa54e" name="vai42318"/><!-- VAI SYLLABLE WA -->
+      <map code="0xa54f" name="vai42319"/><!-- VAI SYLLABLE WAN -->
+      <map code="0xa550" name="vai42320"/><!-- VAI SYLLABLE PA -->
+      <map code="0xa551" name="vai42321"/><!-- VAI SYLLABLE BHA -->
+      <map code="0xa552" name="vai42322"/><!-- VAI SYLLABLE BA -->
+      <map code="0xa553" name="vai42323"/><!-- VAI SYLLABLE MBA -->
+      <map code="0xa554" name="vai42324"/><!-- VAI SYLLABLE KPA -->
+      <map code="0xa555" name="vai42325"/><!-- VAI SYLLABLE KPAN -->
+      <map code="0xa556" name="vai42326"/><!-- VAI SYLLABLE MGBA -->
+      <map code="0xa557" name="vai42327"/><!-- VAI SYLLABLE GBA -->
+      <map code="0xa558" name="vai42328"/><!-- VAI SYLLABLE FA -->
+      <map code="0xa559" name="vai42329"/><!-- VAI SYLLABLE VA -->
+      <map code="0xa55a" name="vai42330"/><!-- VAI SYLLABLE TA -->
+      <map code="0xa55b" name="vai42331"/><!-- VAI SYLLABLE THA -->
+      <map code="0xa55c" name="vai42332"/><!-- VAI SYLLABLE DHA -->
+      <map code="0xa55d" name="vai42333"/><!-- VAI SYLLABLE DHHA -->
+      <map code="0xa55e" name="vai42334"/><!-- VAI SYLLABLE LA -->
+      <map code="0xa55f" name="vai42335"/><!-- VAI SYLLABLE RA -->
+      <map code="0xa560" name="vai42336"/><!-- VAI SYLLABLE DA -->
+      <map code="0xa561" name="vai42337"/><!-- VAI SYLLABLE NDA -->
+      <map code="0xa562" name="vai42338"/><!-- VAI SYLLABLE SA -->
+      <map code="0xa563" name="vai42339"/><!-- VAI SYLLABLE SHA -->
+      <map code="0xa564" name="vai42340"/><!-- VAI SYLLABLE ZA -->
+      <map code="0xa565" name="vai42341"/><!-- VAI SYLLABLE ZHA -->
+      <map code="0xa566" name="vai42342"/><!-- VAI SYLLABLE CA -->
+      <map code="0xa567" name="vai42343"/><!-- VAI SYLLABLE JA -->
+      <map code="0xa568" name="vai42344"/><!-- VAI SYLLABLE NJA -->
+      <map code="0xa569" name="vai42345"/><!-- VAI SYLLABLE YA -->
+      <map code="0xa56a" name="vai42346"/><!-- VAI SYLLABLE KA -->
+      <map code="0xa56b" name="vai42347"/><!-- VAI SYLLABLE KAN -->
+      <map code="0xa56c" name="vai42348"/><!-- VAI SYLLABLE NGGA -->
+      <map code="0xa56d" name="vai42349"/><!-- VAI SYLLABLE GA -->
+      <map code="0xa56e" name="vai42350"/><!-- VAI SYLLABLE MA -->
+      <map code="0xa56f" name="vai42351"/><!-- VAI SYLLABLE NA -->
+      <map code="0xa570" name="vai42352"/><!-- VAI SYLLABLE NYA -->
+      <map code="0xa571" name="vai42353"/><!-- VAI SYLLABLE OO -->
+      <map code="0xa572" name="vai42354"/><!-- VAI SYLLABLE OON -->
+      <map code="0xa573" name="vai42355"/><!-- VAI SYLLABLE HOO -->
+      <map code="0xa574" name="vai42356"/><!-- VAI SYLLABLE WOO -->
+      <map code="0xa575" name="vai42357"/><!-- VAI SYLLABLE WOON -->
+      <map code="0xa576" name="vai42358"/><!-- VAI SYLLABLE POO -->
+      <map code="0xa577" name="vai42359"/><!-- VAI SYLLABLE BHOO -->
+      <map code="0xa578" name="vai42360"/><!-- VAI SYLLABLE BOO -->
+      <map code="0xa579" name="vai42361"/><!-- VAI SYLLABLE MBOO -->
+      <map code="0xa57a" name="vai42362"/><!-- VAI SYLLABLE KPOO -->
+      <map code="0xa57b" name="vai42363"/><!-- VAI SYLLABLE MGBOO -->
+      <map code="0xa57c" name="vai42364"/><!-- VAI SYLLABLE GBOO -->
+      <map code="0xa57d" name="vai42365"/><!-- VAI SYLLABLE FOO -->
+      <map code="0xa57e" name="vai42366"/><!-- VAI SYLLABLE VOO -->
+      <map code="0xa57f" name="vai42367"/><!-- VAI SYLLABLE TOO -->
+      <map code="0xa580" name="vai42368"/><!-- VAI SYLLABLE THOO -->
+      <map code="0xa581" name="vai42369"/><!-- VAI SYLLABLE DHOO -->
+      <map code="0xa582" name="vai42370"/><!-- VAI SYLLABLE DHHOO -->
+      <map code="0xa583" name="vai42371"/><!-- VAI SYLLABLE LOO -->
+      <map code="0xa584" name="vai42372"/><!-- VAI SYLLABLE ROO -->
+      <map code="0xa585" name="vai42373"/><!-- VAI SYLLABLE DOO -->
+      <map code="0xa586" name="vai42374"/><!-- VAI SYLLABLE NDOO -->
+      <map code="0xa587" name="vai42375"/><!-- VAI SYLLABLE SOO -->
+      <map code="0xa588" name="vai42376"/><!-- VAI SYLLABLE SHOO -->
+      <map code="0xa589" name="vai42377"/><!-- VAI SYLLABLE ZOO -->
+      <map code="0xa58a" name="vai42378"/><!-- VAI SYLLABLE ZHOO -->
+      <map code="0xa58b" name="vai42379"/><!-- VAI SYLLABLE COO -->
+      <map code="0xa58c" name="vai42380"/><!-- VAI SYLLABLE JOO -->
+      <map code="0xa58d" name="vai42381"/><!-- VAI SYLLABLE NJOO -->
+      <map code="0xa58e" name="vai42382"/><!-- VAI SYLLABLE YOO -->
+      <map code="0xa58f" name="vai42383"/><!-- VAI SYLLABLE KOO -->
+      <map code="0xa590" name="vai42384"/><!-- VAI SYLLABLE NGGOO -->
+      <map code="0xa591" name="vai42385"/><!-- VAI SYLLABLE GOO -->
+      <map code="0xa592" name="vai42386"/><!-- VAI SYLLABLE MOO -->
+      <map code="0xa593" name="vai42387"/><!-- VAI SYLLABLE NOO -->
+      <map code="0xa594" name="vai42388"/><!-- VAI SYLLABLE NYOO -->
+      <map code="0xa595" name="vai42389"/><!-- VAI SYLLABLE U -->
+      <map code="0xa596" name="vai42390"/><!-- VAI SYLLABLE UN -->
+      <map code="0xa597" name="vai42391"/><!-- VAI SYLLABLE HU -->
+      <map code="0xa598" name="vai42392"/><!-- VAI SYLLABLE HUN -->
+      <map code="0xa599" name="vai42393"/><!-- VAI SYLLABLE WU -->
+      <map code="0xa59a" name="vai42394"/><!-- VAI SYLLABLE WUN -->
+      <map code="0xa59b" name="vai42395"/><!-- VAI SYLLABLE PU -->
+      <map code="0xa59c" name="vai42396"/><!-- VAI SYLLABLE BHU -->
+      <map code="0xa59d" name="vai42397"/><!-- VAI SYLLABLE BU -->
+      <map code="0xa59e" name="vai42398"/><!-- VAI SYLLABLE MBU -->
+      <map code="0xa59f" name="vai42399"/><!-- VAI SYLLABLE KPU -->
+      <map code="0xa5a0" name="vai42400"/><!-- VAI SYLLABLE MGBU -->
+      <map code="0xa5a1" name="vai42401"/><!-- VAI SYLLABLE GBU -->
+      <map code="0xa5a2" name="vai42402"/><!-- VAI SYLLABLE FU -->
+      <map code="0xa5a3" name="vai42403"/><!-- VAI SYLLABLE VU -->
+      <map code="0xa5a4" name="vai42404"/><!-- VAI SYLLABLE TU -->
+      <map code="0xa5a5" name="vai42405"/><!-- VAI SYLLABLE THU -->
+      <map code="0xa5a6" name="vai42406"/><!-- VAI SYLLABLE DHU -->
+      <map code="0xa5a7" name="vai42407"/><!-- VAI SYLLABLE DHHU -->
+      <map code="0xa5a8" name="vai42408"/><!-- VAI SYLLABLE LU -->
+      <map code="0xa5a9" name="vai42409"/><!-- VAI SYLLABLE RU -->
+      <map code="0xa5aa" name="vai42410"/><!-- VAI SYLLABLE DU -->
+      <map code="0xa5ab" name="vai42411"/><!-- VAI SYLLABLE NDU -->
+      <map code="0xa5ac" name="vai42412"/><!-- VAI SYLLABLE SU -->
+      <map code="0xa5ad" name="vai42413"/><!-- VAI SYLLABLE SHU -->
+      <map code="0xa5ae" name="vai42414"/><!-- VAI SYLLABLE ZU -->
+      <map code="0xa5af" name="vai42415"/><!-- VAI SYLLABLE ZHU -->
+      <map code="0xa5b0" name="vai42416"/><!-- VAI SYLLABLE CU -->
+      <map code="0xa5b1" name="vai42417"/><!-- VAI SYLLABLE JU -->
+      <map code="0xa5b2" name="vai42418"/><!-- VAI SYLLABLE NJU -->
+      <map code="0xa5b3" name="vai42419"/><!-- VAI SYLLABLE YU -->
+      <map code="0xa5b4" name="vai42420"/><!-- VAI SYLLABLE KU -->
+      <map code="0xa5b5" name="vai42421"/><!-- VAI SYLLABLE NGGU -->
+      <map code="0xa5b6" name="vai42422"/><!-- VAI SYLLABLE GU -->
+      <map code="0xa5b7" name="vai42423"/><!-- VAI SYLLABLE MU -->
+      <map code="0xa5b8" name="vai42424"/><!-- VAI SYLLABLE NU -->
+      <map code="0xa5b9" name="vai42425"/><!-- VAI SYLLABLE NYU -->
+      <map code="0xa5ba" name="vai42426"/><!-- VAI SYLLABLE O -->
+      <map code="0xa5bb" name="vai42427"/><!-- VAI SYLLABLE ON -->
+      <map code="0xa5bc" name="vai42428"/><!-- VAI SYLLABLE NGON -->
+      <map code="0xa5bd" name="vai42429"/><!-- VAI SYLLABLE HO -->
+      <map code="0xa5be" name="vai42430"/><!-- VAI SYLLABLE HON -->
+      <map code="0xa5bf" name="vai42431"/><!-- VAI SYLLABLE WO -->
+      <map code="0xa5c0" name="vai42432"/><!-- VAI SYLLABLE WON -->
+      <map code="0xa5c1" name="vai42433"/><!-- VAI SYLLABLE PO -->
+      <map code="0xa5c2" name="vai42434"/><!-- VAI SYLLABLE BHO -->
+      <map code="0xa5c3" name="vai42435"/><!-- VAI SYLLABLE BO -->
+      <map code="0xa5c4" name="vai42436"/><!-- VAI SYLLABLE MBO -->
+      <map code="0xa5c5" name="vai42437"/><!-- VAI SYLLABLE KPO -->
+      <map code="0xa5c6" name="vai42438"/><!-- VAI SYLLABLE MGBO -->
+      <map code="0xa5c7" name="vai42439"/><!-- VAI SYLLABLE GBO -->
+      <map code="0xa5c8" name="vai42440"/><!-- VAI SYLLABLE GBON -->
+      <map code="0xa5c9" name="vai42441"/><!-- VAI SYLLABLE FO -->
+      <map code="0xa5ca" name="vai42442"/><!-- VAI SYLLABLE VO -->
+      <map code="0xa5cb" name="vai42443"/><!-- VAI SYLLABLE TO -->
+      <map code="0xa5cc" name="vai42444"/><!-- VAI SYLLABLE THO -->
+      <map code="0xa5cd" name="vai42445"/><!-- VAI SYLLABLE DHO -->
+      <map code="0xa5ce" name="vai42446"/><!-- VAI SYLLABLE DHHO -->
+      <map code="0xa5cf" name="vai42447"/><!-- VAI SYLLABLE LO -->
+      <map code="0xa5d0" name="vai42448"/><!-- VAI SYLLABLE RO -->
+      <map code="0xa5d1" name="vai42449"/><!-- VAI SYLLABLE DO -->
+      <map code="0xa5d2" name="vai42450"/><!-- VAI SYLLABLE NDO -->
+      <map code="0xa5d3" name="vai42451"/><!-- VAI SYLLABLE SO -->
+      <map code="0xa5d4" name="vai42452"/><!-- VAI SYLLABLE SHO -->
+      <map code="0xa5d5" name="vai42453"/><!-- VAI SYLLABLE ZO -->
+      <map code="0xa5d6" name="vai42454"/><!-- VAI SYLLABLE ZHO -->
+      <map code="0xa5d7" name="vai42455"/><!-- VAI SYLLABLE CO -->
+      <map code="0xa5d8" name="vai42456"/><!-- VAI SYLLABLE JO -->
+      <map code="0xa5d9" name="vai42457"/><!-- VAI SYLLABLE NJO -->
+      <map code="0xa5da" name="vai42458"/><!-- VAI SYLLABLE YO -->
+      <map code="0xa5db" name="vai42459"/><!-- VAI SYLLABLE KO -->
+      <map code="0xa5dc" name="vai42460"/><!-- VAI SYLLABLE NGGO -->
+      <map code="0xa5dd" name="vai42461"/><!-- VAI SYLLABLE GO -->
+      <map code="0xa5de" name="vai42462"/><!-- VAI SYLLABLE MO -->
+      <map code="0xa5df" name="vai42463"/><!-- VAI SYLLABLE NO -->
+      <map code="0xa5e0" name="vai42464"/><!-- VAI SYLLABLE NYO -->
+      <map code="0xa5e1" name="vai42465"/><!-- VAI SYLLABLE E -->
+      <map code="0xa5e2" name="vai42466"/><!-- VAI SYLLABLE EN -->
+      <map code="0xa5e3" name="vai42467"/><!-- VAI SYLLABLE NGEN -->
+      <map code="0xa5e4" name="vai42468"/><!-- VAI SYLLABLE HE -->
+      <map code="0xa5e5" name="vai42469"/><!-- VAI SYLLABLE HEN -->
+      <map code="0xa5e6" name="vai42470"/><!-- VAI SYLLABLE WE -->
+      <map code="0xa5e7" name="vai42471"/><!-- VAI SYLLABLE WEN -->
+      <map code="0xa5e8" name="vai42472"/><!-- VAI SYLLABLE PE -->
+      <map code="0xa5e9" name="vai42473"/><!-- VAI SYLLABLE BHE -->
+      <map code="0xa5ea" name="vai42474"/><!-- VAI SYLLABLE BE -->
+      <map code="0xa5eb" name="vai42475"/><!-- VAI SYLLABLE MBE -->
+      <map code="0xa5ec" name="vai42476"/><!-- VAI SYLLABLE KPE -->
+      <map code="0xa5ed" name="vai42477"/><!-- VAI SYLLABLE KPEN -->
+      <map code="0xa5ee" name="vai42478"/><!-- VAI SYLLABLE MGBE -->
+      <map code="0xa5ef" name="vai42479"/><!-- VAI SYLLABLE GBE -->
+      <map code="0xa5f0" name="vai42480"/><!-- VAI SYLLABLE GBEN -->
+      <map code="0xa5f1" name="vai42481"/><!-- VAI SYLLABLE FE -->
+      <map code="0xa5f2" name="vai42482"/><!-- VAI SYLLABLE VE -->
+      <map code="0xa5f3" name="vai42483"/><!-- VAI SYLLABLE TE -->
+      <map code="0xa5f4" name="vai42484"/><!-- VAI SYLLABLE THE -->
+      <map code="0xa5f5" name="vai42485"/><!-- VAI SYLLABLE DHE -->
+      <map code="0xa5f6" name="vai42486"/><!-- VAI SYLLABLE DHHE -->
+      <map code="0xa5f7" name="vai42487"/><!-- VAI SYLLABLE LE -->
+      <map code="0xa5f8" name="vai42488"/><!-- VAI SYLLABLE RE -->
+      <map code="0xa5f9" name="vai42489"/><!-- VAI SYLLABLE DE -->
+      <map code="0xa5fa" name="vai42490"/><!-- VAI SYLLABLE NDE -->
+      <map code="0xa5fb" name="vai42491"/><!-- VAI SYLLABLE SE -->
+      <map code="0xa5fc" name="vai42492"/><!-- VAI SYLLABLE SHE -->
+      <map code="0xa5fd" name="vai42493"/><!-- VAI SYLLABLE ZE -->
+      <map code="0xa5fe" name="vai42494"/><!-- VAI SYLLABLE ZHE -->
+      <map code="0xa5ff" name="vai42495"/><!-- VAI SYLLABLE CE -->
+      <map code="0xa600" name="vai42496"/><!-- VAI SYLLABLE JE -->
+      <map code="0xa601" name="vai42497"/><!-- VAI SYLLABLE NJE -->
+      <map code="0xa602" name="vai42498"/><!-- VAI SYLLABLE YE -->
+      <map code="0xa603" name="vai42499"/><!-- VAI SYLLABLE KE -->
+      <map code="0xa604" name="vai42500"/><!-- VAI SYLLABLE NGGE -->
+      <map code="0xa605" name="vai42501"/><!-- VAI SYLLABLE NGGEN -->
+      <map code="0xa606" name="vai42502"/><!-- VAI SYLLABLE GE -->
+      <map code="0xa607" name="vai42503"/><!-- VAI SYLLABLE GEN -->
+      <map code="0xa608" name="vai42504"/><!-- VAI SYLLABLE ME -->
+      <map code="0xa609" name="vai42505"/><!-- VAI SYLLABLE NE -->
+      <map code="0xa60a" name="vai42506"/><!-- VAI SYLLABLE NYE -->
+      <map code="0xa60b" name="vai42507"/><!-- VAI SYLLABLE NG -->
+      <map code="0xa60c" name="vai42508"/><!-- VAI SYLLABLE LENGTHENER -->
+      <map code="0xa60d" name="vai42509"/><!-- VAI COMMA -->
+      <map code="0xa60e" name="vai42510"/><!-- VAI FULL STOP -->
+      <map code="0xa60f" name="vai42511"/><!-- VAI QUESTION MARK -->
+      <map code="0xa610" name="vai42512"/><!-- VAI SYLLABLE NDOLE FA -->
+      <map code="0xa611" name="vai42513"/><!-- VAI SYLLABLE NDOLE KA -->
+      <map code="0xa612" name="vai42514"/><!-- VAI SYLLABLE NDOLE SOO -->
+      <map code="0xa613" name="vai42515"/><!-- VAI SYMBOL FEENG -->
+      <map code="0xa614" name="vai42516"/><!-- VAI SYMBOL KEENG -->
+      <map code="0xa615" name="vai42517"/><!-- VAI SYMBOL TING -->
+      <map code="0xa616" name="vai42518"/><!-- VAI SYMBOL NII -->
+      <map code="0xa617" name="vai42519"/><!-- VAI SYMBOL BANG -->
+      <map code="0xa618" name="vai42520"/><!-- VAI SYMBOL FAA -->
+      <map code="0xa619" name="vai42521"/><!-- VAI SYMBOL TAA -->
+      <map code="0xa61a" name="vai42522"/><!-- VAI SYMBOL DANG -->
+      <map code="0xa61b" name="vai42523"/><!-- VAI SYMBOL DOONG -->
+      <map code="0xa61c" name="vai42524"/><!-- VAI SYMBOL KUNG -->
+      <map code="0xa61d" name="vai42525"/><!-- VAI SYMBOL TONG -->
+      <map code="0xa61e" name="vai42526"/><!-- VAI SYMBOL DO-O -->
+      <map code="0xa61f" name="vai42527"/><!-- VAI SYMBOL JONG -->
+      <map code="0xa620" name="vai42528"/><!-- VAI DIGIT ZERO -->
+      <map code="0xa621" name="vai42529"/><!-- VAI DIGIT ONE -->
+      <map code="0xa622" name="vai42530"/><!-- VAI DIGIT TWO -->
+      <map code="0xa623" name="vai42531"/><!-- VAI DIGIT THREE -->
+      <map code="0xa624" name="vai42532"/><!-- VAI DIGIT FOUR -->
+      <map code="0xa625" name="vai42533"/><!-- VAI DIGIT FIVE -->
+      <map code="0xa626" name="vai42534"/><!-- VAI DIGIT SIX -->
+      <map code="0xa627" name="vai42535"/><!-- VAI DIGIT SEVEN -->
+      <map code="0xa628" name="vai42536"/><!-- VAI DIGIT EIGHT -->
+      <map code="0xa629" name="vai42537"/><!-- VAI DIGIT NINE -->
+      <map code="0xa62a" name="vai42538"/><!-- VAI SYLLABLE NDOLE MA -->
+      <map code="0xa62b" name="vai42539"/><!-- VAI SYLLABLE NDOLE DO -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1600" lsb="0"/>
+    <mtx name="vai42240" width="1300" lsb="50"/>
+    <mtx name="vai42241" width="1388" lsb="83"/>
+    <mtx name="vai42242" width="1558" lsb="132"/>
+    <mtx name="vai42243" width="1714" lsb="168"/>
+    <mtx name="vai42244" width="1714" lsb="125"/>
+    <mtx name="vai42245" width="1764" lsb="60"/>
+    <mtx name="vai42246" width="2164" lsb="60"/>
+    <mtx name="vai42247" width="1470" lsb="149"/>
+    <mtx name="vai42248" width="1470" lsb="121"/>
+    <mtx name="vai42249" width="1336" lsb="54"/>
+    <mtx name="vai42250" width="1336" lsb="50"/>
+    <mtx name="vai42251" width="1336" lsb="54"/>
+    <mtx name="vai42252" width="1088" lsb="50"/>
+    <mtx name="vai42253" width="1088" lsb="50"/>
+    <mtx name="vai42254" width="1826" lsb="162"/>
+    <mtx name="vai42255" width="1848" lsb="122"/>
+    <mtx name="vai42256" width="2392" lsb="116"/>
+    <mtx name="vai42257" width="2392" lsb="116"/>
+    <mtx name="vai42258" width="1702" lsb="124"/>
+    <mtx name="vai42259" width="1702" lsb="124"/>
+    <mtx name="vai42260" width="1418" lsb="111"/>
+    <mtx name="vai42261" width="1390" lsb="77"/>
+    <mtx name="vai42262" width="1400" lsb="96"/>
+    <mtx name="vai42263" width="1402" lsb="96"/>
+    <mtx name="vai42264" width="1400" lsb="96"/>
+    <mtx name="vai42265" width="1400" lsb="96"/>
+    <mtx name="vai42266" width="2132" lsb="50"/>
+    <mtx name="vai42267" width="2132" lsb="50"/>
+    <mtx name="vai42268" width="1558" lsb="54"/>
+    <mtx name="vai42269" width="1558" lsb="54"/>
+    <mtx name="vai42270" width="2780" lsb="96"/>
+    <mtx name="vai42271" width="2080" lsb="96"/>
+    <mtx name="vai42272" width="1580" lsb="76"/>
+    <mtx name="vai42273" width="1448" lsb="133"/>
+    <mtx name="vai42274" width="1544" lsb="50"/>
+    <mtx name="vai42275" width="2132" lsb="50"/>
+    <mtx name="vai42276" width="1702" lsb="124"/>
+    <mtx name="vai42277" width="1882" lsb="124"/>
+    <mtx name="vai42278" width="1862" lsb="135"/>
+    <mtx name="vai42279" width="900" lsb="71"/>
+    <mtx name="vai42280" width="1684" lsb="129"/>
+    <mtx name="vai42281" width="1784" lsb="144"/>
+    <mtx name="vai42282" width="1214" lsb="96"/>
+    <mtx name="vai42283" width="1744" lsb="50"/>
+    <mtx name="vai42284" width="1328" lsb="63"/>
+    <mtx name="vai42285" width="1408" lsb="63"/>
+    <mtx name="vai42286" width="1234" lsb="76"/>
+    <mtx name="vai42287" width="1292" lsb="50"/>
+    <mtx name="vai42288" width="1540" lsb="76"/>
+    <mtx name="vai42289" width="1590" lsb="101"/>
+    <mtx name="vai42290" width="1456" lsb="78"/>
+    <mtx name="vai42291" width="1602" lsb="154"/>
+    <mtx name="vai42292" width="1688" lsb="90"/>
+    <mtx name="vai42293" width="1322" lsb="76"/>
+    <mtx name="vai42294" width="1322" lsb="76"/>
+    <mtx name="vai42295" width="868" lsb="144"/>
+    <mtx name="vai42296" width="868" lsb="50"/>
+    <mtx name="vai42297" width="1232" lsb="64"/>
+    <mtx name="vai42298" width="1810" lsb="83"/>
+    <mtx name="vai42299" width="1526" lsb="63"/>
+    <mtx name="vai42300" width="1666" lsb="63"/>
+    <mtx name="vai42301" width="1364" lsb="50"/>
+    <mtx name="vai42302" width="1546" lsb="63"/>
+    <mtx name="vai42303" width="1212" lsb="50"/>
+    <mtx name="vai42304" width="1812" lsb="66"/>
+    <mtx name="vai42305" width="1812" lsb="66"/>
+    <mtx name="vai42306" width="1812" lsb="66"/>
+    <mtx name="vai42307" width="1056" lsb="99"/>
+    <mtx name="vai42308" width="1056" lsb="99"/>
+    <mtx name="vai42309" width="1900" lsb="110"/>
+    <mtx name="vai42310" width="1556" lsb="62"/>
+    <mtx name="vai42311" width="1252" lsb="72"/>
+    <mtx name="vai42312" width="1390" lsb="77"/>
+    <mtx name="vai42313" width="1092" lsb="65"/>
+    <mtx name="vai42314" width="1436" lsb="50"/>
+    <mtx name="vai42315" width="1480" lsb="50"/>
+    <mtx name="vai42316" width="1856" lsb="89"/>
+    <mtx name="vai42317" width="1856" lsb="89"/>
+    <mtx name="vai42318" width="1602" lsb="154"/>
+    <mtx name="vai42319" width="1864" lsb="166"/>
+    <mtx name="vai42320" width="1738" lsb="151"/>
+    <mtx name="vai42321" width="1670" lsb="101"/>
+    <mtx name="vai42322" width="1892" lsb="97"/>
+    <mtx name="vai42323" width="1788" lsb="116"/>
+    <mtx name="vai42324" width="1364" lsb="50"/>
+    <mtx name="vai42325" width="1294" lsb="53"/>
+    <mtx name="vai42326" width="1496" lsb="50"/>
+    <mtx name="vai42327" width="1214" lsb="95"/>
+    <mtx name="vai42328" width="1096" lsb="50"/>
+    <mtx name="vai42329" width="1468" lsb="65"/>
+    <mtx name="vai42330" width="1412" lsb="89"/>
+    <mtx name="vai42331" width="1412" lsb="89"/>
+    <mtx name="vai42332" width="1526" lsb="116"/>
+    <mtx name="vai42333" width="1924" lsb="116"/>
+    <mtx name="vai42334" width="1404" lsb="68"/>
+    <mtx name="vai42335" width="1404" lsb="68"/>
+    <mtx name="vai42336" width="1756" lsb="51"/>
+    <mtx name="vai42337" width="1756" lsb="51"/>
+    <mtx name="vai42338" width="1834" lsb="124"/>
+    <mtx name="vai42339" width="1834" lsb="86"/>
+    <mtx name="vai42340" width="1748" lsb="51"/>
+    <mtx name="vai42341" width="1812" lsb="64"/>
+    <mtx name="vai42342" width="1446" lsb="141"/>
+    <mtx name="vai42343" width="1536" lsb="50"/>
+    <mtx name="vai42344" width="1358" lsb="50"/>
+    <mtx name="vai42345" width="1620" lsb="111"/>
+    <mtx name="vai42346" width="1344" lsb="152"/>
+    <mtx name="vai42347" width="1634" lsb="57"/>
+    <mtx name="vai42348" width="1486" lsb="91"/>
+    <mtx name="vai42349" width="1896" lsb="50"/>
+    <mtx name="vai42350" width="1464" lsb="50"/>
+    <mtx name="vai42351" width="1228" lsb="50"/>
+    <mtx name="vai42352" width="1828" lsb="128"/>
+    <mtx name="vai42353" width="1358" lsb="84"/>
+    <mtx name="vai42354" width="1418" lsb="84"/>
+    <mtx name="vai42355" width="1358" lsb="124"/>
+    <mtx name="vai42356" width="1422" lsb="147"/>
+    <mtx name="vai42357" width="1482" lsb="107"/>
+    <mtx name="vai42358" width="1132" lsb="50"/>
+    <mtx name="vai42359" width="1132" lsb="50"/>
+    <mtx name="vai42360" width="1472" lsb="91"/>
+    <mtx name="vai42361" width="1774" lsb="60"/>
+    <mtx name="vai42362" width="1198" lsb="132"/>
+    <mtx name="vai42363" width="1586" lsb="64"/>
+    <mtx name="vai42364" width="1186" lsb="104"/>
+    <mtx name="vai42365" width="1452" lsb="109"/>
+    <mtx name="vai42366" width="1452" lsb="109"/>
+    <mtx name="vai42367" width="1376" lsb="50"/>
+    <mtx name="vai42368" width="1376" lsb="50"/>
+    <mtx name="vai42369" width="1856" lsb="89"/>
+    <mtx name="vai42370" width="1856" lsb="89"/>
+    <mtx name="vai42371" width="1714" lsb="124"/>
+    <mtx name="vai42372" width="1714" lsb="124"/>
+    <mtx name="vai42373" width="1736" lsb="86"/>
+    <mtx name="vai42374" width="1876" lsb="140"/>
+    <mtx name="vai42375" width="1560" lsb="157"/>
+    <mtx name="vai42376" width="1602" lsb="133"/>
+    <mtx name="vai42377" width="998" lsb="87"/>
+    <mtx name="vai42378" width="1428" lsb="50"/>
+    <mtx name="vai42379" width="1280" lsb="111"/>
+    <mtx name="vai42380" width="1280" lsb="152"/>
+    <mtx name="vai42381" width="1642" lsb="117"/>
+    <mtx name="vai42382" width="1004" lsb="100"/>
+    <mtx name="vai42383" width="1464" lsb="50"/>
+    <mtx name="vai42384" width="1638" lsb="134"/>
+    <mtx name="vai42385" width="1344" lsb="147"/>
+    <mtx name="vai42386" width="1774" lsb="60"/>
+    <mtx name="vai42387" width="1984" lsb="144"/>
+    <mtx name="vai42388" width="1400" lsb="92"/>
+    <mtx name="vai42389" width="1564" lsb="140"/>
+    <mtx name="vai42390" width="1608" lsb="162"/>
+    <mtx name="vai42391" width="1536" lsb="151"/>
+    <mtx name="vai42392" width="1432" lsb="50"/>
+    <mtx name="vai42393" width="1412" lsb="89"/>
+    <mtx name="vai42394" width="1558" lsb="160"/>
+    <mtx name="vai42395" width="1580" lsb="50"/>
+    <mtx name="vai42396" width="1764" lsb="60"/>
+    <mtx name="vai42397" width="1500" lsb="89"/>
+    <mtx name="vai42398" width="1560" lsb="88"/>
+    <mtx name="vai42399" width="1452" lsb="70"/>
+    <mtx name="vai42400" width="1452" lsb="70"/>
+    <mtx name="vai42401" width="1452" lsb="80"/>
+    <mtx name="vai42402" width="1706" lsb="60"/>
+    <mtx name="vai42403" width="1944" lsb="60"/>
+    <mtx name="vai42404" width="1062" lsb="87"/>
+    <mtx name="vai42405" width="1190" lsb="64"/>
+    <mtx name="vai42406" width="1620" lsb="96"/>
+    <mtx name="vai42407" width="1944" lsb="86"/>
+    <mtx name="vai42408" width="1342" lsb="94"/>
+    <mtx name="vai42409" width="1342" lsb="94"/>
+    <mtx name="vai42410" width="1342" lsb="94"/>
+    <mtx name="vai42411" width="1342" lsb="94"/>
+    <mtx name="vai42412" width="1418" lsb="111"/>
+    <mtx name="vai42413" width="1418" lsb="111"/>
+    <mtx name="vai42414" width="1418" lsb="111"/>
+    <mtx name="vai42415" width="1418" lsb="111"/>
+    <mtx name="vai42416" width="1542" lsb="94"/>
+    <mtx name="vai42417" width="1542" lsb="94"/>
+    <mtx name="vai42418" width="1542" lsb="94"/>
+    <mtx name="vai42419" width="1542" lsb="94"/>
+    <mtx name="vai42420" width="1234" lsb="76"/>
+    <mtx name="vai42421" width="1088" lsb="50"/>
+    <mtx name="vai42422" width="1088" lsb="50"/>
+    <mtx name="vai42423" width="1344" lsb="152"/>
+    <mtx name="vai42424" width="1520" lsb="96"/>
+    <mtx name="vai42425" width="1224" lsb="104"/>
+    <mtx name="vai42426" width="1590" lsb="101"/>
+    <mtx name="vai42427" width="1676" lsb="50"/>
+    <mtx name="vai42428" width="1676" lsb="50"/>
+    <mtx name="vai42429" width="1694" lsb="156"/>
+    <mtx name="vai42430" width="1674" lsb="50"/>
+    <mtx name="vai42431" width="1544" lsb="78"/>
+    <mtx name="vai42432" width="1694" lsb="135"/>
+    <mtx name="vai42433" width="1944" lsb="60"/>
+    <mtx name="vai42434" width="1944" lsb="60"/>
+    <mtx name="vai42435" width="1404" lsb="50"/>
+    <mtx name="vai42436" width="1404" lsb="50"/>
+    <mtx name="vai42437" width="1650" lsb="151"/>
+    <mtx name="vai42438" width="1650" lsb="135"/>
+    <mtx name="vai42439" width="1632" lsb="50"/>
+    <mtx name="vai42440" width="1632" lsb="50"/>
+    <mtx name="vai42441" width="1176" lsb="54"/>
+    <mtx name="vai42442" width="1176" lsb="50"/>
+    <mtx name="vai42443" width="1350" lsb="51"/>
+    <mtx name="vai42444" width="1642" lsb="137"/>
+    <mtx name="vai42445" width="1350" lsb="51"/>
+    <mtx name="vai42446" width="1678" lsb="155"/>
+    <mtx name="vai42447" width="1074" lsb="88"/>
+    <mtx name="vai42448" width="1074" lsb="50"/>
+    <mtx name="vai42449" width="1476" lsb="66"/>
+    <mtx name="vai42450" width="1476" lsb="66"/>
+    <mtx name="vai42451" width="1454" lsb="50"/>
+    <mtx name="vai42452" width="1624" lsb="50"/>
+    <mtx name="vai42453" width="1454" lsb="50"/>
+    <mtx name="vai42454" width="1624" lsb="50"/>
+    <mtx name="vai42455" width="1090" lsb="50"/>
+    <mtx name="vai42456" width="1368" lsb="50"/>
+    <mtx name="vai42457" width="1368" lsb="50"/>
+    <mtx name="vai42458" width="1118" lsb="91"/>
+    <mtx name="vai42459" width="1472" lsb="91"/>
+    <mtx name="vai42460" width="2098" lsb="86"/>
+    <mtx name="vai42461" width="1572" lsb="64"/>
+    <mtx name="vai42462" width="1226" lsb="50"/>
+    <mtx name="vai42463" width="1132" lsb="50"/>
+    <mtx name="vai42464" width="1912" lsb="50"/>
+    <mtx name="vai42465" width="1414" lsb="62"/>
+    <mtx name="vai42466" width="2512" lsb="102"/>
+    <mtx name="vai42467" width="1506" lsb="50"/>
+    <mtx name="vai42468" width="1522" lsb="116"/>
+    <mtx name="vai42469" width="1936" lsb="64"/>
+    <mtx name="vai42470" width="1476" lsb="66"/>
+    <mtx name="vai42471" width="1516" lsb="86"/>
+    <mtx name="vai42472" width="1146" lsb="50"/>
+    <mtx name="vai42473" width="1330" lsb="67"/>
+    <mtx name="vai42474" width="1274" lsb="50"/>
+    <mtx name="vai42475" width="1474" lsb="50"/>
+    <mtx name="vai42476" width="1774" lsb="60"/>
+    <mtx name="vai42477" width="1774" lsb="60"/>
+    <mtx name="vai42478" width="1774" lsb="60"/>
+    <mtx name="vai42479" width="1746" lsb="61"/>
+    <mtx name="vai42480" width="1746" lsb="61"/>
+    <mtx name="vai42481" width="1472" lsb="91"/>
+    <mtx name="vai42482" width="1472" lsb="91"/>
+    <mtx name="vai42483" width="1640" lsb="50"/>
+    <mtx name="vai42484" width="1800" lsb="50"/>
+    <mtx name="vai42485" width="1620" lsb="50"/>
+    <mtx name="vai42486" width="1620" lsb="50"/>
+    <mtx name="vai42487" width="1220" lsb="82"/>
+    <mtx name="vai42488" width="1220" lsb="50"/>
+    <mtx name="vai42489" width="1220" lsb="50"/>
+    <mtx name="vai42490" width="1220" lsb="82"/>
+    <mtx name="vai42491" width="1810" lsb="83"/>
+    <mtx name="vai42492" width="1810" lsb="83"/>
+    <mtx name="vai42493" width="1810" lsb="83"/>
+    <mtx name="vai42494" width="1810" lsb="83"/>
+    <mtx name="vai42495" width="1392" lsb="50"/>
+    <mtx name="vai42496" width="1652" lsb="50"/>
+    <mtx name="vai42497" width="1632" lsb="50"/>
+    <mtx name="vai42498" width="1592" lsb="50"/>
+    <mtx name="vai42499" width="1412" lsb="89"/>
+    <mtx name="vai42500" width="1412" lsb="89"/>
+    <mtx name="vai42501" width="1412" lsb="51"/>
+    <mtx name="vai42502" width="1412" lsb="89"/>
+    <mtx name="vai42503" width="1412" lsb="50"/>
+    <mtx name="vai42504" width="1800" lsb="96"/>
+    <mtx name="vai42505" width="1136" lsb="50"/>
+    <mtx name="vai42506" width="1514" lsb="140"/>
+    <mtx name="vai42507" width="1646" lsb="165"/>
+    <mtx name="vai42508" width="1270" lsb="50"/>
+    <mtx name="vai42509" width="942" lsb="132"/>
+    <mtx name="vai42510" width="1138" lsb="120"/>
+    <mtx name="vai42511" width="1484" lsb="126"/>
+    <mtx name="vai42512" width="2692" lsb="114"/>
+    <mtx name="vai42513" width="1544" lsb="78"/>
+    <mtx name="vai42514" width="1962" lsb="50"/>
+    <mtx name="vai42515" width="982" lsb="50"/>
+    <mtx name="vai42516" width="1722" lsb="145"/>
+    <mtx name="vai42517" width="1856" lsb="76"/>
+    <mtx name="vai42518" width="1380" lsb="96"/>
+    <mtx name="vai42519" width="1418" lsb="51"/>
+    <mtx name="vai42520" width="1454" lsb="50"/>
+    <mtx name="vai42521" width="1484" lsb="50"/>
+    <mtx name="vai42522" width="2156" lsb="62"/>
+    <mtx name="vai42523" width="1828" lsb="138"/>
+    <mtx name="vai42524" width="1444" lsb="50"/>
+    <mtx name="vai42525" width="1652" lsb="50"/>
+    <mtx name="vai42526" width="1838" lsb="118"/>
+    <mtx name="vai42527" width="1244" lsb="136"/>
+    <mtx name="vai42528" width="1190" lsb="50"/>
+    <mtx name="vai42529" width="600" lsb="96"/>
+    <mtx name="vai42530" width="1324" lsb="115"/>
+    <mtx name="vai42531" width="1332" lsb="129"/>
+    <mtx name="vai42532" width="1308" lsb="142"/>
+    <mtx name="vai42533" width="1298" lsb="101"/>
+    <mtx name="vai42534" width="1092" lsb="51"/>
+    <mtx name="vai42535" width="1310" lsb="165"/>
+    <mtx name="vai42536" width="1176" lsb="85"/>
+    <mtx name="vai42537" width="1244" lsb="50"/>
+    <mtx name="vai42538" width="1794" lsb="65"/>
+    <mtx name="vai42539" width="1086" lsb="101"/>
+  </hmtx>
+
+</ttFont>

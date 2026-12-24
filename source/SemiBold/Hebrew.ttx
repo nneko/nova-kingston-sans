@@ -1,0 +1,4465 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="hebrew1"/>
+    <GlyphID id="2" name="hebrew2"/>
+    <GlyphID id="3" name="hebrew3"/>
+    <GlyphID id="4" name="hebrew4"/>
+    <GlyphID id="5" name="hebrew5"/>
+    <GlyphID id="6" name="hebrew6"/>
+    <GlyphID id="7" name="hebrew7"/>
+    <GlyphID id="8" name="hebrew8"/>
+    <GlyphID id="9" name="hebrew9"/>
+    <GlyphID id="10" name="hebrew10"/>
+    <GlyphID id="11" name="hebrew11"/>
+    <GlyphID id="12" name="hebrew12"/>
+    <GlyphID id="13" name="hebrew13"/>
+    <GlyphID id="14" name="hebrew14"/>
+    <GlyphID id="15" name="hebrew15"/>
+    <GlyphID id="16" name="hebrew16"/>
+    <GlyphID id="17" name="hebrew17"/>
+    <GlyphID id="18" name="hebrew18"/>
+    <GlyphID id="19" name="hebrew19"/>
+    <GlyphID id="20" name="hebrew20"/>
+    <GlyphID id="21" name="hebrew21"/>
+    <GlyphID id="22" name="hebrew22"/>
+    <GlyphID id="23" name="hebrew23"/>
+    <GlyphID id="24" name="hebrew24"/>
+    <GlyphID id="25" name="hebrew25"/>
+    <GlyphID id="26" name="hebrew26"/>
+    <GlyphID id="27" name="hebrew27"/>
+    <GlyphID id="28" name="hebrew28"/>
+    <GlyphID id="29" name="hebrew29"/>
+    <GlyphID id="30" name="hebrew30"/>
+    <GlyphID id="31" name="hebrew31"/>
+    <GlyphID id="32" name="hebrew32"/>
+    <GlyphID id="33" name="hebrew33"/>
+    <GlyphID id="34" name="hebrew34"/>
+    <GlyphID id="35" name="hebrew35"/>
+    <GlyphID id="36" name="hebrew36"/>
+    <GlyphID id="37" name="hebrew37"/>
+    <GlyphID id="38" name="hebrew38"/>
+    <GlyphID id="39" name="hebrew39"/>
+    <GlyphID id="40" name="hebrew40"/>
+    <GlyphID id="41" name="hebrew41"/>
+    <GlyphID id="42" name="hebrew42"/>
+    <GlyphID id="43" name="hebrew43"/>
+    <GlyphID id="44" name="hebrew44"/>
+    <GlyphID id="45" name="hebrew45"/>
+    <GlyphID id="46" name="hebrew46"/>
+    <GlyphID id="47" name="hebrew47"/>
+    <GlyphID id="48" name="hebrew48"/>
+    <GlyphID id="49" name="hebrew49"/>
+    <GlyphID id="50" name="hebrew50"/>
+    <GlyphID id="51" name="hebrew51"/>
+    <GlyphID id="52" name="hebrew52"/>
+    <GlyphID id="53" name="hebrew53"/>
+    <GlyphID id="54" name="hebrew54"/>
+    <GlyphID id="55" name="hebrew55"/>
+    <GlyphID id="56" name="hebrew56"/>
+    <GlyphID id="57" name="hebrew57"/>
+    <GlyphID id="58" name="hebrew58"/>
+    <GlyphID id="59" name="hebrew59"/>
+    <GlyphID id="60" name="hebrew60"/>
+    <GlyphID id="61" name="hebrew61"/>
+    <GlyphID id="62" name="hebrew62"/>
+    <GlyphID id="63" name="hebrew63"/>
+    <GlyphID id="64" name="hebrew64"/>
+    <GlyphID id="65" name="hebrew65"/>
+    <GlyphID id="66" name="hebrew66"/>
+    <GlyphID id="67" name="hebrew67"/>
+    <GlyphID id="68" name="hebrew68"/>
+    <GlyphID id="69" name="hebrew69"/>
+    <GlyphID id="70" name="hebrew70"/>
+    <GlyphID id="71" name="hebrew71"/>
+    <GlyphID id="72" name="hebrew72"/>
+    <GlyphID id="73" name="hebrew73"/>
+    <GlyphID id="74" name="hebrew74"/>
+    <GlyphID id="75" name="hebrew75"/>
+    <GlyphID id="76" name="hebrew76"/>
+    <GlyphID id="77" name="hebrew77"/>
+    <GlyphID id="78" name="hebrew78"/>
+    <GlyphID id="79" name="hebrew79"/>
+    <GlyphID id="80" name="hebrew80"/>
+    <GlyphID id="81" name="hebrew81"/>
+    <GlyphID id="82" name="hebrew82"/>
+    <GlyphID id="83" name="hebrew83"/>
+    <GlyphID id="84" name="hebrew84"/>
+    <GlyphID id="85" name="hebrew85"/>
+    <GlyphID id="86" name="hebrew86"/>
+    <GlyphID id="87" name="hebrew87"/>
+    <GlyphID id="88" name="hebrew88"/>
+    <GlyphID id="89" name="hebrew89"/>
+    <GlyphID id="90" name="hebrew90"/>
+    <GlyphID id="91" name="hebrew91"/>
+    <GlyphID id="92" name="hebrew92"/>
+    <GlyphID id="93" name="hebrew93"/>
+    <GlyphID id="94" name="hebrew94"/>
+    <GlyphID id="95" name="hebrew95"/>
+    <GlyphID id="96" name="hebrew96"/>
+    <GlyphID id="97" name="hebrew97"/>
+    <GlyphID id="98" name="hebrew98"/>
+    <GlyphID id="99" name="hebrew99"/>
+    <GlyphID id="100" name="hebrew100"/>
+    <GlyphID id="101" name="hebrew101"/>
+    <GlyphID id="102" name="hebrew102"/>
+    <GlyphID id="103" name="hebrew103"/>
+    <GlyphID id="104" name="hebrew104"/>
+    <GlyphID id="105" name="hebrew105"/>
+    <GlyphID id="106" name="hebrew106"/>
+    <GlyphID id="107" name="hebrew107"/>
+    <GlyphID id="108" name="hebrew108"/>
+    <GlyphID id="109" name="hebrew109"/>
+    <GlyphID id="110" name="hebrew110"/>
+    <GlyphID id="111" name="hebrew111"/>
+    <GlyphID id="112" name="hebrew112"/>
+    <GlyphID id="113" name="hebrew113"/>
+    <GlyphID id="114" name="hebrew114"/>
+    <GlyphID id="115" name="hebrew115"/>
+    <GlyphID id="116" name="hebrew116"/>
+    <GlyphID id="117" name="hebrew117"/>
+    <GlyphID id="118" name="hebrew118"/>
+    <GlyphID id="119" name="hebrew119"/>
+    <GlyphID id="120" name="hebrew120"/>
+    <GlyphID id="121" name="hebrew121"/>
+    <GlyphID id="122" name="hebrew122"/>
+    <GlyphID id="123" name="hebrew123"/>
+    <GlyphID id="124" name="hebrew124"/>
+    <GlyphID id="125" name="hebrew125"/>
+    <GlyphID id="126" name="hebrew126"/>
+    <GlyphID id="127" name="hebrew127"/>
+    <GlyphID id="128" name="hebrew128"/>
+    <GlyphID id="129" name="hebrew129"/>
+    <GlyphID id="130" name="hebrew130"/>
+    <GlyphID id="131" name="hebrew131"/>
+    <GlyphID id="132" name="hebrew132"/>
+    <GlyphID id="133" name="hebrew133"/>
+    <GlyphID id="134" name="hebrew134"/>
+    <GlyphID id="135" name="hebrew135"/>
+    <GlyphID id="136" name="hebrew136"/>
+    <GlyphID id="137" name="hebrew137"/>
+    <GlyphID id="138" name="hebrew138"/>
+    <GlyphID id="139" name="hebrew139"/>
+    <GlyphID id="140" name="hebrew140"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x591" name="hebrew18"/><!-- HEBREW ACCENT ETNAHTA -->
+      <map code="0x592" name="hebrew87"/><!-- HEBREW ACCENT SEGOL -->
+      <map code="0x593" name="hebrew88"/><!-- HEBREW ACCENT SHALSHELET -->
+      <map code="0x594" name="hebrew135"/><!-- HEBREW ACCENT ZAQEF QATAN -->
+      <map code="0x595" name="hebrew134"/><!-- HEBREW ACCENT ZAQEF GADOL -->
+      <map code="0x596" name="hebrew107"/><!-- HEBREW ACCENT TIPEHA -->
+      <map code="0x597" name="hebrew83"/><!-- HEBREW ACCENT REVIA -->
+      <map code="0x598" name="hebrew136"/><!-- HEBREW ACCENT ZARQA -->
+      <map code="0x599" name="hebrew67"/><!-- HEBREW ACCENT PASHTA -->
+      <map code="0x59a" name="hebrew128"/><!-- HEBREW ACCENT YETIV -->
+      <map code="0x59b" name="hebrew106"/><!-- HEBREW ACCENT TEVIR -->
+      <map code="0x59c" name="hebrew28"/><!-- HEBREW ACCENT GERESH -->
+      <map code="0x59d" name="hebrew29"/><!-- HEBREW ACCENT GERESH MUQDAM -->
+      <map code="0x59e" name="hebrew31"/><!-- HEBREW ACCENT GERSHAYIM -->
+      <map code="0x59f" name="hebrew76"/><!-- HEBREW ACCENT QARNEY PARA -->
+      <map code="0x5a0" name="hebrew102"/><!-- HEBREW ACCENT TELISHA GEDOLA -->
+      <map code="0x5a1" name="hebrew69"/><!-- HEBREW ACCENT PAZER -->
+      <map code="0x5a2" name="hebrew7"/><!-- HEBREW ACCENT ATNAH HAFUKH -->
+      <map code="0x5a3" name="hebrew61"/><!-- HEBREW ACCENT MUNAH -->
+      <map code="0x5a4" name="hebrew54"/><!-- HEBREW ACCENT MAHAPAKH -->
+      <map code="0x5a5" name="hebrew60"/><!-- HEBREW ACCENT MERKHA -->
+      <map code="0x5a6" name="hebrew59"/><!-- HEBREW ACCENT MERKHA KEFULA -->
+      <map code="0x5a7" name="hebrew16"/><!-- HEBREW ACCENT DARGA -->
+      <map code="0x5a8" name="hebrew73"/><!-- HEBREW ACCENT QADMA -->
+      <map code="0x5a9" name="hebrew103"/><!-- HEBREW ACCENT TELISHA QETANA -->
+      <map code="0x5aa" name="hebrew127"/><!-- HEBREW ACCENT YERAH BEN YOMO -->
+      <map code="0x5ab" name="hebrew65"/><!-- HEBREW ACCENT OLE -->
+      <map code="0x5ac" name="hebrew46"/><!-- HEBREW ACCENT ILUY -->
+      <map code="0x5ad" name="hebrew17"/><!-- HEBREW ACCENT DEHI -->
+      <map code="0x5ae" name="hebrew139"/><!-- HEBREW ACCENT ZINOR -->
+      <map code="0x5af" name="hebrew56"/><!-- HEBREW MARK MASORA CIRCLE -->
+      <map code="0x5b0" name="hebrew89"/><!-- HEBREW POINT SHEVA -->
+      <map code="0x5b1" name="hebrew38"/><!-- HEBREW POINT HATAF SEGOL -->
+      <map code="0x5b2" name="hebrew34"/><!-- HEBREW POINT HATAF PATAH -->
+      <map code="0x5b3" name="hebrew36"/><!-- HEBREW POINT HATAF QAMATS -->
+      <map code="0x5b4" name="hebrew43"/><!-- HEBREW POINT HIRIQ -->
+      <map code="0x5b5" name="hebrew110"/><!-- HEBREW POINT TSERE -->
+      <map code="0x5b6" name="hebrew86"/><!-- HEBREW POINT SEGOL -->
+      <map code="0x5b7" name="hebrew68"/><!-- HEBREW POINT PATAH -->
+      <map code="0x5b8" name="hebrew74"/><!-- HEBREW POINT QAMATS -->
+      <map code="0x5b9" name="hebrew44"/><!-- HEBREW POINT HOLAM -->
+      <map code="0x5ba" name="hebrew45"/><!-- HEBREW POINT HOLAM HASER FOR VAV -->
+      <map code="0x5bb" name="hebrew79"/><!-- HEBREW POINT QUBUTS -->
+      <map code="0x5bc" name="hebrew13"/><!-- HEBREW POINT DAGESH OR MAPIQ -->
+      <map code="0x5bd" name="hebrew97"/><!-- HEBREW POINT METEG -->
+      <map code="0x5be" name="hebrew55"/><!-- HEBREW PUNCTUATION MAQAF -->
+      <map code="0x5bf" name="hebrew80"/><!-- HEBREW POINT RAFE -->
+      <map code="0x5c0" name="hebrew66"/><!-- HEBREW PUNCTUATION PASEQ -->
+      <map code="0x5c1" name="hebrew94"/><!-- HEBREW POINT SHIN DOT -->
+      <map code="0x5c2" name="hebrew98"/><!-- HEBREW POINT SIN DOT -->
+      <map code="0x5c3" name="hebrew99"/><!-- HEBREW PUNCTUATION SOF PASUQ -->
+      <map code="0x5c4" name="hebrew114"/><!-- HEBREW MARK UPPER DOT -->
+      <map code="0x5c5" name="hebrew53"/><!-- HEBREW MARK LOWER DOT -->
+      <map code="0x5c6" name="hebrew64"/><!-- HEBREW PUNCTUATION NUN HAFUKHA -->
+      <map code="0x5c7" name="hebrew75"/><!-- HEBREW POINT QAMATS QATAN -->
+      <map code="0x5d0" name="hebrew1"/><!-- HEBREW LETTER ALEF -->
+      <map code="0x5d1" name="hebrew10"/><!-- HEBREW LETTER BET -->
+      <map code="0x5d2" name="hebrew32"/><!-- HEBREW LETTER GIMEL -->
+      <map code="0x5d3" name="hebrew14"/><!-- HEBREW LETTER DALET -->
+      <map code="0x5d4" name="hebrew40"/><!-- HEBREW LETTER HE -->
+      <map code="0x5d5" name="hebrew115"/><!-- HEBREW LETTER VAV -->
+      <map code="0x5d6" name="hebrew137"/><!-- HEBREW LETTER ZAYIN -->
+      <map code="0x5d7" name="hebrew42"/><!-- HEBREW LETTER HET -->
+      <map code="0x5d8" name="hebrew104"/><!-- HEBREW LETTER TET -->
+      <map code="0x5d9" name="hebrew129"/><!-- HEBREW LETTER YOD -->
+      <map code="0x5da" name="hebrew19"/><!-- HEBREW LETTER FINAL KAF -->
+      <map code="0x5db" name="hebrew48"/><!-- HEBREW LETTER KAF -->
+      <map code="0x5dc" name="hebrew51"/><!-- HEBREW LETTER LAMED -->
+      <map code="0x5dd" name="hebrew21"/><!-- HEBREW LETTER FINAL MEM -->
+      <map code="0x5de" name="hebrew57"/><!-- HEBREW LETTER MEM -->
+      <map code="0x5df" name="hebrew22"/><!-- HEBREW LETTER FINAL NUN -->
+      <map code="0x5e0" name="hebrew62"/><!-- HEBREW LETTER NUN -->
+      <map code="0x5e1" name="hebrew84"/><!-- HEBREW LETTER SAMEKH -->
+      <map code="0x5e2" name="hebrew8"/><!-- HEBREW LETTER AYIN -->
+      <map code="0x5e3" name="hebrew23"/><!-- HEBREW LETTER FINAL PE -->
+      <map code="0x5e4" name="hebrew70"/><!-- HEBREW LETTER PE -->
+      <map code="0x5e5" name="hebrew25"/><!-- HEBREW LETTER FINAL TSADI -->
+      <map code="0x5e6" name="hebrew108"/><!-- HEBREW LETTER TSADI -->
+      <map code="0x5e7" name="hebrew77"/><!-- HEBREW LETTER QOF -->
+      <map code="0x5e8" name="hebrew81"/><!-- HEBREW LETTER RESH -->
+      <map code="0x5e9" name="hebrew90"/><!-- HEBREW LETTER SHIN -->
+      <map code="0x5ea" name="hebrew100"/><!-- HEBREW LETTER TAV -->
+      <map code="0x5ef" name="hebrew140"/><!-- HEBREW YOD TRIANGLE -->
+      <map code="0x5f0" name="hebrew118"/><!-- HEBREW LIGATURE YIDDISH DOUBLE VAV -->
+      <map code="0x5f1" name="hebrew119"/><!-- HEBREW LIGATURE YIDDISH VAV YOD -->
+      <map code="0x5f2" name="hebrew132"/><!-- HEBREW LIGATURE YIDDISH DOUBLE YOD -->
+      <map code="0x5f3" name="hebrew27"/><!-- HEBREW PUNCTUATION GERESH -->
+      <map code="0x5f4" name="hebrew30"/><!-- HEBREW PUNCTUATION GERSHAYIM -->
+      <map code="0x200c" name="hebrew111"/><!-- ZERO WIDTH NON-JOINER -->
+      <map code="0x200d" name="hebrew112"/><!-- ZERO WIDTH JOINER -->
+      <map code="0x25cc" name="hebrew113"/><!-- DOTTED CIRCLE -->
+      <map code="0xfb1d" name="hebrew131"/><!-- HEBREW LETTER YOD WITH HIRIQ -->
+      <map code="0xfb1e" name="hebrew47"/><!-- HEBREW POINT JUDEO-SPANISH VARIKA -->
+      <map code="0xfb1f" name="hebrew133"/><!-- HEBREW LIGATURE YIDDISH YOD YOD PATAH -->
+      <map code="0xfb20" name="hebrew9"/><!-- HEBREW LETTER ALTERNATIVE AYIN -->
+      <map code="0xfb21" name="hebrew120"/><!-- HEBREW LETTER WIDE ALEF -->
+      <map code="0xfb22" name="hebrew121"/><!-- HEBREW LETTER WIDE DALET -->
+      <map code="0xfb23" name="hebrew122"/><!-- HEBREW LETTER WIDE HE -->
+      <map code="0xfb24" name="hebrew123"/><!-- HEBREW LETTER WIDE KAF -->
+      <map code="0xfb25" name="hebrew124"/><!-- HEBREW LETTER WIDE LAMED -->
+      <map code="0xfb26" name="hebrew26"/><!-- HEBREW LETTER WIDE FINAL MEM -->
+      <map code="0xfb27" name="hebrew125"/><!-- HEBREW LETTER WIDE RESH -->
+      <map code="0xfb28" name="hebrew126"/><!-- HEBREW LETTER WIDE TAV -->
+      <map code="0xfb29" name="hebrew6"/><!-- HEBREW LETTER ALTERNATIVE PLUS SIGN -->
+      <map code="0xfb2a" name="hebrew95"/><!-- HEBREW LETTER SHIN WITH SHIN DOT -->
+      <map code="0xfb2b" name="hebrew96"/><!-- HEBREW LETTER SHIN WITH SIN DOT -->
+      <map code="0xfb2c" name="hebrew92"/><!-- HEBREW LETTER SHIN WITH DAGESH AND SHIN DOT -->
+      <map code="0xfb2d" name="hebrew93"/><!-- HEBREW LETTER SHIN WITH DAGESH AND SIN DOT -->
+      <map code="0xfb2e" name="hebrew4"/><!-- HEBREW LETTER ALEF WITH PATAH -->
+      <map code="0xfb2f" name="hebrew5"/><!-- HEBREW LETTER ALEF WITH QAMATS -->
+      <map code="0xfb30" name="hebrew2"/><!-- HEBREW LETTER ALEF WITH MAPIQ -->
+      <map code="0xfb31" name="hebrew11"/><!-- HEBREW LETTER BET WITH DAGESH -->
+      <map code="0xfb32" name="hebrew33"/><!-- HEBREW LETTER GIMEL WITH DAGESH -->
+      <map code="0xfb33" name="hebrew15"/><!-- HEBREW LETTER DALET WITH DAGESH -->
+      <map code="0xfb34" name="hebrew41"/><!-- HEBREW LETTER HE WITH MAPIQ -->
+      <map code="0xfb35" name="hebrew116"/><!-- HEBREW LETTER VAV WITH DAGESH -->
+      <map code="0xfb36" name="hebrew138"/><!-- HEBREW LETTER ZAYIN WITH DAGESH -->
+      <map code="0xfb38" name="hebrew105"/><!-- HEBREW LETTER TET WITH DAGESH -->
+      <map code="0xfb39" name="hebrew130"/><!-- HEBREW LETTER YOD WITH DAGESH -->
+      <map code="0xfb3a" name="hebrew20"/><!-- HEBREW LETTER FINAL KAF WITH DAGESH -->
+      <map code="0xfb3b" name="hebrew49"/><!-- HEBREW LETTER KAF WITH DAGESH -->
+      <map code="0xfb3c" name="hebrew52"/><!-- HEBREW LETTER LAMED WITH DAGESH -->
+      <map code="0xfb3e" name="hebrew58"/><!-- HEBREW LETTER MEM WITH DAGESH -->
+      <map code="0xfb40" name="hebrew63"/><!-- HEBREW LETTER NUN WITH DAGESH -->
+      <map code="0xfb41" name="hebrew85"/><!-- HEBREW LETTER SAMEKH WITH DAGESH -->
+      <map code="0xfb43" name="hebrew24"/><!-- HEBREW LETTER FINAL PE WITH DAGESH -->
+      <map code="0xfb44" name="hebrew71"/><!-- HEBREW LETTER PE WITH DAGESH -->
+      <map code="0xfb46" name="hebrew109"/><!-- HEBREW LETTER TSADI WITH DAGESH -->
+      <map code="0xfb47" name="hebrew78"/><!-- HEBREW LETTER QOF WITH DAGESH -->
+      <map code="0xfb48" name="hebrew82"/><!-- HEBREW LETTER RESH WITH DAGESH -->
+      <map code="0xfb49" name="hebrew91"/><!-- HEBREW LETTER SHIN WITH DAGESH -->
+      <map code="0xfb4a" name="hebrew101"/><!-- HEBREW LETTER TAV WITH DAGESH -->
+      <map code="0xfb4b" name="hebrew117"/><!-- HEBREW LETTER VAV WITH HOLAM -->
+      <map code="0xfb4c" name="hebrew12"/><!-- HEBREW LETTER BET WITH RAFE -->
+      <map code="0xfb4d" name="hebrew50"/><!-- HEBREW LETTER KAF WITH RAFE -->
+      <map code="0xfb4e" name="hebrew72"/><!-- HEBREW LETTER PE WITH RAFE -->
+      <map code="0xfb4f" name="hebrew3"/><!-- HEBREW LIGATURE ALEF LAMED -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x591" name="hebrew18"/><!-- HEBREW ACCENT ETNAHTA -->
+      <map code="0x592" name="hebrew87"/><!-- HEBREW ACCENT SEGOL -->
+      <map code="0x593" name="hebrew88"/><!-- HEBREW ACCENT SHALSHELET -->
+      <map code="0x594" name="hebrew135"/><!-- HEBREW ACCENT ZAQEF QATAN -->
+      <map code="0x595" name="hebrew134"/><!-- HEBREW ACCENT ZAQEF GADOL -->
+      <map code="0x596" name="hebrew107"/><!-- HEBREW ACCENT TIPEHA -->
+      <map code="0x597" name="hebrew83"/><!-- HEBREW ACCENT REVIA -->
+      <map code="0x598" name="hebrew136"/><!-- HEBREW ACCENT ZARQA -->
+      <map code="0x599" name="hebrew67"/><!-- HEBREW ACCENT PASHTA -->
+      <map code="0x59a" name="hebrew128"/><!-- HEBREW ACCENT YETIV -->
+      <map code="0x59b" name="hebrew106"/><!-- HEBREW ACCENT TEVIR -->
+      <map code="0x59c" name="hebrew28"/><!-- HEBREW ACCENT GERESH -->
+      <map code="0x59d" name="hebrew29"/><!-- HEBREW ACCENT GERESH MUQDAM -->
+      <map code="0x59e" name="hebrew31"/><!-- HEBREW ACCENT GERSHAYIM -->
+      <map code="0x59f" name="hebrew76"/><!-- HEBREW ACCENT QARNEY PARA -->
+      <map code="0x5a0" name="hebrew102"/><!-- HEBREW ACCENT TELISHA GEDOLA -->
+      <map code="0x5a1" name="hebrew69"/><!-- HEBREW ACCENT PAZER -->
+      <map code="0x5a2" name="hebrew7"/><!-- HEBREW ACCENT ATNAH HAFUKH -->
+      <map code="0x5a3" name="hebrew61"/><!-- HEBREW ACCENT MUNAH -->
+      <map code="0x5a4" name="hebrew54"/><!-- HEBREW ACCENT MAHAPAKH -->
+      <map code="0x5a5" name="hebrew60"/><!-- HEBREW ACCENT MERKHA -->
+      <map code="0x5a6" name="hebrew59"/><!-- HEBREW ACCENT MERKHA KEFULA -->
+      <map code="0x5a7" name="hebrew16"/><!-- HEBREW ACCENT DARGA -->
+      <map code="0x5a8" name="hebrew73"/><!-- HEBREW ACCENT QADMA -->
+      <map code="0x5a9" name="hebrew103"/><!-- HEBREW ACCENT TELISHA QETANA -->
+      <map code="0x5aa" name="hebrew127"/><!-- HEBREW ACCENT YERAH BEN YOMO -->
+      <map code="0x5ab" name="hebrew65"/><!-- HEBREW ACCENT OLE -->
+      <map code="0x5ac" name="hebrew46"/><!-- HEBREW ACCENT ILUY -->
+      <map code="0x5ad" name="hebrew17"/><!-- HEBREW ACCENT DEHI -->
+      <map code="0x5ae" name="hebrew139"/><!-- HEBREW ACCENT ZINOR -->
+      <map code="0x5af" name="hebrew56"/><!-- HEBREW MARK MASORA CIRCLE -->
+      <map code="0x5b0" name="hebrew89"/><!-- HEBREW POINT SHEVA -->
+      <map code="0x5b1" name="hebrew38"/><!-- HEBREW POINT HATAF SEGOL -->
+      <map code="0x5b2" name="hebrew34"/><!-- HEBREW POINT HATAF PATAH -->
+      <map code="0x5b3" name="hebrew36"/><!-- HEBREW POINT HATAF QAMATS -->
+      <map code="0x5b4" name="hebrew43"/><!-- HEBREW POINT HIRIQ -->
+      <map code="0x5b5" name="hebrew110"/><!-- HEBREW POINT TSERE -->
+      <map code="0x5b6" name="hebrew86"/><!-- HEBREW POINT SEGOL -->
+      <map code="0x5b7" name="hebrew68"/><!-- HEBREW POINT PATAH -->
+      <map code="0x5b8" name="hebrew74"/><!-- HEBREW POINT QAMATS -->
+      <map code="0x5b9" name="hebrew44"/><!-- HEBREW POINT HOLAM -->
+      <map code="0x5ba" name="hebrew45"/><!-- HEBREW POINT HOLAM HASER FOR VAV -->
+      <map code="0x5bb" name="hebrew79"/><!-- HEBREW POINT QUBUTS -->
+      <map code="0x5bc" name="hebrew13"/><!-- HEBREW POINT DAGESH OR MAPIQ -->
+      <map code="0x5bd" name="hebrew97"/><!-- HEBREW POINT METEG -->
+      <map code="0x5be" name="hebrew55"/><!-- HEBREW PUNCTUATION MAQAF -->
+      <map code="0x5bf" name="hebrew80"/><!-- HEBREW POINT RAFE -->
+      <map code="0x5c0" name="hebrew66"/><!-- HEBREW PUNCTUATION PASEQ -->
+      <map code="0x5c1" name="hebrew94"/><!-- HEBREW POINT SHIN DOT -->
+      <map code="0x5c2" name="hebrew98"/><!-- HEBREW POINT SIN DOT -->
+      <map code="0x5c3" name="hebrew99"/><!-- HEBREW PUNCTUATION SOF PASUQ -->
+      <map code="0x5c4" name="hebrew114"/><!-- HEBREW MARK UPPER DOT -->
+      <map code="0x5c5" name="hebrew53"/><!-- HEBREW MARK LOWER DOT -->
+      <map code="0x5c6" name="hebrew64"/><!-- HEBREW PUNCTUATION NUN HAFUKHA -->
+      <map code="0x5c7" name="hebrew75"/><!-- HEBREW POINT QAMATS QATAN -->
+      <map code="0x5d0" name="hebrew1"/><!-- HEBREW LETTER ALEF -->
+      <map code="0x5d1" name="hebrew10"/><!-- HEBREW LETTER BET -->
+      <map code="0x5d2" name="hebrew32"/><!-- HEBREW LETTER GIMEL -->
+      <map code="0x5d3" name="hebrew14"/><!-- HEBREW LETTER DALET -->
+      <map code="0x5d4" name="hebrew40"/><!-- HEBREW LETTER HE -->
+      <map code="0x5d5" name="hebrew115"/><!-- HEBREW LETTER VAV -->
+      <map code="0x5d6" name="hebrew137"/><!-- HEBREW LETTER ZAYIN -->
+      <map code="0x5d7" name="hebrew42"/><!-- HEBREW LETTER HET -->
+      <map code="0x5d8" name="hebrew104"/><!-- HEBREW LETTER TET -->
+      <map code="0x5d9" name="hebrew129"/><!-- HEBREW LETTER YOD -->
+      <map code="0x5da" name="hebrew19"/><!-- HEBREW LETTER FINAL KAF -->
+      <map code="0x5db" name="hebrew48"/><!-- HEBREW LETTER KAF -->
+      <map code="0x5dc" name="hebrew51"/><!-- HEBREW LETTER LAMED -->
+      <map code="0x5dd" name="hebrew21"/><!-- HEBREW LETTER FINAL MEM -->
+      <map code="0x5de" name="hebrew57"/><!-- HEBREW LETTER MEM -->
+      <map code="0x5df" name="hebrew22"/><!-- HEBREW LETTER FINAL NUN -->
+      <map code="0x5e0" name="hebrew62"/><!-- HEBREW LETTER NUN -->
+      <map code="0x5e1" name="hebrew84"/><!-- HEBREW LETTER SAMEKH -->
+      <map code="0x5e2" name="hebrew8"/><!-- HEBREW LETTER AYIN -->
+      <map code="0x5e3" name="hebrew23"/><!-- HEBREW LETTER FINAL PE -->
+      <map code="0x5e4" name="hebrew70"/><!-- HEBREW LETTER PE -->
+      <map code="0x5e5" name="hebrew25"/><!-- HEBREW LETTER FINAL TSADI -->
+      <map code="0x5e6" name="hebrew108"/><!-- HEBREW LETTER TSADI -->
+      <map code="0x5e7" name="hebrew77"/><!-- HEBREW LETTER QOF -->
+      <map code="0x5e8" name="hebrew81"/><!-- HEBREW LETTER RESH -->
+      <map code="0x5e9" name="hebrew90"/><!-- HEBREW LETTER SHIN -->
+      <map code="0x5ea" name="hebrew100"/><!-- HEBREW LETTER TAV -->
+      <map code="0x5ef" name="hebrew140"/><!-- HEBREW YOD TRIANGLE -->
+      <map code="0x5f0" name="hebrew118"/><!-- HEBREW LIGATURE YIDDISH DOUBLE VAV -->
+      <map code="0x5f1" name="hebrew119"/><!-- HEBREW LIGATURE YIDDISH VAV YOD -->
+      <map code="0x5f2" name="hebrew132"/><!-- HEBREW LIGATURE YIDDISH DOUBLE YOD -->
+      <map code="0x5f3" name="hebrew27"/><!-- HEBREW PUNCTUATION GERESH -->
+      <map code="0x5f4" name="hebrew30"/><!-- HEBREW PUNCTUATION GERSHAYIM -->
+      <map code="0x200c" name="hebrew111"/><!-- ZERO WIDTH NON-JOINER -->
+      <map code="0x200d" name="hebrew112"/><!-- ZERO WIDTH JOINER -->
+      <map code="0x25cc" name="hebrew113"/><!-- DOTTED CIRCLE -->
+      <map code="0xfb1d" name="hebrew131"/><!-- HEBREW LETTER YOD WITH HIRIQ -->
+      <map code="0xfb1e" name="hebrew47"/><!-- HEBREW POINT JUDEO-SPANISH VARIKA -->
+      <map code="0xfb1f" name="hebrew133"/><!-- HEBREW LIGATURE YIDDISH YOD YOD PATAH -->
+      <map code="0xfb20" name="hebrew9"/><!-- HEBREW LETTER ALTERNATIVE AYIN -->
+      <map code="0xfb21" name="hebrew120"/><!-- HEBREW LETTER WIDE ALEF -->
+      <map code="0xfb22" name="hebrew121"/><!-- HEBREW LETTER WIDE DALET -->
+      <map code="0xfb23" name="hebrew122"/><!-- HEBREW LETTER WIDE HE -->
+      <map code="0xfb24" name="hebrew123"/><!-- HEBREW LETTER WIDE KAF -->
+      <map code="0xfb25" name="hebrew124"/><!-- HEBREW LETTER WIDE LAMED -->
+      <map code="0xfb26" name="hebrew26"/><!-- HEBREW LETTER WIDE FINAL MEM -->
+      <map code="0xfb27" name="hebrew125"/><!-- HEBREW LETTER WIDE RESH -->
+      <map code="0xfb28" name="hebrew126"/><!-- HEBREW LETTER WIDE TAV -->
+      <map code="0xfb29" name="hebrew6"/><!-- HEBREW LETTER ALTERNATIVE PLUS SIGN -->
+      <map code="0xfb2a" name="hebrew95"/><!-- HEBREW LETTER SHIN WITH SHIN DOT -->
+      <map code="0xfb2b" name="hebrew96"/><!-- HEBREW LETTER SHIN WITH SIN DOT -->
+      <map code="0xfb2c" name="hebrew92"/><!-- HEBREW LETTER SHIN WITH DAGESH AND SHIN DOT -->
+      <map code="0xfb2d" name="hebrew93"/><!-- HEBREW LETTER SHIN WITH DAGESH AND SIN DOT -->
+      <map code="0xfb2e" name="hebrew4"/><!-- HEBREW LETTER ALEF WITH PATAH -->
+      <map code="0xfb2f" name="hebrew5"/><!-- HEBREW LETTER ALEF WITH QAMATS -->
+      <map code="0xfb30" name="hebrew2"/><!-- HEBREW LETTER ALEF WITH MAPIQ -->
+      <map code="0xfb31" name="hebrew11"/><!-- HEBREW LETTER BET WITH DAGESH -->
+      <map code="0xfb32" name="hebrew33"/><!-- HEBREW LETTER GIMEL WITH DAGESH -->
+      <map code="0xfb33" name="hebrew15"/><!-- HEBREW LETTER DALET WITH DAGESH -->
+      <map code="0xfb34" name="hebrew41"/><!-- HEBREW LETTER HE WITH MAPIQ -->
+      <map code="0xfb35" name="hebrew116"/><!-- HEBREW LETTER VAV WITH DAGESH -->
+      <map code="0xfb36" name="hebrew138"/><!-- HEBREW LETTER ZAYIN WITH DAGESH -->
+      <map code="0xfb38" name="hebrew105"/><!-- HEBREW LETTER TET WITH DAGESH -->
+      <map code="0xfb39" name="hebrew130"/><!-- HEBREW LETTER YOD WITH DAGESH -->
+      <map code="0xfb3a" name="hebrew20"/><!-- HEBREW LETTER FINAL KAF WITH DAGESH -->
+      <map code="0xfb3b" name="hebrew49"/><!-- HEBREW LETTER KAF WITH DAGESH -->
+      <map code="0xfb3c" name="hebrew52"/><!-- HEBREW LETTER LAMED WITH DAGESH -->
+      <map code="0xfb3e" name="hebrew58"/><!-- HEBREW LETTER MEM WITH DAGESH -->
+      <map code="0xfb40" name="hebrew63"/><!-- HEBREW LETTER NUN WITH DAGESH -->
+      <map code="0xfb41" name="hebrew85"/><!-- HEBREW LETTER SAMEKH WITH DAGESH -->
+      <map code="0xfb43" name="hebrew24"/><!-- HEBREW LETTER FINAL PE WITH DAGESH -->
+      <map code="0xfb44" name="hebrew71"/><!-- HEBREW LETTER PE WITH DAGESH -->
+      <map code="0xfb46" name="hebrew109"/><!-- HEBREW LETTER TSADI WITH DAGESH -->
+      <map code="0xfb47" name="hebrew78"/><!-- HEBREW LETTER QOF WITH DAGESH -->
+      <map code="0xfb48" name="hebrew82"/><!-- HEBREW LETTER RESH WITH DAGESH -->
+      <map code="0xfb49" name="hebrew91"/><!-- HEBREW LETTER SHIN WITH DAGESH -->
+      <map code="0xfb4a" name="hebrew101"/><!-- HEBREW LETTER TAV WITH DAGESH -->
+      <map code="0xfb4b" name="hebrew117"/><!-- HEBREW LETTER VAV WITH HOLAM -->
+      <map code="0xfb4c" name="hebrew12"/><!-- HEBREW LETTER BET WITH RAFE -->
+      <map code="0xfb4d" name="hebrew50"/><!-- HEBREW LETTER KAF WITH RAFE -->
+      <map code="0xfb4e" name="hebrew72"/><!-- HEBREW LETTER PE WITH RAFE -->
+      <map code="0xfb4f" name="hebrew3"/><!-- HEBREW LIGATURE ALEF LAMED -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="100"/>
+    <mtx name="hebrew1" width="1322" lsb="65"/>
+    <mtx name="hebrew10" width="1174" lsb="68"/>
+    <mtx name="hebrew100" width="1418" lsb="74"/>
+    <mtx name="hebrew101" width="1418" lsb="74"/>
+    <mtx name="hebrew102" width="0" lsb="109"/>
+    <mtx name="hebrew103" width="0" lsb="100"/>
+    <mtx name="hebrew104" width="1302" lsb="96"/>
+    <mtx name="hebrew105" width="1302" lsb="96"/>
+    <mtx name="hebrew106" width="0" lsb="102"/>
+    <mtx name="hebrew107" width="0" lsb="100"/>
+    <mtx name="hebrew108" width="1160" lsb="84"/>
+    <mtx name="hebrew109" width="1160" lsb="83"/>
+    <mtx name="hebrew11" width="1174" lsb="69"/>
+    <mtx name="hebrew110" width="0" lsb="116"/>
+    <mtx name="hebrew111" width="0" lsb="-36"/>
+    <mtx name="hebrew112" width="0" lsb="-209"/>
+    <mtx name="hebrew113" width="1188" lsb="96"/>
+    <mtx name="hebrew114" width="0" lsb="116"/>
+    <mtx name="hebrew115" width="650" lsb="78"/>
+    <mtx name="hebrew116" width="650" lsb="7"/>
+    <mtx name="hebrew117" width="650" lsb="78"/>
+    <mtx name="hebrew118" width="1286" lsb="78"/>
+    <mtx name="hebrew119" width="1338" lsb="78"/>
+    <mtx name="hebrew12" width="1166" lsb="69"/>
+    <mtx name="hebrew120" width="1624" lsb="85"/>
+    <mtx name="hebrew121" width="1406" lsb="76"/>
+    <mtx name="hebrew122" width="1642" lsb="102"/>
+    <mtx name="hebrew123" width="1396" lsb="56"/>
+    <mtx name="hebrew124" width="1346" lsb="12"/>
+    <mtx name="hebrew125" width="1412" lsb="78"/>
+    <mtx name="hebrew126" width="1770" lsb="78"/>
+    <mtx name="hebrew127" width="0" lsb="106"/>
+    <mtx name="hebrew128" width="0" lsb="120"/>
+    <mtx name="hebrew129" width="640" lsb="78"/>
+    <mtx name="hebrew13" width="0" lsb="116"/>
+    <mtx name="hebrew130" width="640" lsb="18"/>
+    <mtx name="hebrew131" width="676" lsb="78"/>
+    <mtx name="hebrew132" width="1338" lsb="78"/>
+    <mtx name="hebrew133" width="1354" lsb="78"/>
+    <mtx name="hebrew134" width="0" lsb="100"/>
+    <mtx name="hebrew135" width="0" lsb="110"/>
+    <mtx name="hebrew136" width="0" lsb="100"/>
+    <mtx name="hebrew137" width="714" lsb="80"/>
+    <mtx name="hebrew138" width="714" lsb="-39"/>
+    <mtx name="hebrew139" width="0" lsb="100"/>
+    <mtx name="hebrew14" width="1122" lsb="74"/>
+    <mtx name="hebrew140" width="1438" lsb="78"/>
+    <mtx name="hebrew15" width="1122" lsb="74"/>
+    <mtx name="hebrew16" width="0" lsb="127"/>
+    <mtx name="hebrew17" width="0" lsb="100"/>
+    <mtx name="hebrew18" width="0" lsb="106"/>
+    <mtx name="hebrew19" width="1124" lsb="86"/>
+    <mtx name="hebrew2" width="1322" lsb="66"/>
+    <mtx name="hebrew20" width="1124" lsb="85"/>
+    <mtx name="hebrew21" width="1392" lsb="92"/>
+    <mtx name="hebrew22" width="692" lsb="86"/>
+    <mtx name="hebrew23" width="1286" lsb="86"/>
+    <mtx name="hebrew24" width="1286" lsb="86"/>
+    <mtx name="hebrew25" width="1136" lsb="46"/>
+    <mtx name="hebrew26" width="1636" lsb="74"/>
+    <mtx name="hebrew27" width="420" lsb="30"/>
+    <mtx name="hebrew28" width="0" lsb="100"/>
+    <mtx name="hebrew29" width="0" lsb="100"/>
+    <mtx name="hebrew3" width="1386" lsb="42"/>
+    <mtx name="hebrew30" width="836" lsb="30"/>
+    <mtx name="hebrew31" width="0" lsb="100"/>
+    <mtx name="hebrew32" width="798" lsb="44"/>
+    <mtx name="hebrew33" width="798" lsb="44"/>
+    <mtx name="hebrew34" width="0" lsb="106"/>
+    <mtx name="hebrew35" width="0" lsb="106"/>
+    <mtx name="hebrew36" width="0" lsb="106"/>
+    <mtx name="hebrew37" width="0" lsb="108"/>
+    <mtx name="hebrew38" width="0" lsb="116"/>
+    <mtx name="hebrew39" width="0" lsb="136"/>
+    <mtx name="hebrew4" width="1322" lsb="66"/>
+    <mtx name="hebrew40" width="1296" lsb="110"/>
+    <mtx name="hebrew41" width="1296" lsb="110"/>
+    <mtx name="hebrew42" width="1358" lsb="77"/>
+    <mtx name="hebrew43" width="0" lsb="116"/>
+    <mtx name="hebrew44" width="0" lsb="116"/>
+    <mtx name="hebrew45" width="0" lsb="116"/>
+    <mtx name="hebrew46" width="0" lsb="106"/>
+    <mtx name="hebrew47" width="0" lsb="100"/>
+    <mtx name="hebrew48" width="1048" lsb="74"/>
+    <mtx name="hebrew49" width="1048" lsb="74"/>
+    <mtx name="hebrew5" width="1322" lsb="66"/>
+    <mtx name="hebrew50" width="1048" lsb="74"/>
+    <mtx name="hebrew51" width="1090" lsb="56"/>
+    <mtx name="hebrew52" width="1090" lsb="57"/>
+    <mtx name="hebrew53" width="0" lsb="116"/>
+    <mtx name="hebrew54" width="0" lsb="120"/>
+    <mtx name="hebrew55" width="650" lsb="62"/>
+    <mtx name="hebrew56" width="0" lsb="100"/>
+    <mtx name="hebrew57" width="1376" lsb="90"/>
+    <mtx name="hebrew58" width="1376" lsb="90"/>
+    <mtx name="hebrew59" width="0" lsb="100"/>
+    <mtx name="hebrew6" width="1136" lsb="86"/>
+    <mtx name="hebrew60" width="0" lsb="100"/>
+    <mtx name="hebrew61" width="0" lsb="100"/>
+    <mtx name="hebrew62" width="792" lsb="86"/>
+    <mtx name="hebrew63" width="792" lsb="85"/>
+    <mtx name="hebrew64" width="856" lsb="152"/>
+    <mtx name="hebrew65" width="0" lsb="120"/>
+    <mtx name="hebrew66" width="1038" lsb="426"/>
+    <mtx name="hebrew67" width="0" lsb="100"/>
+    <mtx name="hebrew68" width="0" lsb="106"/>
+    <mtx name="hebrew69" width="0" lsb="106"/>
+    <mtx name="hebrew7" width="0" lsb="106"/>
+    <mtx name="hebrew70" width="1238" lsb="88"/>
+    <mtx name="hebrew71" width="1238" lsb="87"/>
+    <mtx name="hebrew72" width="1238" lsb="87"/>
+    <mtx name="hebrew73" width="0" lsb="100"/>
+    <mtx name="hebrew74" width="0" lsb="106"/>
+    <mtx name="hebrew75" width="0" lsb="106"/>
+    <mtx name="hebrew76" width="0" lsb="100"/>
+    <mtx name="hebrew77" width="1290" lsb="112"/>
+    <mtx name="hebrew78" width="1290" lsb="111"/>
+    <mtx name="hebrew79" width="0" lsb="116"/>
+    <mtx name="hebrew8" width="1234" lsb="66"/>
+    <mtx name="hebrew80" width="0" lsb="106"/>
+    <mtx name="hebrew81" width="1072" lsb="82"/>
+    <mtx name="hebrew82" width="1072" lsb="82"/>
+    <mtx name="hebrew83" width="0" lsb="121"/>
+    <mtx name="hebrew84" width="1336" lsb="88"/>
+    <mtx name="hebrew85" width="1336" lsb="87"/>
+    <mtx name="hebrew86" width="0" lsb="116"/>
+    <mtx name="hebrew87" width="0" lsb="110"/>
+    <mtx name="hebrew88" width="0" lsb="100"/>
+    <mtx name="hebrew89" width="0" lsb="116"/>
+    <mtx name="hebrew9" width="1218" lsb="62"/>
+    <mtx name="hebrew90" width="1536" lsb="122"/>
+    <mtx name="hebrew91" width="1536" lsb="121"/>
+    <mtx name="hebrew92" width="1536" lsb="121"/>
+    <mtx name="hebrew93" width="1536" lsb="121"/>
+    <mtx name="hebrew94" width="0" lsb="116"/>
+    <mtx name="hebrew95" width="1536" lsb="121"/>
+    <mtx name="hebrew96" width="1536" lsb="121"/>
+    <mtx name="hebrew97" width="0" lsb="106"/>
+    <mtx name="hebrew98" width="0" lsb="116"/>
+    <mtx name="hebrew99" width="526" lsb="116"/>
+  </hmtx>
+
+  <GDEF>
+    <Version value="0x00010002"/>
+    <GlyphClassDef>
+      <ClassDef glyph="hebrew1" class="1"/>
+      <ClassDef glyph="hebrew10" class="1"/>
+      <ClassDef glyph="hebrew100" class="1"/>
+      <ClassDef glyph="hebrew101" class="1"/>
+      <ClassDef glyph="hebrew102" class="3"/>
+      <ClassDef glyph="hebrew103" class="3"/>
+      <ClassDef glyph="hebrew104" class="1"/>
+      <ClassDef glyph="hebrew105" class="1"/>
+      <ClassDef glyph="hebrew106" class="3"/>
+      <ClassDef glyph="hebrew107" class="3"/>
+      <ClassDef glyph="hebrew108" class="1"/>
+      <ClassDef glyph="hebrew109" class="1"/>
+      <ClassDef glyph="hebrew11" class="1"/>
+      <ClassDef glyph="hebrew110" class="3"/>
+      <ClassDef glyph="hebrew113" class="1"/>
+      <ClassDef glyph="hebrew114" class="3"/>
+      <ClassDef glyph="hebrew115" class="1"/>
+      <ClassDef glyph="hebrew116" class="1"/>
+      <ClassDef glyph="hebrew117" class="1"/>
+      <ClassDef glyph="hebrew118" class="1"/>
+      <ClassDef glyph="hebrew119" class="1"/>
+      <ClassDef glyph="hebrew12" class="1"/>
+      <ClassDef glyph="hebrew127" class="3"/>
+      <ClassDef glyph="hebrew128" class="3"/>
+      <ClassDef glyph="hebrew129" class="1"/>
+      <ClassDef glyph="hebrew13" class="3"/>
+      <ClassDef glyph="hebrew130" class="1"/>
+      <ClassDef glyph="hebrew131" class="1"/>
+      <ClassDef glyph="hebrew132" class="1"/>
+      <ClassDef glyph="hebrew133" class="1"/>
+      <ClassDef glyph="hebrew134" class="3"/>
+      <ClassDef glyph="hebrew135" class="3"/>
+      <ClassDef glyph="hebrew136" class="3"/>
+      <ClassDef glyph="hebrew137" class="1"/>
+      <ClassDef glyph="hebrew138" class="1"/>
+      <ClassDef glyph="hebrew139" class="3"/>
+      <ClassDef glyph="hebrew14" class="1"/>
+      <ClassDef glyph="hebrew140" class="1"/>
+      <ClassDef glyph="hebrew15" class="1"/>
+      <ClassDef glyph="hebrew16" class="3"/>
+      <ClassDef glyph="hebrew17" class="3"/>
+      <ClassDef glyph="hebrew18" class="3"/>
+      <ClassDef glyph="hebrew19" class="1"/>
+      <ClassDef glyph="hebrew2" class="1"/>
+      <ClassDef glyph="hebrew20" class="1"/>
+      <ClassDef glyph="hebrew21" class="1"/>
+      <ClassDef glyph="hebrew22" class="1"/>
+      <ClassDef glyph="hebrew23" class="1"/>
+      <ClassDef glyph="hebrew24" class="1"/>
+      <ClassDef glyph="hebrew25" class="1"/>
+      <ClassDef glyph="hebrew28" class="3"/>
+      <ClassDef glyph="hebrew29" class="3"/>
+      <ClassDef glyph="hebrew3" class="2"/>
+      <ClassDef glyph="hebrew31" class="3"/>
+      <ClassDef glyph="hebrew32" class="1"/>
+      <ClassDef glyph="hebrew33" class="1"/>
+      <ClassDef glyph="hebrew34" class="3"/>
+      <ClassDef glyph="hebrew35" class="3"/>
+      <ClassDef glyph="hebrew36" class="3"/>
+      <ClassDef glyph="hebrew37" class="3"/>
+      <ClassDef glyph="hebrew38" class="3"/>
+      <ClassDef glyph="hebrew39" class="3"/>
+      <ClassDef glyph="hebrew4" class="1"/>
+      <ClassDef glyph="hebrew40" class="1"/>
+      <ClassDef glyph="hebrew41" class="1"/>
+      <ClassDef glyph="hebrew42" class="1"/>
+      <ClassDef glyph="hebrew43" class="3"/>
+      <ClassDef glyph="hebrew44" class="3"/>
+      <ClassDef glyph="hebrew45" class="3"/>
+      <ClassDef glyph="hebrew46" class="3"/>
+      <ClassDef glyph="hebrew47" class="3"/>
+      <ClassDef glyph="hebrew48" class="1"/>
+      <ClassDef glyph="hebrew49" class="1"/>
+      <ClassDef glyph="hebrew5" class="1"/>
+      <ClassDef glyph="hebrew50" class="1"/>
+      <ClassDef glyph="hebrew51" class="1"/>
+      <ClassDef glyph="hebrew52" class="1"/>
+      <ClassDef glyph="hebrew53" class="3"/>
+      <ClassDef glyph="hebrew54" class="3"/>
+      <ClassDef glyph="hebrew56" class="3"/>
+      <ClassDef glyph="hebrew57" class="1"/>
+      <ClassDef glyph="hebrew58" class="1"/>
+      <ClassDef glyph="hebrew59" class="3"/>
+      <ClassDef glyph="hebrew60" class="3"/>
+      <ClassDef glyph="hebrew61" class="3"/>
+      <ClassDef glyph="hebrew62" class="1"/>
+      <ClassDef glyph="hebrew63" class="1"/>
+      <ClassDef glyph="hebrew65" class="3"/>
+      <ClassDef glyph="hebrew67" class="3"/>
+      <ClassDef glyph="hebrew68" class="3"/>
+      <ClassDef glyph="hebrew69" class="3"/>
+      <ClassDef glyph="hebrew7" class="3"/>
+      <ClassDef glyph="hebrew70" class="1"/>
+      <ClassDef glyph="hebrew71" class="1"/>
+      <ClassDef glyph="hebrew72" class="1"/>
+      <ClassDef glyph="hebrew73" class="3"/>
+      <ClassDef glyph="hebrew74" class="3"/>
+      <ClassDef glyph="hebrew75" class="3"/>
+      <ClassDef glyph="hebrew76" class="3"/>
+      <ClassDef glyph="hebrew77" class="1"/>
+      <ClassDef glyph="hebrew78" class="1"/>
+      <ClassDef glyph="hebrew79" class="3"/>
+      <ClassDef glyph="hebrew8" class="1"/>
+      <ClassDef glyph="hebrew80" class="3"/>
+      <ClassDef glyph="hebrew81" class="1"/>
+      <ClassDef glyph="hebrew82" class="1"/>
+      <ClassDef glyph="hebrew83" class="3"/>
+      <ClassDef glyph="hebrew84" class="1"/>
+      <ClassDef glyph="hebrew85" class="1"/>
+      <ClassDef glyph="hebrew86" class="3"/>
+      <ClassDef glyph="hebrew87" class="3"/>
+      <ClassDef glyph="hebrew88" class="3"/>
+      <ClassDef glyph="hebrew89" class="3"/>
+      <ClassDef glyph="hebrew9" class="1"/>
+      <ClassDef glyph="hebrew90" class="1"/>
+      <ClassDef glyph="hebrew91" class="1"/>
+      <ClassDef glyph="hebrew92" class="1"/>
+      <ClassDef glyph="hebrew93" class="1"/>
+      <ClassDef glyph="hebrew94" class="3"/>
+      <ClassDef glyph="hebrew95" class="1"/>
+      <ClassDef glyph="hebrew96" class="1"/>
+      <ClassDef glyph="hebrew97" class="3"/>
+      <ClassDef glyph="hebrew98" class="3"/>
+    </GlyphClassDef>
+    <LigCaretList>
+      <Coverage>
+        <Glyph value="hebrew3"/>
+        <Glyph value="hebrew118"/>
+        <Glyph value="hebrew119"/>
+      </Coverage>
+      <!-- LigGlyphCount=3 -->
+      <LigGlyph index="0">
+        <!-- CaretCount=1 -->
+        <CaretValue index="0" Format="1">
+          <Coordinate value="694"/>
+        </CaretValue>
+      </LigGlyph>
+      <LigGlyph index="1">
+        <!-- CaretCount=1 -->
+        <CaretValue index="0" Format="1">
+          <Coordinate value="644"/>
+        </CaretValue>
+      </LigGlyph>
+      <LigGlyph index="2">
+        <!-- CaretCount=1 -->
+        <CaretValue index="0" Format="1">
+          <Coordinate value="670"/>
+        </CaretValue>
+      </LigGlyph>
+    </LigCaretList>
+    <MarkGlyphSetsDef>
+      <MarkSetTableFormat value="1"/>
+      <!-- MarkSetCount=2 -->
+      <Coverage index="0">
+        <Glyph value="hebrew34"/>
+        <Glyph value="hebrew35"/>
+        <Glyph value="hebrew36"/>
+        <Glyph value="hebrew37"/>
+        <Glyph value="hebrew38"/>
+        <Glyph value="hebrew39"/>
+        <Glyph value="hebrew43"/>
+        <Glyph value="hebrew53"/>
+        <Glyph value="hebrew68"/>
+        <Glyph value="hebrew74"/>
+        <Glyph value="hebrew75"/>
+        <Glyph value="hebrew79"/>
+        <Glyph value="hebrew86"/>
+        <Glyph value="hebrew89"/>
+        <Glyph value="hebrew110"/>
+      </Coverage>
+      <Coverage index="1">
+        <Glyph value="hebrew29"/>
+        <Glyph value="hebrew31"/>
+        <Glyph value="hebrew46"/>
+        <Glyph value="hebrew47"/>
+        <Glyph value="hebrew56"/>
+        <Glyph value="hebrew65"/>
+        <Glyph value="hebrew69"/>
+        <Glyph value="hebrew76"/>
+        <Glyph value="hebrew80"/>
+        <Glyph value="hebrew88"/>
+        <Glyph value="hebrew102"/>
+        <Glyph value="hebrew114"/>
+        <Glyph value="hebrew134"/>
+        <Glyph value="hebrew135"/>
+        <Glyph value="hebrew136"/>
+        <Glyph value="hebrew139"/>
+      </Coverage>
+    </MarkGlyphSetsDef>
+  </GDEF>
+
+  <GSUB>
+    <Version value="0x00010000"/>
+    <ScriptList>
+      <!-- ScriptCount=5 -->
+      <ScriptRecord index="0">
+        <ScriptTag value="DFLT"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="1">
+        <ScriptTag value="cyrl"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="2">
+        <ScriptTag value="grek"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="3">
+        <ScriptTag value="hebr"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="4">
+        <ScriptTag value="latn"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+    </ScriptList>
+    <FeatureList>
+      <!-- FeatureCount=2 -->
+      <FeatureRecord index="0">
+        <FeatureTag value="ccmp"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="1"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="1">
+        <FeatureTag value="dlig"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="0"/>
+        </Feature>
+      </FeatureRecord>
+    </FeatureList>
+    <LookupList>
+      <!-- LookupCount=2 -->
+      <Lookup index="0">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <LigatureSubst index="0">
+          <LigatureSet glyph="hebrew1">
+            <Ligature components="hebrew51" glyph="hebrew3"/>
+          </LigatureSet>
+          <LigatureSet glyph="hebrew115">
+            <Ligature components="hebrew115" glyph="hebrew118"/>
+          </LigatureSet>
+          <LigatureSet glyph="hebrew129">
+            <Ligature components="hebrew115" glyph="hebrew119"/>
+            <Ligature components="hebrew129" glyph="hebrew132"/>
+          </LigatureSet>
+        </LigatureSubst>
+      </Lookup>
+      <Lookup index="1">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <LigatureSubst index="0">
+          <LigatureSet glyph="hebrew34">
+            <Ligature components="hebrew112,hebrew97" glyph="hebrew35"/>
+          </LigatureSet>
+          <LigatureSet glyph="hebrew36">
+            <Ligature components="hebrew112,hebrew97" glyph="hebrew37"/>
+          </LigatureSet>
+          <LigatureSet glyph="hebrew38">
+            <Ligature components="hebrew112,hebrew97" glyph="hebrew39"/>
+          </LigatureSet>
+        </LigatureSubst>
+      </Lookup>
+    </LookupList>
+  </GSUB>
+
+  <GPOS>
+    <Version value="0x00010000"/>
+    <ScriptList>
+      <!-- ScriptCount=5 -->
+      <ScriptRecord index="0">
+        <ScriptTag value="DFLT"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=1 -->
+            <FeatureIndex index="0" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="1">
+        <ScriptTag value="cyrl"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=1 -->
+            <FeatureIndex index="0" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="2">
+        <ScriptTag value="grek"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=1 -->
+            <FeatureIndex index="0" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="3">
+        <ScriptTag value="hebr"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=2 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="4">
+        <ScriptTag value="latn"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=1 -->
+            <FeatureIndex index="0" value="1"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+    </ScriptList>
+    <FeatureList>
+      <!-- FeatureCount=2 -->
+      <FeatureRecord index="0">
+        <FeatureTag value="kern"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="0"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="1">
+        <FeatureTag value="mark"/>
+        <Feature>
+          <!-- LookupCount=6 -->
+          <LookupListIndex index="0" value="1"/>
+          <LookupListIndex index="1" value="2"/>
+          <LookupListIndex index="2" value="3"/>
+          <LookupListIndex index="3" value="4"/>
+          <LookupListIndex index="4" value="5"/>
+          <LookupListIndex index="5" value="6"/>
+        </Feature>
+      </FeatureRecord>
+    </FeatureList>
+    <LookupList>
+      <!-- LookupCount=7 -->
+      <Lookup index="0">
+        <LookupType value="2"/>
+        <LookupFlag value="8"/><!-- ignoreMarks -->
+        <!-- SubTableCount=1 -->
+        <PairPos index="0" Format="1">
+          <Coverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew137"/>
+          </Coverage>
+          <ValueFormat1 value="5"/>
+          <ValueFormat2 value="0"/>
+          <!-- PairSetCount=19 -->
+          <PairSet index="0">
+            <!-- PairValueCount=7 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-18" XAdvance="-18"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew51"/>
+              <Value1 XPlacement="-8" XAdvance="-8"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew77"/>
+              <Value1 XPlacement="-20" XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew90"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew129"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew137"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="1">
+            <!-- PairValueCount=2 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="2">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew14"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="3">
+            <!-- PairValueCount=11 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-80" XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-100" XAdvance="-100"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-100" XAdvance="-100"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew40"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-68" XAdvance="-68"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-68" XAdvance="-68"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-68" XAdvance="-68"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+            <PairValueRecord index="10">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="4">
+            <!-- PairValueCount=7 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="12" XAdvance="12"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew51"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-34" XAdvance="-34"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew129"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="5">
+            <!-- PairValueCount=7 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-48" XAdvance="-48"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-48" XAdvance="-48"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="6">
+            <!-- PairValueCount=10 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-80" XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-60" XAdvance="-60"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-84" XAdvance="-84"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew32"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-48" XAdvance="-48"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew90"/>
+              <Value1 XPlacement="22" XAdvance="22"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew100"/>
+              <Value1 XPlacement="-8" XAdvance="-8"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="7">
+            <!-- PairValueCount=8 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew32"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-46" XAdvance="-46"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew90"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="8">
+            <!-- PairValueCount=4 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew129"/>
+              <Value1 XPlacement="-32" XAdvance="-32"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="9">
+            <!-- PairValueCount=9 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew14"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew22"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-64" XAdvance="-64"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew51"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew90"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="10">
+            <!-- PairValueCount=10 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-80" XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-50" XAdvance="-50"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-60" XAdvance="-60"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew100"/>
+              <Value1 XPlacement="-46" XAdvance="-46"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="11">
+            <!-- PairValueCount=7 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-60" XAdvance="-60"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew51"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="12">
+            <!-- PairValueCount=11 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-52" XAdvance="-52"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-52" XAdvance="-52"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew77"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="10">
+              <SecondGlyph value="hebrew137"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="13">
+            <!-- PairValueCount=10 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew8"/>
+              <Value1 XPlacement="-80" XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew14"/>
+              <Value1 XPlacement="-92" XAdvance="-92"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew51"/>
+              <Value1 XPlacement="-12" XAdvance="-12"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-72" XAdvance="-72"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-80" XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew90"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew129"/>
+              <Value1 XPlacement="-32" XAdvance="-32"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew137"/>
+              <Value1 XPlacement="-100" XAdvance="-100"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="14">
+            <!-- PairValueCount=9 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew14"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew19"/>
+              <Value1 XPlacement="-62" XAdvance="-62"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew25"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-8" XAdvance="-8"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-34" XAdvance="-34"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew77"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="15">
+            <!-- PairValueCount=11 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew1"/>
+              <Value1 XPlacement="-14" XAdvance="-14"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew14"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-30" XAdvance="-30"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew23"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew40"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-48" XAdvance="-48"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-54" XAdvance="-54"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="0" XAdvance="0"/>
+            </PairValueRecord>
+            <PairValueRecord index="10">
+              <SecondGlyph value="hebrew129"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="16">
+            <!-- PairValueCount=6 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-18" XAdvance="-18"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-20" XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-38" XAdvance="-38"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-28" XAdvance="-28"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="17">
+            <!-- PairValueCount=11 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-122" XAdvance="-122"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="hebrew21"/>
+              <Value1 XPlacement="-60" XAdvance="-60"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="hebrew40"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="hebrew42"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="hebrew48"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="hebrew57"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="6">
+              <SecondGlyph value="hebrew70"/>
+              <Value1 XPlacement="-44" XAdvance="-44"/>
+            </PairValueRecord>
+            <PairValueRecord index="7">
+              <SecondGlyph value="hebrew81"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="8">
+              <SecondGlyph value="hebrew84"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+            <PairValueRecord index="9">
+              <SecondGlyph value="hebrew100"/>
+              <Value1 XPlacement="-40" XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="10">
+              <SecondGlyph value="hebrew104"/>
+              <Value1 XPlacement="-24" XAdvance="-24"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="18">
+            <!-- PairValueCount=1 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="hebrew10"/>
+              <Value1 XPlacement="-22" XAdvance="-22"/>
+            </PairValueRecord>
+          </PairSet>
+        </PairPos>
+      </Lookup>
+      <Lookup index="1">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew34"/>
+            <Glyph value="hebrew35"/>
+            <Glyph value="hebrew36"/>
+            <Glyph value="hebrew37"/>
+            <Glyph value="hebrew38"/>
+            <Glyph value="hebrew39"/>
+            <Glyph value="hebrew43"/>
+            <Glyph value="hebrew53"/>
+            <Glyph value="hebrew68"/>
+            <Glyph value="hebrew74"/>
+            <Glyph value="hebrew75"/>
+            <Glyph value="hebrew79"/>
+            <Glyph value="hebrew86"/>
+            <Glyph value="hebrew89"/>
+            <Glyph value="hebrew110"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew2"/>
+            <Glyph value="hebrew4"/>
+            <Glyph value="hebrew5"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew9"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew11"/>
+            <Glyph value="hebrew12"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew15"/>
+            <Glyph value="hebrew19"/>
+            <Glyph value="hebrew20"/>
+            <Glyph value="hebrew21"/>
+            <Glyph value="hebrew23"/>
+            <Glyph value="hebrew24"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew33"/>
+            <Glyph value="hebrew40"/>
+            <Glyph value="hebrew41"/>
+            <Glyph value="hebrew42"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew49"/>
+            <Glyph value="hebrew50"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew52"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew58"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew63"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew71"/>
+            <Glyph value="hebrew72"/>
+            <Glyph value="hebrew77"/>
+            <Glyph value="hebrew78"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew82"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew85"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew101"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew105"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew109"/>
+            <Glyph value="hebrew113"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew116"/>
+            <Glyph value="hebrew117"/>
+            <Glyph value="hebrew118"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew130"/>
+            <Glyph value="hebrew131"/>
+            <Glyph value="hebrew132"/>
+            <Glyph value="hebrew137"/>
+            <Glyph value="hebrew138"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=15 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="412"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="498"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="412"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="502"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="408"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="506"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="300"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="9">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="302"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="10">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="256"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="11">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="358"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="12">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="298"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="13">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="14">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="294"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=62 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="650"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="650"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="650"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="650"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="580"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="588"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="576"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="576"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="576"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="744"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="744"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="376"/>
+                <YCoordinate value="488"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="376"/>
+                <YCoordinate value="488"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="704"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="684"/>
+                <YCoordinate value="446"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="684"/>
+                <YCoordinate value="446"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="406"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="406"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="622"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="622"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="686"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="358"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="358"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="358"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="504"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="504"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="742"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="742"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="342"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="342"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="806"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="806"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="684"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="684"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="772"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="780"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="780"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="652"/>
+                <YCoordinate value="-12"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="652"/>
+                <YCoordinate value="-12"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="502"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="502"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="594"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="54">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="55">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="648"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="56">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="368"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="57">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="368"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="58">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="368"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="59">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="694"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="60">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="366"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="61">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="366"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="2">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew7"/>
+            <Glyph value="hebrew16"/>
+            <Glyph value="hebrew17"/>
+            <Glyph value="hebrew18"/>
+            <Glyph value="hebrew54"/>
+            <Glyph value="hebrew59"/>
+            <Glyph value="hebrew60"/>
+            <Glyph value="hebrew61"/>
+            <Glyph value="hebrew97"/>
+            <Glyph value="hebrew106"/>
+            <Glyph value="hebrew107"/>
+            <Glyph value="hebrew127"/>
+            <Glyph value="hebrew128"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew2"/>
+            <Glyph value="hebrew4"/>
+            <Glyph value="hebrew5"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew9"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew11"/>
+            <Glyph value="hebrew12"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew15"/>
+            <Glyph value="hebrew19"/>
+            <Glyph value="hebrew20"/>
+            <Glyph value="hebrew21"/>
+            <Glyph value="hebrew22"/>
+            <Glyph value="hebrew23"/>
+            <Glyph value="hebrew24"/>
+            <Glyph value="hebrew25"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew33"/>
+            <Glyph value="hebrew40"/>
+            <Glyph value="hebrew41"/>
+            <Glyph value="hebrew42"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew49"/>
+            <Glyph value="hebrew50"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew52"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew58"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew63"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew71"/>
+            <Glyph value="hebrew72"/>
+            <Glyph value="hebrew77"/>
+            <Glyph value="hebrew78"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew82"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew85"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew101"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew105"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew109"/>
+            <Glyph value="hebrew113"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew116"/>
+            <Glyph value="hebrew117"/>
+            <Glyph value="hebrew118"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew130"/>
+            <Glyph value="hebrew131"/>
+            <Glyph value="hebrew132"/>
+            <Glyph value="hebrew137"/>
+            <Glyph value="hebrew138"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=13 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="270"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="368"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="146"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="268"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="242"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="482"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="386"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="406"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="154"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="9">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="368"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="10">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="146"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="11">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="270"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="12">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="242"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=64 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="0"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="28"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="118"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="118"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="14"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="14"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="152"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="42"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="42"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="48"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="18"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="18"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="130"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-16"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-16"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-16"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="444"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="444"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="246"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="246"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-38"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-38"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-26"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-26"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="18"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="18"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-12"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-12"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="96"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="54">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="154"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="55">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="154"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="56">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="154"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="57">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="26"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="58">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="59">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="60">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="61">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="62">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="24"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="63">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="24"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="3">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew13"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew2"/>
+            <Glyph value="hebrew4"/>
+            <Glyph value="hebrew5"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew11"/>
+            <Glyph value="hebrew12"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew15"/>
+            <Glyph value="hebrew19"/>
+            <Glyph value="hebrew20"/>
+            <Glyph value="hebrew21"/>
+            <Glyph value="hebrew22"/>
+            <Glyph value="hebrew23"/>
+            <Glyph value="hebrew24"/>
+            <Glyph value="hebrew25"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew33"/>
+            <Glyph value="hebrew40"/>
+            <Glyph value="hebrew41"/>
+            <Glyph value="hebrew42"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew49"/>
+            <Glyph value="hebrew50"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew52"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew58"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew63"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew71"/>
+            <Glyph value="hebrew72"/>
+            <Glyph value="hebrew77"/>
+            <Glyph value="hebrew78"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew82"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew85"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew101"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew105"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew109"/>
+            <Glyph value="hebrew113"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew116"/>
+            <Glyph value="hebrew117"/>
+            <Glyph value="hebrew118"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew130"/>
+            <Glyph value="hebrew131"/>
+            <Glyph value="hebrew132"/>
+            <Glyph value="hebrew137"/>
+            <Glyph value="hebrew138"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=1 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="604"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=63 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="588"/>
+                <YCoordinate value="210"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="588"/>
+                <YCoordinate value="210"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="588"/>
+                <YCoordinate value="210"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="588"/>
+                <YCoordinate value="210"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="678"/>
+                <YCoordinate value="758"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="398"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="398"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="398"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="298"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="298"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="376"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="376"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="704"/>
+                <YCoordinate value="600"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="158"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="692"/>
+                <YCoordinate value="554"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="692"/>
+                <YCoordinate value="554"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="574"/>
+                <YCoordinate value="948"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="210"/>
+                <YCoordinate value="620"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="210"/>
+                <YCoordinate value="620"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="618"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="618"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="686"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="352"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="352"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="352"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="262"/>
+                <YCoordinate value="634"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="262"/>
+                <YCoordinate value="634"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="742"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="742"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="192"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="192"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="682"/>
+                <YCoordinate value="606"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="682"/>
+                <YCoordinate value="606"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="682"/>
+                <YCoordinate value="606"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="592"/>
+                <YCoordinate value="630"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="592"/>
+                <YCoordinate value="630"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="338"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="686"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="686"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="916"/>
+                <YCoordinate value="480"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="780"/>
+                <YCoordinate value="584"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="780"/>
+                <YCoordinate value="584"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="656"/>
+                <YCoordinate value="620"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="656"/>
+                <YCoordinate value="620"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="258"/>
+                <YCoordinate value="460"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="258"/>
+                <YCoordinate value="460"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="594"/>
+                <YCoordinate value="582"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="70"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="54">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="70"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="55">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="70"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="56">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-20"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="57">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="758"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="58">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="758"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="59">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="758"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="60">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="692"/>
+                <YCoordinate value="758"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="61">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="24"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="62">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="24"/>
+                <YCoordinate value="604"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="4">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew29"/>
+            <Glyph value="hebrew31"/>
+            <Glyph value="hebrew46"/>
+            <Glyph value="hebrew47"/>
+            <Glyph value="hebrew56"/>
+            <Glyph value="hebrew65"/>
+            <Glyph value="hebrew69"/>
+            <Glyph value="hebrew76"/>
+            <Glyph value="hebrew80"/>
+            <Glyph value="hebrew88"/>
+            <Glyph value="hebrew102"/>
+            <Glyph value="hebrew114"/>
+            <Glyph value="hebrew134"/>
+            <Glyph value="hebrew135"/>
+            <Glyph value="hebrew136"/>
+            <Glyph value="hebrew139"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew2"/>
+            <Glyph value="hebrew4"/>
+            <Glyph value="hebrew5"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew9"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew11"/>
+            <Glyph value="hebrew12"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew15"/>
+            <Glyph value="hebrew19"/>
+            <Glyph value="hebrew20"/>
+            <Glyph value="hebrew21"/>
+            <Glyph value="hebrew22"/>
+            <Glyph value="hebrew23"/>
+            <Glyph value="hebrew24"/>
+            <Glyph value="hebrew25"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew33"/>
+            <Glyph value="hebrew40"/>
+            <Glyph value="hebrew41"/>
+            <Glyph value="hebrew42"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew49"/>
+            <Glyph value="hebrew50"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew52"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew58"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew63"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew71"/>
+            <Glyph value="hebrew72"/>
+            <Glyph value="hebrew77"/>
+            <Glyph value="hebrew78"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew82"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew85"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew101"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew105"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew109"/>
+            <Glyph value="hebrew113"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew116"/>
+            <Glyph value="hebrew117"/>
+            <Glyph value="hebrew118"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew130"/>
+            <Glyph value="hebrew131"/>
+            <Glyph value="hebrew132"/>
+            <Glyph value="hebrew137"/>
+            <Glyph value="hebrew138"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=16 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="290"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="296"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="258"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="324"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="270"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="240"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="254"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="522"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="326"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="9">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="232"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="10">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="298"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="11">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="12">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="256"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="13">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="14">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="354"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="15">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="354"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=64 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="668"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="668"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="668"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="668"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="638"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="648"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="470"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="470"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="470"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="532"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="532"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="462"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="462"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="704"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="358"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="560"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="560"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="552"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="382"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="382"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="618"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="618"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="680"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="346"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="346"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="346"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="626"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="626"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="762"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="762"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="354"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="354"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="640"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="640"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="420"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="420"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="688"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="688"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="768"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="752"/>
+                <YCoordinate value="1066"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="752"/>
+                <YCoordinate value="1066"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="584"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="552"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="552"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="594"/>
+                <YCoordinate value="1428"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="54">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="55">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="56">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="57">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="292"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="58">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="59">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="60">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="61">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="674"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="62">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="366"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="63">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="366"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="5">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew28"/>
+            <Glyph value="hebrew44"/>
+            <Glyph value="hebrew45"/>
+            <Glyph value="hebrew67"/>
+            <Glyph value="hebrew73"/>
+            <Glyph value="hebrew83"/>
+            <Glyph value="hebrew87"/>
+            <Glyph value="hebrew98"/>
+            <Glyph value="hebrew103"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew1"/>
+            <Glyph value="hebrew2"/>
+            <Glyph value="hebrew4"/>
+            <Glyph value="hebrew5"/>
+            <Glyph value="hebrew8"/>
+            <Glyph value="hebrew9"/>
+            <Glyph value="hebrew10"/>
+            <Glyph value="hebrew11"/>
+            <Glyph value="hebrew12"/>
+            <Glyph value="hebrew14"/>
+            <Glyph value="hebrew15"/>
+            <Glyph value="hebrew19"/>
+            <Glyph value="hebrew20"/>
+            <Glyph value="hebrew21"/>
+            <Glyph value="hebrew22"/>
+            <Glyph value="hebrew23"/>
+            <Glyph value="hebrew24"/>
+            <Glyph value="hebrew25"/>
+            <Glyph value="hebrew32"/>
+            <Glyph value="hebrew33"/>
+            <Glyph value="hebrew40"/>
+            <Glyph value="hebrew41"/>
+            <Glyph value="hebrew42"/>
+            <Glyph value="hebrew48"/>
+            <Glyph value="hebrew49"/>
+            <Glyph value="hebrew50"/>
+            <Glyph value="hebrew51"/>
+            <Glyph value="hebrew52"/>
+            <Glyph value="hebrew57"/>
+            <Glyph value="hebrew58"/>
+            <Glyph value="hebrew62"/>
+            <Glyph value="hebrew63"/>
+            <Glyph value="hebrew70"/>
+            <Glyph value="hebrew71"/>
+            <Glyph value="hebrew72"/>
+            <Glyph value="hebrew77"/>
+            <Glyph value="hebrew78"/>
+            <Glyph value="hebrew81"/>
+            <Glyph value="hebrew82"/>
+            <Glyph value="hebrew84"/>
+            <Glyph value="hebrew85"/>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew100"/>
+            <Glyph value="hebrew101"/>
+            <Glyph value="hebrew104"/>
+            <Glyph value="hebrew105"/>
+            <Glyph value="hebrew108"/>
+            <Glyph value="hebrew109"/>
+            <Glyph value="hebrew113"/>
+            <Glyph value="hebrew115"/>
+            <Glyph value="hebrew116"/>
+            <Glyph value="hebrew117"/>
+            <Glyph value="hebrew118"/>
+            <Glyph value="hebrew129"/>
+            <Glyph value="hebrew130"/>
+            <Glyph value="hebrew131"/>
+            <Glyph value="hebrew132"/>
+            <Glyph value="hebrew137"/>
+            <Glyph value="hebrew138"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=9 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="146"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="386"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="342"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="332"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="378"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="280"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=64 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="104"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="104"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="104"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="104"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="70"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="52"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-22"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-22"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="2"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="2"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="152"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="82"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="22"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="22"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="22"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="100"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="100"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="78"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="78"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="130"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-2"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-2"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-2"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-132"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-132"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="144"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="144"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="80"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="92"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="84"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="84"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-60"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-60"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="6"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="6"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="252"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="142"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="142"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="64"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="64"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-16"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="-16"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="96"/>
+                <YCoordinate value="1428"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="54">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="55">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="56">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="374"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="57">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="222"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="58">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="244"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="59">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="244"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="60">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="244"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="61">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="318"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="62">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="63">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="66"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="6">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="hebrew94"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="hebrew90"/>
+            <Glyph value="hebrew91"/>
+            <Glyph value="hebrew92"/>
+            <Glyph value="hebrew93"/>
+            <Glyph value="hebrew95"/>
+            <Glyph value="hebrew96"/>
+            <Glyph value="hebrew113"/>
+          </BaseCoverage>
+          <!-- ClassCount=1 -->
+          <MarkArray>
+            <!-- MarkCount=1 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="180"/>
+                <YCoordinate value="1088"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=7 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1290"/>
+                <YCoordinate value="1088"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1092"/>
+                <YCoordinate value="1428"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+    </LookupList>
+  </GPOS>
+
+</ttFont>

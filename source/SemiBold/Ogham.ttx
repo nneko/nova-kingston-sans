@@ -1,0 +1,137 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="ogham5760"/>
+    <GlyphID id="2" name="ogham5761"/>
+    <GlyphID id="3" name="ogham5762"/>
+    <GlyphID id="4" name="ogham5763"/>
+    <GlyphID id="5" name="ogham5764"/>
+    <GlyphID id="6" name="ogham5765"/>
+    <GlyphID id="7" name="ogham5766"/>
+    <GlyphID id="8" name="ogham5767"/>
+    <GlyphID id="9" name="ogham5768"/>
+    <GlyphID id="10" name="ogham5769"/>
+    <GlyphID id="11" name="ogham5770"/>
+    <GlyphID id="12" name="ogham5771"/>
+    <GlyphID id="13" name="ogham5772"/>
+    <GlyphID id="14" name="ogham5773"/>
+    <GlyphID id="15" name="ogham5774"/>
+    <GlyphID id="16" name="ogham5775"/>
+    <GlyphID id="17" name="ogham5776"/>
+    <GlyphID id="18" name="ogham5777"/>
+    <GlyphID id="19" name="ogham5778"/>
+    <GlyphID id="20" name="ogham5779"/>
+    <GlyphID id="21" name="ogham5780"/>
+    <GlyphID id="22" name="ogham5781"/>
+    <GlyphID id="23" name="ogham5782"/>
+    <GlyphID id="24" name="ogham5783"/>
+    <GlyphID id="25" name="ogham5784"/>
+    <GlyphID id="26" name="ogham5785"/>
+    <GlyphID id="27" name="ogham5786"/>
+    <GlyphID id="28" name="ogham5787"/>
+    <GlyphID id="29" name="ogham5788"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x1680" name="ogham5760"/><!-- OGHAM SPACE MARK -->
+      <map code="0x1681" name="ogham5761"/><!-- OGHAM LETTER BEITH -->
+      <map code="0x1682" name="ogham5762"/><!-- OGHAM LETTER LUIS -->
+      <map code="0x1683" name="ogham5763"/><!-- OGHAM LETTER FEARN -->
+      <map code="0x1684" name="ogham5764"/><!-- OGHAM LETTER SAIL -->
+      <map code="0x1685" name="ogham5765"/><!-- OGHAM LETTER NION -->
+      <map code="0x1686" name="ogham5766"/><!-- OGHAM LETTER UATH -->
+      <map code="0x1687" name="ogham5767"/><!-- OGHAM LETTER DAIR -->
+      <map code="0x1688" name="ogham5768"/><!-- OGHAM LETTER TINNE -->
+      <map code="0x1689" name="ogham5769"/><!-- OGHAM LETTER COLL -->
+      <map code="0x168a" name="ogham5770"/><!-- OGHAM LETTER CEIRT -->
+      <map code="0x168b" name="ogham5771"/><!-- OGHAM LETTER MUIN -->
+      <map code="0x168c" name="ogham5772"/><!-- OGHAM LETTER GORT -->
+      <map code="0x168d" name="ogham5773"/><!-- OGHAM LETTER NGEADAL -->
+      <map code="0x168e" name="ogham5774"/><!-- OGHAM LETTER STRAIF -->
+      <map code="0x168f" name="ogham5775"/><!-- OGHAM LETTER RUIS -->
+      <map code="0x1690" name="ogham5776"/><!-- OGHAM LETTER AILM -->
+      <map code="0x1691" name="ogham5777"/><!-- OGHAM LETTER ONN -->
+      <map code="0x1692" name="ogham5778"/><!-- OGHAM LETTER UR -->
+      <map code="0x1693" name="ogham5779"/><!-- OGHAM LETTER EADHADH -->
+      <map code="0x1694" name="ogham5780"/><!-- OGHAM LETTER IODHADH -->
+      <map code="0x1695" name="ogham5781"/><!-- OGHAM LETTER EABHADH -->
+      <map code="0x1696" name="ogham5782"/><!-- OGHAM LETTER OR -->
+      <map code="0x1697" name="ogham5783"/><!-- OGHAM LETTER UILLEANN -->
+      <map code="0x1698" name="ogham5784"/><!-- OGHAM LETTER IFIN -->
+      <map code="0x1699" name="ogham5785"/><!-- OGHAM LETTER EAMHANCHOLL -->
+      <map code="0x169a" name="ogham5786"/><!-- OGHAM LETTER PEITH -->
+      <map code="0x169b" name="ogham5787"/><!-- OGHAM FEATHER MARK -->
+      <map code="0x169c" name="ogham5788"/><!-- OGHAM REVERSED FEATHER MARK -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x1680" name="ogham5760"/><!-- OGHAM SPACE MARK -->
+      <map code="0x1681" name="ogham5761"/><!-- OGHAM LETTER BEITH -->
+      <map code="0x1682" name="ogham5762"/><!-- OGHAM LETTER LUIS -->
+      <map code="0x1683" name="ogham5763"/><!-- OGHAM LETTER FEARN -->
+      <map code="0x1684" name="ogham5764"/><!-- OGHAM LETTER SAIL -->
+      <map code="0x1685" name="ogham5765"/><!-- OGHAM LETTER NION -->
+      <map code="0x1686" name="ogham5766"/><!-- OGHAM LETTER UATH -->
+      <map code="0x1687" name="ogham5767"/><!-- OGHAM LETTER DAIR -->
+      <map code="0x1688" name="ogham5768"/><!-- OGHAM LETTER TINNE -->
+      <map code="0x1689" name="ogham5769"/><!-- OGHAM LETTER COLL -->
+      <map code="0x168a" name="ogham5770"/><!-- OGHAM LETTER CEIRT -->
+      <map code="0x168b" name="ogham5771"/><!-- OGHAM LETTER MUIN -->
+      <map code="0x168c" name="ogham5772"/><!-- OGHAM LETTER GORT -->
+      <map code="0x168d" name="ogham5773"/><!-- OGHAM LETTER NGEADAL -->
+      <map code="0x168e" name="ogham5774"/><!-- OGHAM LETTER STRAIF -->
+      <map code="0x168f" name="ogham5775"/><!-- OGHAM LETTER RUIS -->
+      <map code="0x1690" name="ogham5776"/><!-- OGHAM LETTER AILM -->
+      <map code="0x1691" name="ogham5777"/><!-- OGHAM LETTER ONN -->
+      <map code="0x1692" name="ogham5778"/><!-- OGHAM LETTER UR -->
+      <map code="0x1693" name="ogham5779"/><!-- OGHAM LETTER EADHADH -->
+      <map code="0x1694" name="ogham5780"/><!-- OGHAM LETTER IODHADH -->
+      <map code="0x1695" name="ogham5781"/><!-- OGHAM LETTER EABHADH -->
+      <map code="0x1696" name="ogham5782"/><!-- OGHAM LETTER OR -->
+      <map code="0x1697" name="ogham5783"/><!-- OGHAM LETTER UILLEANN -->
+      <map code="0x1698" name="ogham5784"/><!-- OGHAM LETTER IFIN -->
+      <map code="0x1699" name="ogham5785"/><!-- OGHAM LETTER EAMHANCHOLL -->
+      <map code="0x169a" name="ogham5786"/><!-- OGHAM LETTER PEITH -->
+      <map code="0x169b" name="ogham5787"/><!-- OGHAM FEATHER MARK -->
+      <map code="0x169c" name="ogham5788"/><!-- OGHAM REVERSED FEATHER MARK -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="ogham5760" width="1450" lsb="0"/>
+    <mtx name="ogham5761" width="650" lsb="0"/>
+    <mtx name="ogham5762" width="885" lsb="0"/>
+    <mtx name="ogham5763" width="1120" lsb="0"/>
+    <mtx name="ogham5764" width="1355" lsb="0"/>
+    <mtx name="ogham5765" width="1590" lsb="0"/>
+    <mtx name="ogham5766" width="650" lsb="0"/>
+    <mtx name="ogham5767" width="885" lsb="0"/>
+    <mtx name="ogham5768" width="1120" lsb="0"/>
+    <mtx name="ogham5769" width="1355" lsb="0"/>
+    <mtx name="ogham5770" width="1590" lsb="0"/>
+    <mtx name="ogham5771" width="950" lsb="0"/>
+    <mtx name="ogham5772" width="1185" lsb="0"/>
+    <mtx name="ogham5773" width="1420" lsb="0"/>
+    <mtx name="ogham5774" width="1655" lsb="0"/>
+    <mtx name="ogham5775" width="1890" lsb="0"/>
+    <mtx name="ogham5776" width="650" lsb="0"/>
+    <mtx name="ogham5777" width="885" lsb="0"/>
+    <mtx name="ogham5778" width="1120" lsb="0"/>
+    <mtx name="ogham5779" width="1355" lsb="0"/>
+    <mtx name="ogham5780" width="1590" lsb="0"/>
+    <mtx name="ogham5781" width="1450" lsb="0"/>
+    <mtx name="ogham5782" width="1450" lsb="0"/>
+    <mtx name="ogham5783" width="1450" lsb="0"/>
+    <mtx name="ogham5784" width="1450" lsb="0"/>
+    <mtx name="ogham5785" width="1450" lsb="0"/>
+    <mtx name="ogham5786" width="1450" lsb="0"/>
+    <mtx name="ogham5787" width="1450" lsb="163"/>
+    <mtx name="ogham5788" width="1450" lsb="0"/>
+  </hmtx>
+
+</ttFont>

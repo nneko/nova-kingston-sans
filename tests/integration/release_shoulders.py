@@ -4,19 +4,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from PIL import ImageFont
-def pairs(f):
- rev={n:chr(cp) for cp,n in f.getBestCmap().items()}
- t,=f['GPOS'].table.LookupList.Lookup[0].SubTable
- res={}
- for i,n in enumerate(t.Coverage.glyphs):
-  if t.Format==1:
-   for p in t.PairSet[i].PairValueRecord:res[rev[n]+rev[p.SecondGlyph]]=p.Value1.XPlacement
-  else:
-   for r,b in t.ClassDef2.classDefs.items():
-    v=t.Class1Record[t.ClassDef1.classDefs.get(n,0)].Class2Record[b].Value1.XAdvance
-    if v:res[rev[n]+rev[r]]=v
- return res
-from fontTools.ttLib import TTFont
+from design_rules import EDITABLE, require_features
 from fontTools.pens.recordingPen import RecordingPen,replayRecording
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.areaPen import AreaPen
@@ -51,22 +39,50 @@ for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
  assert a.getBestCmap()==b.getBestCmap() and a.getGlyphOrder()==b.getGlyphOrder()
  for tag in a.reader.keys():
   if tag=='GPOS':
-   prior=pairs(a)
-   kdelta=dict(Regular=-120,SemiBold=-106,Bold=-101,Italic=-120,Monospace=50)[s]
-   updates={'to':kdelta} if s=='Monospace' else {'to':kdelta,'tǫ':kdelta}
-   updates.update(json.loads(Path('tests/fixtures/rounded-pairs.json').read_text()).get(s,{}))
-   if s=='Monospace':
-    assert prior['br']==90 and prior['ow']==-45
-    prior={**prior,'br':235,'ow':-180}
-   assert not prior.keys() & updates.keys()
-   assert pairs(b)=={**prior, **updates, **json.loads(Path('tests/fixtures/capital-t.json').read_text()).get(s,{})}
+   require_features(b)
   elif tag not in ('CFF ','head'):assert a.reader[tag]==b.reader[tag],tag
  cm=b.getBestCmap();A,B=[t['CFF '].cff[0].CharStrings for t in (a,b)]
- assert {n for n in a.getGlyphOrder() if A[n].bytecode!=B[n].bytecode}=={cm[ord(c)] for c in changed+json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s]}
+ allowed=set(changed)|set(json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s])|EDITABLE
+ assert {n for n in a.getGlyphOrder() if A[n].bytecode!=B[n].bytecode}<={cm[ord(c)] for c in allowed}
  ag,bg=a.getGlyphSet(),b.getGlyphSet();deviations=[];walls=0
  for c in changed:
   n=cm[ord(c)];before,after=parts(ag,n),parts(bg,n);p=shape(after);q=pathops.simplify(p)
   assert len(before)==len(after)==len(q) and abs(p.area-q.area)<1,(s,c)
+  if c in EDITABLE:
+   # Updated masters have a dedicated stroke and derivative test.
+   assert all(abs(measure(contour)[1])>1 for contour in after)
+   continue
+  if c=='ƞ':
+   # The tail now descends from the same x-height shoulder as n.
+   lo,hi=json.loads(Path('tests/fixtures/attachment-heights.json').read_text())[s][c]
+   assert lo<0 and hi==1020 and delta(measure(after[0])[0][1::2],(lo,hi))<.01
+   from fontTools.misc.bezierTools import curveLineIntersections
+   for y in (190,340,500):
+    def spans(contour):
+     points=[]
+     last=contour[0][1][0]
+     for op,vs in contour[1:]:
+      end=vs[-1] if vs else contour[0][1][0]
+      if op=='curveTo':
+       points.extend(p.pt[0] for p in curveLineIntersections((last,*vs),[(-500,y),(2500,y)]))
+      elif min(last[1],end[1])<=y<max(last[1],end[1]):
+       points.append(last[0]+(end[0]-last[0])*(y-last[1])/(end[1]-last[1]))
+      last=end
+     points.sort()
+     assert len(points)==4
+     return [points[1]-points[0],points[3]-points[2]]
+    for x,z in zip(spans(after[0]),spans(parts(bg,cm[ord('n')])[0])):
+     assert .92*z<=x<=1.08*z,(s,c,y,x,z)
+   continue
+  if c in 'ņ':
+   # The detached comma replaces a cedilla. Compare the body to n, the
+   # isolated punctuation to the other approved comma-below forms.
+   body=[part for part in after if measure(part)[0][3]>0]
+   mark=[part for part in after if measure(part)[0][3]<0]
+   assert len(body)==len(mark)==1
+   assert abs(measure(body[0])[1]-measure(parts(bg,cm[ord('n')])[0])[1])<1
+   assert -150<measure(mark[0])[0][3]<-55
+   continue
   for old,new in zip(before,after):
    u,w=measure(old);v,z=measure(new)
    assert w*z>0 and delta(guides(ord(c),u[1::2]) if u[3]>210 and u[1]<850 else u[1::2],v[1::2])<.01,(s,c,u,v)

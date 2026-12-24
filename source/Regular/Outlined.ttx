@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="outlined117974"/>
+    <GlyphID id="2" name="outlined117975"/>
+    <GlyphID id="3" name="outlined117978"/>
+    <GlyphID id="4" name="outlined117979"/>
+    <GlyphID id="5" name="outlined117981"/>
+    <GlyphID id="6" name="outlined117982"/>
+    <GlyphID id="7" name="outlined117983"/>
+    <GlyphID id="8" name="outlined117985"/>
+    <GlyphID id="9" name="outlined117986"/>
+    <GlyphID id="10" name="outlined117987"/>
+    <GlyphID id="11" name="outlined117988"/>
+    <GlyphID id="12" name="outlined117989"/>
+    <GlyphID id="13" name="outlined117990"/>
+    <GlyphID id="14" name="outlined117993"/>
+    <GlyphID id="15" name="outlined117996"/>
+    <GlyphID id="16" name="outlined117997"/>
+    <GlyphID id="17" name="outlined118000"/>
+    <GlyphID id="18" name="outlined118007"/>
+    <GlyphID id="19" name="outlined118008"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="112" language="0" nGroups="8">
+      <map code="0x1ccd6" name="outlined117974"/><!-- ???? -->
+      <map code="0x1ccd7" name="outlined117975"/><!-- ???? -->
+      <map code="0x1ccda" name="outlined117978"/><!-- ???? -->
+      <map code="0x1ccdb" name="outlined117979"/><!-- ???? -->
+      <map code="0x1ccdd" name="outlined117981"/><!-- ???? -->
+      <map code="0x1ccde" name="outlined117982"/><!-- ???? -->
+      <map code="0x1ccdf" name="outlined117983"/><!-- ???? -->
+      <map code="0x1cce1" name="outlined117985"/><!-- ???? -->
+      <map code="0x1cce2" name="outlined117986"/><!-- ???? -->
+      <map code="0x1cce3" name="outlined117987"/><!-- ???? -->
+      <map code="0x1cce4" name="outlined117988"/><!-- ???? -->
+      <map code="0x1cce5" name="outlined117989"/><!-- ???? -->
+      <map code="0x1cce6" name="outlined117990"/><!-- ???? -->
+      <map code="0x1cce9" name="outlined117993"/><!-- ???? -->
+      <map code="0x1ccec" name="outlined117996"/><!-- ???? -->
+      <map code="0x1cced" name="outlined117997"/><!-- ???? -->
+      <map code="0x1ccf0" name="outlined118000"/><!-- ???? -->
+      <map code="0x1ccf7" name="outlined118007"/><!-- ???? -->
+      <map code="0x1ccf8" name="outlined118008"/><!-- ???? -->
+    </cmap_format_12>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="outlined117974" width="1609" lsb="118"/>
+    <mtx name="outlined117975" width="1343" lsb="118"/>
+    <mtx name="outlined117978" width="1201" lsb="119"/>
+    <mtx name="outlined117979" width="1171" lsb="118"/>
+    <mtx name="outlined117981" width="1458" lsb="119"/>
+    <mtx name="outlined117982" width="458" lsb="119"/>
+    <mtx name="outlined117983" width="776" lsb="119"/>
+    <mtx name="outlined117985" width="1175" lsb="118"/>
+    <mtx name="outlined117986" width="1655" lsb="119"/>
+    <mtx name="outlined117987" width="1415" lsb="118"/>
+    <mtx name="outlined117988" width="1725" lsb="118"/>
+    <mtx name="outlined117989" width="1314" lsb="119"/>
+    <mtx name="outlined117990" width="1652" lsb="119"/>
+    <mtx name="outlined117993" width="1494" lsb="118"/>
+    <mtx name="outlined117996" width="1821" lsb="119"/>
+    <mtx name="outlined117997" width="1414" lsb="119"/>
+    <mtx name="outlined118000" width="1284" lsb="121"/>
+    <mtx name="outlined118007" width="1284" lsb="113"/>
+    <mtx name="outlined118008" width="1284" lsb="121"/>
+  </hmtx>
+
+</ttFont>

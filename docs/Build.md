@@ -1,4 +1,6 @@
-# Building Nova Kingston Sans
+# Building Nova Kingston Sans 2.0.0
+
+The release tag is `v2.0.0`. The CFF version and OpenType name records carry `2.0.0`. The numeric `head.fontRevision` is `2.0`. Run `make test-version` to check the version fields in the five core OpenType and WOFF pairs and all expanded OpenType outputs.
 
 [Project overview](../README.md) · [Design specification](Specification.html)
 
@@ -43,6 +45,7 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make woff` | Build the required OTFs and generate five WOFFs with their README and LICENSE in `build/woff/`. |
 | `make` | Build both formats and run the complete suite with both bundled and CSV reference checks. |
 | `make all` | Build both formats only. |
+| `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make test` | Run the complete build and the standard regression checks. |
 | `make test-render` | Render every mapped character except NUL at 16, 32 and 64 pixels and shape multilingual samples. |
 | `make test-geometry` | Compare contours, baselines, weight, shoulders and adjacent glyphs with the previous release. |
@@ -55,10 +58,14 @@ Use a fresh checkout to verify a release. The build writes generated files under
 
 Each target builds its prerequisites. For a complete build and validation, run `make`. The first build takes longer because every OTF must be compressed. Later runs scan all sheets and preserve identical CFF outputs. Use `make -j 2 all` to process two styles concurrently if memory permits. Publish only the two format directories.
 
+## Clean the build directory
+
+Run `make clean` from the repository root to remove `build/` and everything inside it. Move any files you want to keep outside that directory first. The command succeeds even if `build/` is already absent.
+
 ## Edit an outline
 
 1. Locate the style and Unicode group in `source/<style>/*.svg`. For instance, `glyph-004B` identifies K. Edit its child path's `d` in font coordinates. Preserve the group ID, advance, sheet and presentation transform. Each inked glyph must contain one closed path, which can have several contours. Flatten any path transforms. The sheet's labels and positioning are for viewing.
-2. Run `make outlines`. The compiler reads all 99 sheets per style and the unencoded missing glyph in `extra/notdef.svg`. It writes CFF files only to `build/outlines/`.
+2. Run `make outlines`. The compiler reads all 99 core sheets per style and the unencoded missing glyph in `extra/notdef.svg`. It writes CFF files only to `build/outlines/`.
 3. Run `make otf` and inspect the result. The existing horizontal metrics come from `metadata.ttx`. Changes to advances, side bearings, font bounds, naming or positioning need corresponding source edits. Keep the fullwidth equivalents centred within their own advances.
 4. Run `make test`. An unapproved edit should cause a fixture mismatch. Review the affected glyphs and compare the builds before accepting any change to expected values.
 
@@ -141,3 +148,24 @@ The all-script scan writes `build/validation/joins.csv` and compares it with the
 The comparison release and its integrity hashes are test data. Keep the numbered chunks together. For a distribution build alone, `make all` needs neither the historical comparison nor reference fonts.
 
 The terminal test deliberately introduces defects in memory and verifies that each is rejected. It checks equivalent stroke width using twice the filled area divided by the contour perimeter. For the 2, the comparison is the mean of the 6 and 9 from the same style and width class. The accepted ratio is 0.98 to 1.04 for SemiBold and Bold and 0.94 to 1.04 for the other styles. These are internal balance checks. Reference-font deviations are reported separately.
+
+## Unicode 18 validation
+
+Use `make release-check` to run core and extended checks. Use `make -k release-check` to collect independent failures after an earlier gate fails. A nonzero exit blocks release. The current review sources have known coverage and geometry failures.
+
+The expanded reports are written under `build/expanded/`.
+
+- `Coverage.csv` counts assigned characters once across outputs for a style. All styles must map the same repertoire. `Gaps.csv` lists every missing assignment.
+- `Validation.json` separates Unicode coverage, source glyph programs, compiled slots including shared copies, and geometry sites. The geometry section counts only the additional sheets scanned by the expanded audit. Core geometry has separate checks under `build/validation/`.
+- `review.csv` and `JoinEvidence.csv` identify geometry sites. An unclassified site has no verdict. Null confirmed-defect counts mean that classification is incomplete.
+- `StrokeReview.csv` reports estimated ink thickness by style and script. The estimate is twice the filled area divided by the perimeter. It depends on shape complexity. Compare flat strokes directly and review ligatures separately before approving weights. A stable measurement alone does not establish that a design is correct.
+
+The Unicode 18.0 inventory uses [UnicodeData.txt](https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt) and [Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt). Controls, surrogates and private use are outside the 172,808-character target. Codes with special rendering behavior need separate tests for shaping, positioning or variation sequences. Never fill a gap with a duplicate placeholder.
+
+Each supplementary SVG group starts with its outline. A text label below it lists every direct Unicode mapping in the sheet's TTX. Contextual glyphs have an unencoded label and a source ID. These labels are proof annotations. They are excluded from CFF compilation.
+
+The slot audit checks all five styles, including Monospace. It records every expanded output in `build/expanded/SlotInventory.csv`. Compare the number of compiled slots with the corresponding core inventory and the added source IDs. Shared core copies in companion faces count toward file size but contribute no new Unicode assignments.
+
+## Geometry review by script
+
+After the extended scan, run `python3 -B aux/validation_report.py`. In `build/expanded/GeometryByScript.csv`, each row counts the glyph programs scanned for one face and source sheet, the programs flagged at least once and the individual observations by category. A glyph may have several observations. Review the sites in `JoinEvidence.csv` before deciding whether a feature is intentional.

@@ -33,7 +33,7 @@ from construction import face, specimen_row
 def banner(regular, guided):
     font = face(regular)
     title_font = TTFont(regular.with_name("NovaKingstonSans-SemiBold.otf") if guided else regular)
-    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="413" viewBox="0 0 1000 295" role="img">',
+    svg = ['<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="560" viewBox="0 0 1000 400" role="img">',
            '<rect width="100%" height="100%" fill="#f0f5ef"/>', '<g transform="scale(.625)" fill="#123841">']
     def put(d,x,y,z,colour):
         svg.append(f'<path fill="{colour}" transform="translate({x:.3f} {y:.3f}) scale({z:.8f} {-z:.8f})" d="{d}"/>')
@@ -64,4 +64,4 @@ def banner(regular, guided):
 
 if __name__ == "__main__":
     result = banner(Path("build/opentype/NovaKingstonSans-Regular.otf"), False)
-    Path(sys.argv[1]).write_text(result.replace("<svg ", '<svg width="1400" height="413" ', 1)+"\n", encoding="utf-8")
+    Path(sys.argv[1]).write_text(result.replace("<svg ", '<svg width="1400" height="560" ', 1)+"\n", encoding="utf-8")

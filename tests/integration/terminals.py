@@ -19,11 +19,14 @@ def parallel(a,b,tol=.0001):
 
 
 def inspect(v,base,heavy,label):
+    # CFF closes the last edge implicitly where SVG may have a line.
+    if base=='1' and v[-1][0]=='closePath' and v[-2][1][-1]!=v[0][1][0]:
+        v=v[:-1]+[('lineTo', v[0][1]),v[-1]]
     end=lambda i:v[i][1][-1]
     lines=[(i,end(i-1),end(i)) for i,(op,pts) in enumerate(v) if op=='lineTo' and math.dist(end(i-1),end(i))>1]
     flats=[a[1] for i,a,b in lines if abs(a[1]-b[1])<.02 and abs(a[0]-b[0])>12]
     if base in 'abdhKmMkNr':
-        count={'h':2,'M':2,'m':3}.get(base,1)
+        count={'N':2,'h':2,'M':2,'m':3}.get(base,1)
         assert sum(abs(y)<.02 for y in flats)>=count,(label,flats)
     if base in 'pqrg':
         top=dict(p=1003.94,q=1003.99,r=1010,g=1016)[base]
@@ -36,32 +39,43 @@ def inspect(v,base,heavy,label):
         assert joins and all(abs(a[0]-b[0])<.01 for a,b in joins),(label,joins)
     if not heavy:return
     diag=[(i,sub(b,a)) for i,a,b in lines if abs(a[0]-b[0])>60 and abs(a[1]-b[1])>50]
-    if base in 'MNWw':
+    if base=='N':
+        # Check both posts clear of the arched diagonal. Its normal width is checked in identity.py.
+        from design_rules import stems
+        for y in (550,620,730,810,890):
+            widths=stems(v,y)
+            assert len(widths)==2 and abs(widths[0]-widths[1])<.05,(label,y,widths)
+        assert any(abs(y-1460)<.02 for y in flats),label
+        assert not any(abs(a[1]-b[1])>450 and abs(a[0]-b[0])>10 for _,a,b in lines),label
+    if base in 'MWw':
         body=next(i for i,(op,_) in enumerate(v) if op=='closePath')
         edges=[d for i,d in diag if i<body and abs(d[1])>450]
-        assert len(edges)==dict(M=4,N=2,W=8,w=8)[base],(label,edges)
-        if base=='N':assert parallel(*edges),label
+        assert len(edges)==dict(M=4,W=8,w=8)[base],(label,edges)
         if base=='M':
-            midpoint=end(18)
-            assert abs(midpoint[0]-end(6)[0])<.02,label
-            for p,q in zip([end(17),*v[18][1]],reversed([end(18),*v[19][1]])):
-                assert abs(p[0]+q[0]-2*midpoint[0])<.02 and abs(p[1]-q[1])<.02,label
-            assert abs(v[18][1][1][1]-midpoint[1])<.02,label
+            arms=[(a,b) for i,a,b in lines if i<body and abs(a[1]-b[1])>450 and abs(a[0]-b[0])>60]
+            center=sum(sorted(p[0] for pair in arms for p in pair))/8
+            for a,b in arms:
+                assert any(abs(a[0]+d[0]-2*center)<.05 and abs(a[1]-d[1])<.05
+                           and abs(b[0]+c[0]-2*center)<.05 and abs(b[1]-c[1])<.05 for c,d in arms),label
+            dip=min((pts[-1] for op,pts in v[:body] if pts and abs(pts[-1][0]-center)<100),key=lambda p:p[1])
+            assert abs(dip[0]-center)<.05,label
     if base=='Q':
         assert len(diag)==6,(label,diag)
         sides=[d for i,d in diag if d[0]*d[1]<0]
         caps=[d for i,d in diag if d[0]*d[1]>0]
         assert len(sides)==4 and len(caps)==2 and parallel(*caps),label
         assert all(parallel(d,regular_axis) and parallel(d,(-caps[0][1],caps[0][0])) for d in sides),label
-    if base=='1':
-        assert len(diag)==2 and parallel(diag[0][1],diag[1][1]),label
-        assert parallel(sub(v[1][1][0],end(0)),diag[-1][1]),label
-    if base=='2':
-        assert parallel(sub(end(12),v[12][1][1]),sub(v[13][1][0],end(12))),label
-        for i in (4,9):
-            assert parallel(sub(end(i),end(i-1)),sub(end(i-1),v[i-1][1][1])),label
-        assert parallel(sub(end(9),end(8)),sub(v[10][1][0],end(9))),label
-        assert parallel(sub(end(13),v[13][1][1]),sub(v[1][1][0],end(0))),label
+    if base in '12':
+        edges=[(i,a,b) for i,a,b in lines if abs(a[0]-b[0])>100 and abs(a[1]-b[1])>50]
+        assert len(edges)==2,(label,edges)
+        if base=='1':
+            assert parallel(*(sub(b,a) for i,a,b in edges)),label
+        for i,a,b in edges:
+            if v[i-1][0]=='curveTo' and base=='2':
+                assert parallel(sub(a,v[i-1][1][-2]),sub(b,a)),label
+            j=i+1 if i+1<len(v) and v[i+1][0]!='closePath' else 1
+            if v[j][0]=='curveTo' and (base=='2' or j==1):
+                assert parallel(sub(v[j][1][0],b),sub(b,a)),label
     if base in '689':
         counters=[i for i,(op,_) in enumerate(v) if op=='moveTo'][1:]
         assert len(counters)==(2 if base=='8' else 1),label
@@ -176,7 +190,7 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
         a,b,c=[equivalent_width(gs[font.getBestCmap()[ord(ch)]]) for ch in digits]
         must_reject(lambda:check_weight(a*.90,b,c,style,digits),style+digits+' too thin')
     if heavy:
-        for c,i in [('M',18),('N',6),('Q',4),('1',3),('2',4),('b',10),('d',5)]:
+        for c,i in [('M',6),('N',1),('Q',4),('1',10),('2',10),('b',10),('d',5)]:
             v=sample(c)
             shift(v,i,dx=3)
             must_reject(lambda:inspect(v,c,True,style+c),style+c+' displaced join')

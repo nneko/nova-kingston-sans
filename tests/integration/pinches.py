@@ -77,4 +77,5 @@ if __name__ == '__main__':
                 for row in scan(pen.value):
                     report.write(f'{style},U+{cp:04X},'+','.join(map(str,row))+'\n')
             print(style,len(codes),flush=True)
-    assert out.read_bytes()==Path('tests/fixtures/pinches.csv').read_bytes(), 'Inspect changed acute joins in build/validation/pinches.csv'
+    from indicator_limits import compare_inventory
+    compare_inventory(out)

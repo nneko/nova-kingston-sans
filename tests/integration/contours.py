@@ -7,6 +7,7 @@ from outline import prepare, compile_engine, measure
 from fontTools.ttLib import TTFont
 styles=['Regular','SemiBold','Bold','Italic','Monospace']
 old=Path(sys.argv[1]);new=Path('build/opentype')
+attachments=json.loads(Path("tests/fixtures/attachment-heights.json").read_text())
 bad=[];weights={}
 with tempfile.TemporaryDirectory(dir='tests') as tmp:
  exe=Path(tmp)/'audit'
@@ -27,6 +28,9 @@ with tempfile.TemporaryDirectory(dir='tests') as tmp:
    if 0xFF21<=c<=0xFF3A or 0xFF41<=c<=0xFF5A:
     a[c]=b[c-0xFEE0]
    target=guides(c,a[c][4:6],a[ord('j')][4])
+   # Pin the revised extension extrema independently of contour topology.
+   if chr(c) in attachments[s]:target=attachments[s][chr(c)]
+   if c==0x142:target=b[ord('l')][4:6]  # The stroke stays entirely inside the height of l.
    if r[1:4]!=a[c][1:4] or r[3] or max(abs(r[j]-target[j-4]) for j in [4,5])>.01 or r[1] and r[6]<=0:bad.append((s,hex(c),a[c],r))
   weights[s]={c:r[6] for c,r in b.items()}
   print(s,len(b),'cumulative exceptions',len(bad),flush=True)

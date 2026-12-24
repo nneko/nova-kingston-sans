@@ -1,37 +1,32 @@
-import json,sys
-import uharfbuzz as hb
+"""Shape through all GPOS lookups, including contextual mono placement."""
+from design_rules import STYLES, shape, require_features
 from fontTools.ttLib import TTFont
-def tests(s):
- path='build/opentype/NovaKingstonSans-'+s+'.otf'
- f=TTFont(path);cm=f.getBestCmap();rev={v:chr(k) for k,v in cm.items()}
- t,=f['GPOS'].table.LookupList.Lookup[0].SubTable
- pairs={}
- for j,l in enumerate(t.Coverage.glyphs):
-  if t.Format==1:
-   for v in t.PairSet[j].PairValueRecord:pairs[rev[l]+rev[v.SecondGlyph]]=v.Value1.XPlacement
-  else:
-   for r,b in t.ClassDef2.classDefs.items():
-    v=t.Class1Record[t.ClassDef1.classDefs.get(l,0)].Class2Record[b].Value1.XAdvance
-    if v:pairs[rev[l]+rev[r]]=v
- font=hb.Font(hb.Face(open(path,"rb").read()))
- count=0
- for w in list(pairs)+'The quick brown fox jumps over the lazy dog. Kingston AVATAR Warsaw Toffee Build multiple filter ultra half love always style text edge cold brick crowd grown brow'.split():
-  x=0;row=[]
-  for j,c in enumerate(w):
-   k=pairs.get(w[j:j+2],0)
-   row.append((f.getGlyphID(cm[ord(c)]),x+(k if t.Format==1 else 0)))
-   x+=f['hmtx'][cm[ord(c)]][0]+(k if t.Format==2 else 0)
-  buf=hb.Buffer()
-  buf.add_str(w)
-  buf.guess_segment_properties()
-  hb.shape(font,buf,{"kern":True})
-  actual=[]
-  advance=0
-  for glyph,pos in zip(buf.glyph_infos,buf.glyph_positions):
-   actual.append((glyph.codepoint,advance+pos.x_offset))
-   advance+=pos.x_advance
-  assert actual==row and x==advance,(s,w,row,actual,x,advance)
-  count+=1
- print(s,count,"layout cases passed")
- return 0
-sys.exit(max(tests(s) for s in json.load(open('tests/fixtures/outlines.json'))))
+import string
+import uharfbuzz as hb
+
+words = ('The quick brown fox jumps over the lazy dog. Kingston AVATAR Warsaw Toffee '
+         'Build multiple filter ultra half love always style text edge cold brick crowd '
+         'grown brow morning NIN OT MOTOR Type little 47? ŔÉ Áŕ').split()
+for style in STYLES:
+    path = 'build/opentype/NovaKingstonSans-'+style+'.otf'
+    f = TTFont(path)
+    require_features(f)
+    font = hb.Font(hb.Face(open(path,'rb').read()))
+    cm = f.getBestCmap()
+    mono = style == 'Monospace'
+    for text in words + [a+b for a in string.ascii_letters for b in string.ascii_letters]:
+        on = shape(font,text)
+        off = shape(font,text,False)
+        assert [g for g,w,x in on] == [f.getGlyphID(cm[ord(c)]) for c in text], (style,text)
+        assert all(w>0 for g,w,x in on)
+        if mono:
+            assert all(w==1600 and abs(x)<=255 for g,w,x in on+off),(style,text,on)
+        else:
+            assert all(abs(a-b)<b/2 for (_,a,_),(_,b,_) in zip(on,off)),(style,text)
+    for text in ('brown','NIN','OT','morning') if mono else ('Ty','to','tt','ld','lt'):
+        a,b=shape(font,text),shape(font,text,False)
+        if mono:
+            assert a!=b,(style,text)
+        else:
+            assert sum(v for _,v,_ in a)<sum(v for _,v,_ in b),(style,text)
+    print(style,'layout and fixed cell checks passed')

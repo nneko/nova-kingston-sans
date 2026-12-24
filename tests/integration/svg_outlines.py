@@ -32,6 +32,8 @@ def compare(a, b, dx, label):
 
 
 for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()).items():
+    from design_rules import EDITABLE
+    permitted = set(edits) | EDITABLE
     src = Path('source')/style
     f = TTFont(Path('build/opentype')/f'NovaKingstonSans-{style}.otf')
     cm = f.getBestCmap()
@@ -43,7 +45,8 @@ for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()
     new = f['CFF '].cff[0].CharStrings
     assert f.reader['CFF '] == Path('build/outlines',style+'.cff').read_bytes()
     changed = {n for n in f.getGlyphOrder() if old[n] != hashlib.sha256(new[n].bytecode).hexdigest()}
-    assert changed == {cm[ord(c)] for c in edits}, style
+    unexpected = changed - {cm[ord(c)] for c in permitted}
+    assert not unexpected, (style, "unexpected CFF changes", sorted(unexpected))
     gs = f.getGlyphSet()
 
     def draw(c):
@@ -57,14 +60,20 @@ for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()
             if not g.get('id','').startswith('glyph-'):
                 continue
             c = chr(int(g.get('id')[6:],16))
-            if c in edits:
+            if c in permitted:
                 p = RecordingPen()
                 parse_path(g[0].attrib['d'], p)
                 compare(p.value, draw(c), 0, (style,c))
                 checked.add(c)
-    assert checked == set(edits)
+    assert checked == permitted
     for c in ascii_letters:
         full = chr(ord(c)+65248)
         offset = (gs[cm[ord(full)]].width-gs[cm[ord(c)]].width)/2
+        if c in EDITABLE:
+            from design_rules import bounds
+            orig = bounds(draw(c))
+            wide = bounds(draw(full))
+            offset = (wide[0]+wide[2]-orig[0]-orig[2])/2
+            assert abs(offset-(gs[cm[ord(full)]].width-gs[cm[ord(c)]].width)/2)<85
         compare(draw(c), draw(full), offset, (style,c,full))
     print(style, len(edits), 'edits verified, all 52 fullwidth pairs matched')

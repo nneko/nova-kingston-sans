@@ -1,0 +1,7238 @@
+{
+  "Bold/U+0031": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+0032": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+0033": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+0034": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+0035": {
+    "angle": 1.6,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+0036": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+0037": {
+    "angle": 2.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+0038": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0039": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+003F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+0041": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0047": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Bold/U+004B": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+004D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+004E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0052": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0066": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0068": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+006C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+006F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0072": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+0074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+007A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+00B2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+00B3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+00B9": {
+    "angle": 2.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+00C0": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+00C1": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+00C2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+00C3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+00C4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+00C5": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+00D1": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+00F2": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+00F3": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+00F4": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+00F5": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+00F6": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0100": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0102": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0104": {
+    "angle": 0.0,
+    "inflections": 3,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+011C": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 6
+  },
+  "Bold/U+011E": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 6
+  },
+  "Bold/U+0120": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Bold/U+0122": {
+    "angle": 0.7,
+    "inflections": 1,
+    "joins": {},
+    "turns": 6
+  },
+  "Bold/U+0125": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0136": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+013A": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Bold/U+013C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+013E": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+0140": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+0141": {
+    "angle": 9.01,
+    "inflections": 1,
+    "joins": {
+      "kink": 3
+    },
+    "turns": 6
+  },
+  "Bold/U+0142": {
+    "angle": 20.192,
+    "inflections": 3,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 6
+  },
+  "Bold/U+0143": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+0145": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0147": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+014D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+014F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0151": {
+    "angle": 3.18,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+0154": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+0155": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Bold/U+0156": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0157": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+0158": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0159": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+0163": {
+    "angle": 9.9,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Bold/U+0165": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+017A": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+017C": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+017E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0191": {
+    "angle": 22.015,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+0198": {
+    "angle": 22.594,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+019D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+01A4": {
+    "angle": 7.468,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+01AC": {
+    "angle": 10.294,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+01C9": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 6
+  },
+  "Bold/U+01CA": {
+    "angle": 1.3,
+    "inflections": 2,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Bold/U+01CB": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 5
+  },
+  "Bold/U+01CD": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+01D2": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+01DE": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+01E0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+01E6": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 6
+  },
+  "Bold/U+01E8": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+01F4": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 8
+  },
+  "Bold/U+01F8": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+01FA": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+0200": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "Bold/U+0202": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+020D": {
+    "angle": 4.864,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "Bold/U+020F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0210": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "Bold/U+0211": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 4
+  },
+  "Bold/U+0212": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0213": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+021B": {
+    "angle": 0.2,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Bold/U+021F": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+0220": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0226": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+022B": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+022D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+022F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+0231": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E20": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Bold/U+1E25": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+1E37": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+1E3B": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+1E3E": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+1E42": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E44": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E4D": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Bold/U+1E4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+1E51": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+1E53": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+1E5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E5B": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+1E5E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E5F": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+1E6D": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+1E6F": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+1E93": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1E97": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+1EA0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1EA2": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+1EA4": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Bold/U+1EA6": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Bold/U+1EA8": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+1EAA": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+1EAC": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+1EAE": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+1EB0": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Bold/U+1EB2": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Bold/U+1EB4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Bold/U+1EB6": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+1ECD": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1ECF": {
+    "angle": 3.18,
+    "inflections": 1,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+1ED1": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 3
+    },
+    "turns": 2
+  },
+  "Bold/U+1ED3": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Bold/U+1ED5": {
+    "angle": 3.18,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+1ED7": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+1ED9": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+1F11D": {
+    "angle": 12.1,
+    "inflections": 2,
+    "joins": {
+      "jump": 1
+    },
+    "turns": 3
+  },
+  "Bold/U+1F13D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+1F15D": {
+    "angle": 0,
+    "inflections": 4,
+    "joins": {
+      "jump": 2
+    },
+    "turns": 0
+  },
+  "Bold/U+1F17D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+2047": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Bold/U+2048": {
+    "angle": 1.0,
+    "inflections": 3,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+2049": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+2070": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+2074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+2075": {
+    "angle": 1.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+2076": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+2077": {
+    "angle": 2.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+2078": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+2079": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+2080": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+2081": {
+    "angle": 2.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+2082": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+2083": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+2084": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+2085": {
+    "angle": 1.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+2086": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+2087": {
+    "angle": 2.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+2088": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+2089": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+2116": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+212B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+24C3": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FB00": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FB01": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FB02": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FB03": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FB04": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FE16": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+FE56": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+FF11": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FF12": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Bold/U+FF13": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+FF14": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FF15": {
+    "angle": 1.6,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+FF16": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+FF17": {
+    "angle": 2.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+FF18": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF19": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Bold/U+FF1F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Bold/U+FF21": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF27": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Bold/U+FF2B": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FF2D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF2E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF32": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF4C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Bold/U+FF4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Bold/U+FF52": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+FF54": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Bold/U+FF5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0031": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+0032": {
+    "angle": 6.8,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Italic/U+0033": {
+    "angle": 3.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+0034": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+0035": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+0036": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+0037": {
+    "angle": 2.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+0038": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0039": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+003F": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+0041": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+0047": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Italic/U+004B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+004D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+004E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0052": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+0066": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0068": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+006C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+006F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0072": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+0074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+007A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+00B2": {
+    "angle": 6.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+00B3": {
+    "angle": 3.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+00B9": {
+    "angle": 2.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+00C0": {
+    "angle": 14.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+00C1": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+00C2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+00C3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+00C4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+00C5": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+00D1": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+00F2": {
+    "angle": 14.656,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+00F3": {
+    "angle": 13.466,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+00F4": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+00F5": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+00F6": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0100": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+0102": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Italic/U+0104": {
+    "angle": 0.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+011C": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Italic/U+011E": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 4
+  },
+  "Italic/U+0120": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Italic/U+0122": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Italic/U+0125": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+0136": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+013A": {
+    "angle": 13.5,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 3
+  },
+  "Italic/U+013C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+013E": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+0140": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+0141": {
+    "angle": 10.736,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Italic/U+0142": {
+    "angle": 18.257,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Italic/U+0143": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+0145": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+0147": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+014D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+014F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+0151": {
+    "angle": 2.679,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+0154": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 3
+  },
+  "Italic/U+0155": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 3
+  },
+  "Italic/U+0156": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+0157": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+0158": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+0159": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+0163": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 4
+  },
+  "Italic/U+0165": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+017A": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+017C": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+017E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+0191": {
+    "angle": 19.37,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+0198": {
+    "angle": 23.911,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+019D": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+01A4": {
+    "angle": 21.921,
+    "inflections": 0,
+    "joins": {},
+    "turns": 5
+  },
+  "Italic/U+01AC": {
+    "angle": 9.988,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+01C9": {
+    "angle": 7.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Italic/U+01CA": {
+    "angle": 1.1,
+    "inflections": 1,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+01CB": {
+    "angle": 7.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Italic/U+01CD": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+01D2": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+01DE": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+01E0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+01E6": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Italic/U+01E8": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+01F4": {
+    "angle": 13.5,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 6
+  },
+  "Italic/U+01F8": {
+    "angle": 14.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+01FA": {
+    "angle": 13.5,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+0200": {
+    "angle": 5.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+0202": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Italic/U+020D": {
+    "angle": 5.677,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Italic/U+020F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+0210": {
+    "angle": 5.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 4
+  },
+  "Italic/U+0211": {
+    "angle": 5.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 4
+  },
+  "Italic/U+0212": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+0213": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+021B": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+021F": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+0220": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0226": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+022B": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+022D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+022F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+0231": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E20": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Italic/U+1E25": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+1E37": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+1E3B": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+1E3E": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+1E42": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E44": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E4D": {
+    "angle": 13.466,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+1E4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+1E51": {
+    "angle": 14.656,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+1E53": {
+    "angle": 13.466,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+1E5A": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E5B": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E5E": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E5F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E6D": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E6F": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1E93": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1E97": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1EA0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+1EA2": {
+    "angle": 3.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+1EA4": {
+    "angle": 13.5,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+1EA6": {
+    "angle": 14.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Italic/U+1EA8": {
+    "angle": 3.0,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+1EAA": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+1EAC": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+1EAE": {
+    "angle": 13.5,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Italic/U+1EB0": {
+    "angle": 14.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 3,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Italic/U+1EB2": {
+    "angle": 3.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 1
+  },
+  "Italic/U+1EB4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Italic/U+1EB6": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Italic/U+1ECD": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1ECF": {
+    "angle": 2.92,
+    "inflections": 2,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+1ED1": {
+    "angle": 13.466,
+    "inflections": 0,
+    "joins": {
+      "kink": 3
+    },
+    "turns": 2
+  },
+  "Italic/U+1ED3": {
+    "angle": 14.656,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Italic/U+1ED5": {
+    "angle": 2.92,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+1ED7": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+1ED9": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Italic/U+1F11D": {
+    "angle": 3.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+1F13D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1F15D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+1F17D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+2047": {
+    "angle": 1.1,
+    "inflections": 0,
+    "joins": {
+      "jump": 2,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Italic/U+2048": {
+    "angle": 1.1,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+2049": {
+    "angle": 1.1,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+2070": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+2074": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+2075": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+2076": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+2077": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+2078": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+2079": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+2080": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+2081": {
+    "angle": 2.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+2082": {
+    "angle": 6.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+2083": {
+    "angle": 3.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+2084": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+2085": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+2086": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+2087": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+2088": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+2089": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+2116": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+212B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+24C3": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FB00": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FB01": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FB02": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+FB03": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FB04": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+FE16": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+FE56": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+FF11": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+FF12": {
+    "angle": 6.8,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Italic/U+FF13": {
+    "angle": 3.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+FF14": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+FF15": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Italic/U+FF16": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+FF17": {
+    "angle": 2.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Italic/U+FF18": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF19": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Italic/U+FF1F": {
+    "angle": 1.1,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Italic/U+FF21": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Italic/U+FF27": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Italic/U+FF2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF2D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF2E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF32": {
+    "angle": 5.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+FF46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF4C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Italic/U+FF4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Italic/U+FF52": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+FF54": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Italic/U+FF5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0031": {
+    "angle": 2.9,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+0032": {
+    "angle": 8.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Monospace/U+0033": {
+    "angle": 3.4,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+0034": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+0035": {
+    "angle": 2.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0036": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+0037": {
+    "angle": 3.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+0038": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0039": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+003F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+0041": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0047": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+004B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+004D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+004E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0052": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+0066": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0068": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+006C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+006F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0072": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+0074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+007A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+00B2": {
+    "angle": 8.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+00B3": {
+    "angle": 3.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+00B9": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+00C0": {
+    "angle": 12.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+00C1": {
+    "angle": 12.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+00C2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+00C3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Monospace/U+00C4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+00C5": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+00D1": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+00F2": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+00F3": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+00F4": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+00F5": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+00F6": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0100": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0102": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Monospace/U+0104": {
+    "angle": 0.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Monospace/U+011C": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Monospace/U+011E": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 4
+  },
+  "Monospace/U+0120": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+0122": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+0125": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0136": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+013A": {
+    "angle": 12.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Monospace/U+013C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+013E": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+0140": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+0141": {
+    "angle": 8.884,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Monospace/U+0142": {
+    "angle": 21.87,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Monospace/U+0143": {
+    "angle": 12.6,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+0145": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+0147": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+014D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+014F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0151": {
+    "angle": 3.283,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0154": {
+    "angle": 12.6,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Monospace/U+0155": {
+    "angle": 12.6,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Monospace/U+0156": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Monospace/U+0157": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Monospace/U+0158": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0159": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0163": {
+    "angle": 0.5,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 4
+  },
+  "Monospace/U+0165": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+017A": {
+    "angle": 12.6,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+017C": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+017E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0191": {
+    "angle": 23.904,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+0198": {
+    "angle": 24.479,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+019D": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01A4": {
+    "angle": 6.377,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+01AC": {
+    "angle": 11.522,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+01C9": {
+    "angle": 7.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Monospace/U+01CA": {
+    "angle": 1.2,
+    "inflections": 1,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+01CB": {
+    "angle": 6.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Monospace/U+01CD": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01D2": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01DE": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01E0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01E6": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Monospace/U+01E8": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+01F4": {
+    "angle": 12.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 6
+  },
+  "Monospace/U+01F8": {
+    "angle": 12.6,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+01FA": {
+    "angle": 12.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0200": {
+    "angle": 5.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 6,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0202": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Monospace/U+020D": {
+    "angle": 5.038,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "Monospace/U+020F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0210": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 4
+  },
+  "Monospace/U+0211": {
+    "angle": 5.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 4
+  },
+  "Monospace/U+0212": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+0213": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+021B": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Monospace/U+021F": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+0220": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0226": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+022B": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+022D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+022F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+0231": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E20": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+1E25": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+1E37": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+1E3B": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+1E3E": {
+    "angle": 13.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+1E42": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E44": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E4D": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "Monospace/U+1E4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+1E51": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+1E53": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+1E5A": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E5B": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E5E": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E5F": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E6D": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E6F": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1E93": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1E97": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1EA0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+1EA2": {
+    "angle": 3.6,
+    "inflections": 2,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Monospace/U+1EA4": {
+    "angle": 12.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+1EA6": {
+    "angle": 12.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+1EA8": {
+    "angle": 3.6,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Monospace/U+1EAA": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Monospace/U+1EAC": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+1EAE": {
+    "angle": 12.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 1
+  },
+  "Monospace/U+1EB0": {
+    "angle": 12.7,
+    "inflections": 1,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 1
+  },
+  "Monospace/U+1EB2": {
+    "angle": 3.6,
+    "inflections": 2,
+    "joins": {
+      "reverse": 5
+    },
+    "turns": 1
+  },
+  "Monospace/U+1EB4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 5
+    },
+    "turns": 0
+  },
+  "Monospace/U+1EB6": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Monospace/U+1ECD": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1ECF": {
+    "angle": 3.536,
+    "inflections": 2,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+1ED1": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Monospace/U+1ED3": {
+    "angle": 12.583,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Monospace/U+1ED5": {
+    "angle": 3.536,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+1ED7": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Monospace/U+1ED9": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+1F11D": {
+    "angle": 2.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+1F13D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1F15D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+1F17D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+2047": {
+    "angle": 0.9,
+    "inflections": 0,
+    "joins": {
+      "jump": 2,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Monospace/U+2048": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+2049": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+2070": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+2074": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+2075": {
+    "angle": 2.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+2076": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+2077": {
+    "angle": 3.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+2078": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+2079": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+2080": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+2081": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+2082": {
+    "angle": 8.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+2083": {
+    "angle": 3.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+2084": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+2085": {
+    "angle": 2.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+2086": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+2087": {
+    "angle": 3.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+2088": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+2089": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+2116": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+212B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+24C3": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FB00": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FB01": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FB02": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+FB03": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FB04": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+FE16": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Monospace/U+FE56": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+FF11": {
+    "angle": 2.9,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+FF12": {
+    "angle": 8.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Monospace/U+FF13": {
+    "angle": 3.4,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+FF14": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+FF15": {
+    "angle": 2.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Monospace/U+FF16": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+FF17": {
+    "angle": 3.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Monospace/U+FF18": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF19": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Monospace/U+FF1F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Monospace/U+FF21": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Monospace/U+FF27": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Monospace/U+FF2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF2D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF2E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF32": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+FF46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF4C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Monospace/U+FF4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Monospace/U+FF52": {
+    "angle": 1.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+FF54": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Monospace/U+FF5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0031": {
+    "angle": 3.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Regular/U+0032": {
+    "angle": 7.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Regular/U+0033": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+0034": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+0035": {
+    "angle": 1.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0036": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+0037": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+0038": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0039": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+003F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+0041": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0047": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+004B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+004D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+004E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0052": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+0066": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0068": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+006C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+006F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0072": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+0074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+007A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+00B2": {
+    "angle": 7.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+00B3": {
+    "angle": 3.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+00B9": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+00C0": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+00C1": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+00C2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+00C3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Regular/U+00C4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+00C5": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+00D1": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+00F2": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+00F3": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+00F4": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+00F5": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+00F6": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0100": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0102": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Regular/U+0104": {
+    "angle": 0.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Regular/U+011C": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Regular/U+011E": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 4
+  },
+  "Regular/U+0120": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+0122": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+0125": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0136": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+013A": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+013C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+013E": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+0140": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+0141": {
+    "angle": 9.01,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Regular/U+0142": {
+    "angle": 19.671,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Regular/U+0143": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0145": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+0147": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+014D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+014F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0151": {
+    "angle": 3.18,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0154": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Regular/U+0155": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Regular/U+0156": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Regular/U+0157": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Regular/U+0158": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0159": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0163": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 4
+  },
+  "Regular/U+0165": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+017A": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+017C": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+017E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0191": {
+    "angle": 22.016,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+0198": {
+    "angle": 22.594,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+019D": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01A4": {
+    "angle": 6.319,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+01AC": {
+    "angle": 10.294,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+01C9": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 7
+  },
+  "Regular/U+01CA": {
+    "angle": 1.3,
+    "inflections": 1,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+01CB": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "Regular/U+01CD": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01D2": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01DE": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01E0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01E6": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "Regular/U+01E8": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+01F4": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 5
+  },
+  "Regular/U+01F8": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+01FA": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+0200": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0202": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Regular/U+020D": {
+    "angle": 4.865,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "Regular/U+020F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0210": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 4
+  },
+  "Regular/U+0211": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 4
+  },
+  "Regular/U+0212": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+0213": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+021B": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+021F": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+0220": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0226": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+022B": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+022D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+022F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+0231": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E20": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+1E25": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+1E37": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+1E3B": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+1E3E": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+1E42": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E44": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E4D": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+1E4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+1E51": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+1E53": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+1E5A": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E5B": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E5E": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E5F": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E6D": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E6F": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1E93": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1E97": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1EA0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+1EA2": {
+    "angle": 3.2,
+    "inflections": 2,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Regular/U+1EA4": {
+    "angle": 14.1,
+    "inflections": 1,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+1EA6": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+1EA8": {
+    "angle": 3.2,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "Regular/U+1EAA": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "Regular/U+1EAC": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+1EAE": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Regular/U+1EB0": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Regular/U+1EB2": {
+    "angle": 3.2,
+    "inflections": 2,
+    "joins": {
+      "reverse": 5
+    },
+    "turns": 1
+  },
+  "Regular/U+1EB4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 5
+    },
+    "turns": 0
+  },
+  "Regular/U+1EB6": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "Regular/U+1ECD": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1ECF": {
+    "angle": 3.18,
+    "inflections": 2,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+1ED1": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 1
+  },
+  "Regular/U+1ED3": {
+    "angle": 14.036,
+    "inflections": 1,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 1
+  },
+  "Regular/U+1ED5": {
+    "angle": 3.18,
+    "inflections": 2,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+1ED7": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "Regular/U+1ED9": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+1F11D": {
+    "angle": 3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+1F13D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1F15D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+1F17D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+2047": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 2,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "Regular/U+2048": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+2049": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+2070": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+2074": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+2075": {
+    "angle": 1.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+2076": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+2077": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+2078": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+2079": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+2080": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+2081": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+2082": {
+    "angle": 7.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+2083": {
+    "angle": 3.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+2084": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+2085": {
+    "angle": 1.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+2086": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+2087": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+2088": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+2089": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+2116": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+212B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+24C3": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FB00": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FB01": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FB02": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+FB03": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FB04": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+FE16": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+FE56": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+FF11": {
+    "angle": 3.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "Regular/U+FF12": {
+    "angle": 7.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "Regular/U+FF13": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+FF14": {
+    "angle": 0.3,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+FF15": {
+    "angle": 1.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "Regular/U+FF16": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+FF17": {
+    "angle": 2.8,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "Regular/U+FF18": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF19": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "Regular/U+FF1F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "jump": 1,
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "Regular/U+FF21": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "Regular/U+FF27": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 4
+  },
+  "Regular/U+FF2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF2D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF2E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF32": {
+    "angle": 6.4,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+FF46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF4C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "Regular/U+FF4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "Regular/U+FF52": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+FF54": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "Regular/U+FF5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0031": {
+    "angle": 2.9,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+0032": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0033": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+0034": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+0035": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0036": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+0037": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+0038": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0039": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+003F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+0041": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0047": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "SemiBold/U+004B": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+004D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+004E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0052": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0066": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0068": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+006C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+006F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0072": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+0074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+007A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+00B2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00B3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+00B9": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+00C0": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+00C1": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+00C2": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00C3": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00C4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00C5": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00D1": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00F2": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+00F3": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+00F4": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00F5": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+00F6": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0100": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0102": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0104": {
+    "angle": 0.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "SemiBold/U+011C": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 6
+  },
+  "SemiBold/U+011E": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 6
+  },
+  "SemiBold/U+0120": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "SemiBold/U+0122": {
+    "angle": 0.7,
+    "inflections": 1,
+    "joins": {},
+    "turns": 6
+  },
+  "SemiBold/U+0125": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0136": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+013A": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 3
+  },
+  "SemiBold/U+013C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+013E": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+0140": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+0141": {
+    "angle": 9.01,
+    "inflections": 1,
+    "joins": {
+      "kink": 3
+    },
+    "turns": 6
+  },
+  "SemiBold/U+0142": {
+    "angle": 19.992,
+    "inflections": 1,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 6
+  },
+  "SemiBold/U+0143": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0145": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0147": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+014D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+014F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0151": {
+    "angle": 3.18,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0154": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0155": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 4
+  },
+  "SemiBold/U+0156": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0157": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+0158": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0159": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0163": {
+    "angle": 9.6,
+    "inflections": 1,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+0165": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+017A": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+017C": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+017E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0191": {
+    "angle": 22.016,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+0198": {
+    "angle": 22.594,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+019D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+01A4": {
+    "angle": 2.668,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+01AC": {
+    "angle": 10.294,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+01C9": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 6
+  },
+  "SemiBold/U+01CA": {
+    "angle": 1.3,
+    "inflections": 2,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+01CB": {
+    "angle": 7.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 5
+  },
+  "SemiBold/U+01CD": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+01D2": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+01DE": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+01E0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+01E6": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 6
+  },
+  "SemiBold/U+01E8": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+01F4": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 8
+  },
+  "SemiBold/U+01F8": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+01FA": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0200": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0202": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "SemiBold/U+020D": {
+    "angle": 4.865,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "SemiBold/U+020F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0210": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 2
+  },
+  "SemiBold/U+0211": {
+    "angle": 4.9,
+    "inflections": 0,
+    "joins": {
+      "kink": 6
+    },
+    "turns": 4
+  },
+  "SemiBold/U+0212": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0213": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+021B": {
+    "angle": 0.2,
+    "inflections": 2,
+    "joins": {
+      "kink": 1
+    },
+    "turns": 2
+  },
+  "SemiBold/U+021F": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+0220": {
+    "angle": 0,
+    "inflections": 1,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0226": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+022B": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+022D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+022F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+0231": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E20": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "SemiBold/U+1E25": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E2B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1E37": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+1E3B": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+1E3E": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1E42": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E44": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E4D": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1E4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1E51": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1E53": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1E5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E5B": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+1E5E": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E5F": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+1E6D": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+1E6F": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+1E93": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1E97": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+1EA0": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1EA2": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "SemiBold/U+1EA4": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1EA6": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 4,
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1EA8": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 3
+    },
+    "turns": 1
+  },
+  "SemiBold/U+1EAA": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 3
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1EAC": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1EAE": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1EB0": {
+    "angle": 14.1,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1EB2": {
+    "angle": 3.2,
+    "inflections": 1,
+    "joins": {
+      "reverse": 5
+    },
+    "turns": 1
+  },
+  "SemiBold/U+1EB4": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2,
+      "reverse": 5
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1EB6": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "kink": 1,
+      "reverse": 4
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1ECD": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1ECF": {
+    "angle": 3.18,
+    "inflections": 1,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+1ED1": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 3
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1ED3": {
+    "angle": 14.036,
+    "inflections": 0,
+    "joins": {
+      "kink": 4
+    },
+    "turns": 2
+  },
+  "SemiBold/U+1ED5": {
+    "angle": 3.18,
+    "inflections": 1,
+    "joins": {
+      "kink": 2,
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+1ED7": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 3,
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1ED9": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {
+      "kink": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+1F11D": {
+    "angle": 12.1,
+    "inflections": 2,
+    "joins": {
+      "jump": 1
+    },
+    "turns": 3
+  },
+  "SemiBold/U+1F13D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1F15D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+1F17D": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2047": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 4
+    },
+    "turns": 2
+  },
+  "SemiBold/U+2048": {
+    "angle": 1.0,
+    "inflections": 2,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2049": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2070": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2074": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+2075": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+2076": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2077": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+2078": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2079": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2080": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2081": {
+    "angle": 2.5,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+2082": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+2083": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2084": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+2085": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+2086": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2087": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+2088": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+2089": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+2116": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+212B": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+24C3": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FB00": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FB01": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FB02": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+FB03": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FB04": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+FE16": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FE56": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FF11": {
+    "angle": 2.9,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+FF12": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 0
+  },
+  "SemiBold/U+FF13": {
+    "angle": 3.2,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FF14": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+FF15": {
+    "angle": 1.7,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 2
+  },
+  "SemiBold/U+FF16": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FF17": {
+    "angle": 2.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 3
+  },
+  "SemiBold/U+FF18": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF19": {
+    "angle": 0.8,
+    "inflections": 0,
+    "joins": {
+      "reverse": 1
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FF1F": {
+    "angle": 1.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 1
+  },
+  "SemiBold/U+FF21": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {
+      "reverse": 2
+    },
+    "turns": 0
+  },
+  "SemiBold/U+FF27": {
+    "angle": 0.7,
+    "inflections": 0,
+    "joins": {},
+    "turns": 6
+  },
+  "SemiBold/U+FF2B": {
+    "angle": 0.1,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+FF2D": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF2E": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF32": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF46": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF48": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF4C": {
+    "angle": 0.6,
+    "inflections": 0,
+    "joins": {},
+    "turns": 1
+  },
+  "SemiBold/U+FF4F": {
+    "angle": 0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  },
+  "SemiBold/U+FF52": {
+    "angle": 1.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+FF54": {
+    "angle": 0.2,
+    "inflections": 0,
+    "joins": {},
+    "turns": 2
+  },
+  "SemiBold/U+FF5A": {
+    "angle": 0.0,
+    "inflections": 0,
+    "joins": {},
+    "turns": 0
+  }
+}

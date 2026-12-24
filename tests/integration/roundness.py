@@ -76,3 +76,11 @@ def run(style, inner):
 if __name__=='__main__':
     run('SemiBold',292)
     run('Bold',266)
+    for style in ('Regular','Italic','Monospace'):
+        font = hb.Font(hb.Face(Path('build/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
+        for c in 'oòóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộｏ':
+            v,x = outline(font,c)
+            ends=[i for i,(op,_) in enumerate(v) if op=='closePath']
+            assert len(ends)>=2
+            check_circle(v[:ends[1]+1],x,338)
+        print(style, 'circular o and 27 derivatives verified')

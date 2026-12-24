@@ -1,0 +1,658 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="modifiers1368"/>
+    <GlyphID id="2" name="modifiers1419"/>
+    <GlyphID id="3" name="modifiers1420"/>
+    <GlyphID id="4" name="modifiers8305"/>
+    <GlyphID id="5" name="modifiers8314"/>
+    <GlyphID id="6" name="modifiers8315"/>
+    <GlyphID id="7" name="modifiers8316"/>
+    <GlyphID id="8" name="modifiers8317"/>
+    <GlyphID id="9" name="modifiers8318"/>
+    <GlyphID id="10" name="modifiers8330"/>
+    <GlyphID id="11" name="modifiers8331"/>
+    <GlyphID id="12" name="modifiers8332"/>
+    <GlyphID id="13" name="modifiers8333"/>
+    <GlyphID id="14" name="modifiers8334"/>
+    <GlyphID id="15" name="modifiers8341"/>
+    <GlyphID id="16" name="modifiers8342"/>
+    <GlyphID id="17" name="modifiers8343"/>
+    <GlyphID id="18" name="modifiers8344"/>
+    <GlyphID id="19" name="modifiers8345"/>
+    <GlyphID id="20" name="modifiers8346"/>
+    <GlyphID id="21" name="modifiers8347"/>
+    <GlyphID id="22" name="modifiers8348"/>
+    <GlyphID id="23" name="modifiers8349"/>
+    <GlyphID id="24" name="modifiers8350"/>
+    <GlyphID id="25" name="modifiers8351"/>
+    <GlyphID id="26" name="modifiers11388"/>
+    <GlyphID id="27" name="modifiers11389"/>
+    <GlyphID id="28" name="modifiers42652"/>
+    <GlyphID id="29" name="modifiers42653"/>
+    <GlyphID id="30" name="modifiers42993"/>
+    <GlyphID id="31" name="modifiers42994"/>
+    <GlyphID id="32" name="modifiers42995"/>
+    <GlyphID id="33" name="modifiers42996"/>
+    <GlyphID id="34" name="modifiers43000"/>
+    <GlyphID id="35" name="modifiers43001"/>
+    <GlyphID id="36" name="modifiers43870"/>
+    <GlyphID id="37" name="modifiers43881"/>
+    <GlyphID id="38" name="modifiers67457"/>
+    <GlyphID id="39" name="modifiers67458"/>
+    <GlyphID id="40" name="modifiers67459"/>
+    <GlyphID id="41" name="modifiers67460"/>
+    <GlyphID id="42" name="modifiers67461"/>
+    <GlyphID id="43" name="modifiers67463"/>
+    <GlyphID id="44" name="modifiers67465"/>
+    <GlyphID id="45" name="modifiers67466"/>
+    <GlyphID id="46" name="modifiers67467"/>
+    <GlyphID id="47" name="modifiers67468"/>
+    <GlyphID id="48" name="modifiers67469"/>
+    <GlyphID id="49" name="modifiers67470"/>
+    <GlyphID id="50" name="modifiers67471"/>
+    <GlyphID id="51" name="modifiers67472"/>
+    <GlyphID id="52" name="modifiers67473"/>
+    <GlyphID id="53" name="modifiers67474"/>
+    <GlyphID id="54" name="modifiers67475"/>
+    <GlyphID id="55" name="modifiers67476"/>
+    <GlyphID id="56" name="modifiers67477"/>
+    <GlyphID id="57" name="modifiers67478"/>
+    <GlyphID id="58" name="modifiers67479"/>
+    <GlyphID id="59" name="modifiers67480"/>
+    <GlyphID id="60" name="modifiers67481"/>
+    <GlyphID id="61" name="modifiers67482"/>
+    <GlyphID id="62" name="modifiers67483"/>
+    <GlyphID id="63" name="modifiers67486"/>
+    <GlyphID id="64" name="modifiers67488"/>
+    <GlyphID id="65" name="modifiers67490"/>
+    <GlyphID id="66" name="modifiers67491"/>
+    <GlyphID id="67" name="modifiers67492"/>
+    <GlyphID id="68" name="modifiers67493"/>
+    <GlyphID id="69" name="modifiers67494"/>
+    <GlyphID id="70" name="modifiers67496"/>
+    <GlyphID id="71" name="modifiers67497"/>
+    <GlyphID id="72" name="modifiers67498"/>
+    <GlyphID id="73" name="modifiers67499"/>
+    <GlyphID id="74" name="modifiers67500"/>
+    <GlyphID id="75" name="modifiers67502"/>
+    <GlyphID id="76" name="modifiers67503"/>
+    <GlyphID id="77" name="modifiers67504"/>
+    <GlyphID id="78" name="modifiers67506"/>
+    <GlyphID id="79" name="modifiers67507"/>
+    <GlyphID id="80" name="modifiers67508"/>
+    <GlyphID id="81" name="modifiers67509"/>
+    <GlyphID id="82" name="modifiers67510"/>
+    <GlyphID id="83" name="modifiers67511"/>
+    <GlyphID id="84" name="modifiers67512"/>
+    <GlyphID id="85" name="modifiers67515"/>
+    <GlyphID id="86" name="modifiers67516"/>
+    <GlyphID id="87" name="modifiers67517"/>
+    <GlyphID id="88" name="modifiers67518"/>
+    <GlyphID id="89" name="modifiers122832"/>
+    <GlyphID id="90" name="modifiers122833"/>
+    <GlyphID id="91" name="modifiers122834"/>
+    <GlyphID id="92" name="modifiers122835"/>
+    <GlyphID id="93" name="modifiers122836"/>
+    <GlyphID id="94" name="modifiers122837"/>
+    <GlyphID id="95" name="modifiers122838"/>
+    <GlyphID id="96" name="modifiers122841"/>
+    <GlyphID id="97" name="modifiers122842"/>
+    <GlyphID id="98" name="modifiers122844"/>
+    <GlyphID id="99" name="modifiers122845"/>
+    <GlyphID id="100" name="modifiers122846"/>
+    <GlyphID id="101" name="modifiers122847"/>
+    <GlyphID id="102" name="modifiers122850"/>
+    <GlyphID id="103" name="modifiers122851"/>
+    <GlyphID id="104" name="modifiers122854"/>
+    <GlyphID id="105" name="modifiers122855"/>
+    <GlyphID id="106" name="modifiers122856"/>
+    <GlyphID id="107" name="modifiers122857"/>
+    <GlyphID id="108" name="modifiers122858"/>
+    <GlyphID id="109" name="modifiers122859"/>
+    <GlyphID id="110" name="modifiers122860"/>
+    <GlyphID id="111" name="modifiers122861"/>
+    <GlyphID id="112" name="modifiers122862"/>
+    <GlyphID id="113" name="modifiers122863"/>
+    <GlyphID id="114" name="modifiers122864"/>
+    <GlyphID id="115" name="modifiers122865"/>
+    <GlyphID id="116" name="modifiers122866"/>
+    <GlyphID id="117" name="modifiers122867"/>
+    <GlyphID id="118" name="modifiers122868"/>
+    <GlyphID id="119" name="modifiers122869"/>
+    <GlyphID id="120" name="modifiers122871"/>
+    <GlyphID id="121" name="modifiers122872"/>
+    <GlyphID id="122" name="modifiers122873"/>
+    <GlyphID id="123" name="modifiers122874"/>
+    <GlyphID id="124" name="modifiers122875"/>
+    <GlyphID id="125" name="modifiers122876"/>
+    <GlyphID id="126" name="modifiers122877"/>
+    <GlyphID id="127" name="modifiers122878"/>
+    <GlyphID id="128" name="modifiers122928"/>
+    <GlyphID id="129" name="modifiers122929"/>
+    <GlyphID id="130" name="modifiers122930"/>
+    <GlyphID id="131" name="modifiers122931"/>
+    <GlyphID id="132" name="modifiers122932"/>
+    <GlyphID id="133" name="modifiers122933"/>
+    <GlyphID id="134" name="modifiers122934"/>
+    <GlyphID id="135" name="modifiers122935"/>
+    <GlyphID id="136" name="modifiers122936"/>
+    <GlyphID id="137" name="modifiers122937"/>
+    <GlyphID id="138" name="modifiers122938"/>
+    <GlyphID id="139" name="modifiers122939"/>
+    <GlyphID id="140" name="modifiers122940"/>
+    <GlyphID id="141" name="modifiers122941"/>
+    <GlyphID id="142" name="modifiers122942"/>
+    <GlyphID id="143" name="modifiers122943"/>
+    <GlyphID id="144" name="modifiers122944"/>
+    <GlyphID id="145" name="modifiers122945"/>
+    <GlyphID id="146" name="modifiers122946"/>
+    <GlyphID id="147" name="modifiers122947"/>
+    <GlyphID id="148" name="modifiers122948"/>
+    <GlyphID id="149" name="modifiers122949"/>
+    <GlyphID id="150" name="modifiers122950"/>
+    <GlyphID id="151" name="modifiers122951"/>
+    <GlyphID id="152" name="modifiers122952"/>
+    <GlyphID id="153" name="modifiers122953"/>
+    <GlyphID id="154" name="modifiers122955"/>
+    <GlyphID id="155" name="modifiers122956"/>
+    <GlyphID id="156" name="modifiers122957"/>
+    <GlyphID id="157" name="modifiers122958"/>
+    <GlyphID id="158" name="modifiers122959"/>
+    <GlyphID id="159" name="modifiers122960"/>
+    <GlyphID id="160" name="modifiers122961"/>
+    <GlyphID id="161" name="modifiers122962"/>
+    <GlyphID id="162" name="modifiers122963"/>
+    <GlyphID id="163" name="modifiers122964"/>
+    <GlyphID id="164" name="modifiers122965"/>
+    <GlyphID id="165" name="modifiers122966"/>
+    <GlyphID id="166" name="modifiers122967"/>
+    <GlyphID id="167" name="modifiers122968"/>
+    <GlyphID id="168" name="modifiers122969"/>
+    <GlyphID id="169" name="modifiers122970"/>
+    <GlyphID id="170" name="modifiers122971"/>
+    <GlyphID id="171" name="modifiers122972"/>
+    <GlyphID id="172" name="modifiers122973"/>
+    <GlyphID id="173" name="modifiers122974"/>
+    <GlyphID id="174" name="modifiers122975"/>
+    <GlyphID id="175" name="modifiers122976"/>
+    <GlyphID id="176" name="modifiers122977"/>
+    <GlyphID id="177" name="modifiers122978"/>
+    <GlyphID id="178" name="modifiers122979"/>
+    <GlyphID id="179" name="modifiers122980"/>
+    <GlyphID id="180" name="modifiers122981"/>
+    <GlyphID id="181" name="modifiers122982"/>
+    <GlyphID id="182" name="modifiers122983"/>
+    <GlyphID id="183" name="modifiers122984"/>
+    <GlyphID id="184" name="modifiers122985"/>
+    <GlyphID id="185" name="modifiers122986"/>
+    <GlyphID id="186" name="modifiers122987"/>
+    <GlyphID id="187" name="modifiers122989"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="388" language="0" nGroups="31">
+      <map code="0x558" name="modifiers1368"/><!-- ???? -->
+      <map code="0x58b" name="modifiers1419"/><!-- ???? -->
+      <map code="0x58c" name="modifiers1420"/><!-- ???? -->
+      <map code="0x2071" name="modifiers8305"/><!-- SUPERSCRIPT LATIN SMALL LETTER I -->
+      <map code="0x207a" name="modifiers8314"/><!-- SUPERSCRIPT PLUS SIGN -->
+      <map code="0x207b" name="modifiers8315"/><!-- SUPERSCRIPT MINUS -->
+      <map code="0x207c" name="modifiers8316"/><!-- SUPERSCRIPT EQUALS SIGN -->
+      <map code="0x207d" name="modifiers8317"/><!-- SUPERSCRIPT LEFT PARENTHESIS -->
+      <map code="0x207e" name="modifiers8318"/><!-- SUPERSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x208a" name="modifiers8330"/><!-- SUBSCRIPT PLUS SIGN -->
+      <map code="0x208b" name="modifiers8331"/><!-- SUBSCRIPT MINUS -->
+      <map code="0x208c" name="modifiers8332"/><!-- SUBSCRIPT EQUALS SIGN -->
+      <map code="0x208d" name="modifiers8333"/><!-- SUBSCRIPT LEFT PARENTHESIS -->
+      <map code="0x208e" name="modifiers8334"/><!-- SUBSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x2095" name="modifiers8341"/><!-- LATIN SUBSCRIPT SMALL LETTER H -->
+      <map code="0x2096" name="modifiers8342"/><!-- LATIN SUBSCRIPT SMALL LETTER K -->
+      <map code="0x2097" name="modifiers8343"/><!-- LATIN SUBSCRIPT SMALL LETTER L -->
+      <map code="0x2098" name="modifiers8344"/><!-- LATIN SUBSCRIPT SMALL LETTER M -->
+      <map code="0x2099" name="modifiers8345"/><!-- LATIN SUBSCRIPT SMALL LETTER N -->
+      <map code="0x209a" name="modifiers8346"/><!-- LATIN SUBSCRIPT SMALL LETTER P -->
+      <map code="0x209b" name="modifiers8347"/><!-- LATIN SUBSCRIPT SMALL LETTER S -->
+      <map code="0x209c" name="modifiers8348"/><!-- LATIN SUBSCRIPT SMALL LETTER T -->
+      <map code="0x209d" name="modifiers8349"/><!-- ???? -->
+      <map code="0x209e" name="modifiers8350"/><!-- ???? -->
+      <map code="0x209f" name="modifiers8351"/><!-- ???? -->
+      <map code="0x2c7c" name="modifiers11388"/><!-- LATIN SUBSCRIPT SMALL LETTER J -->
+      <map code="0x2c7d" name="modifiers11389"/><!-- MODIFIER LETTER CAPITAL V -->
+      <map code="0xa69c" name="modifiers42652"/><!-- MODIFIER LETTER CYRILLIC HARD SIGN -->
+      <map code="0xa69d" name="modifiers42653"/><!-- MODIFIER LETTER CYRILLIC SOFT SIGN -->
+      <map code="0xa7f1" name="modifiers42993"/><!-- ???? -->
+      <map code="0xa7f2" name="modifiers42994"/><!-- ???? -->
+      <map code="0xa7f3" name="modifiers42995"/><!-- ???? -->
+      <map code="0xa7f4" name="modifiers42996"/><!-- ???? -->
+      <map code="0xa7f8" name="modifiers43000"/><!-- MODIFIER LETTER CAPITAL H WITH STROKE -->
+      <map code="0xa7f9" name="modifiers43001"/><!-- MODIFIER LETTER SMALL LIGATURE OE -->
+      <map code="0xab5e" name="modifiers43870"/><!-- MODIFIER LETTER SMALL L WITH MIDDLE TILDE -->
+      <map code="0xab69" name="modifiers43881"/><!-- MODIFIER LETTER SMALL TURNED W -->
+      <map code="0x10781" name="modifiers67457"/><!-- ???? -->
+      <map code="0x10782" name="modifiers67458"/><!-- ???? -->
+      <map code="0x10783" name="modifiers67459"/><!-- ???? -->
+      <map code="0x10784" name="modifiers67460"/><!-- ???? -->
+      <map code="0x10785" name="modifiers67461"/><!-- ???? -->
+      <map code="0x10787" name="modifiers67463"/><!-- ???? -->
+      <map code="0x10789" name="modifiers67465"/><!-- ???? -->
+      <map code="0x1078a" name="modifiers67466"/><!-- ???? -->
+      <map code="0x1078b" name="modifiers67467"/><!-- ???? -->
+      <map code="0x1078c" name="modifiers67468"/><!-- ???? -->
+      <map code="0x1078d" name="modifiers67469"/><!-- ???? -->
+      <map code="0x1078e" name="modifiers67470"/><!-- ???? -->
+      <map code="0x1078f" name="modifiers67471"/><!-- ???? -->
+      <map code="0x10790" name="modifiers67472"/><!-- ???? -->
+      <map code="0x10791" name="modifiers67473"/><!-- ???? -->
+      <map code="0x10792" name="modifiers67474"/><!-- ???? -->
+      <map code="0x10793" name="modifiers67475"/><!-- ???? -->
+      <map code="0x10794" name="modifiers67476"/><!-- ???? -->
+      <map code="0x10795" name="modifiers67477"/><!-- ???? -->
+      <map code="0x10796" name="modifiers67478"/><!-- ???? -->
+      <map code="0x10797" name="modifiers67479"/><!-- ???? -->
+      <map code="0x10798" name="modifiers67480"/><!-- ???? -->
+      <map code="0x10799" name="modifiers67481"/><!-- ???? -->
+      <map code="0x1079a" name="modifiers67482"/><!-- ???? -->
+      <map code="0x1079b" name="modifiers67483"/><!-- ???? -->
+      <map code="0x1079e" name="modifiers67486"/><!-- ???? -->
+      <map code="0x107a0" name="modifiers67488"/><!-- ???? -->
+      <map code="0x107a2" name="modifiers67490"/><!-- ???? -->
+      <map code="0x107a3" name="modifiers67491"/><!-- ???? -->
+      <map code="0x107a4" name="modifiers67492"/><!-- ???? -->
+      <map code="0x107a5" name="modifiers67493"/><!-- ???? -->
+      <map code="0x107a6" name="modifiers67494"/><!-- ???? -->
+      <map code="0x107a8" name="modifiers67496"/><!-- ???? -->
+      <map code="0x107a9" name="modifiers67497"/><!-- ???? -->
+      <map code="0x107aa" name="modifiers67498"/><!-- ???? -->
+      <map code="0x107ab" name="modifiers67499"/><!-- ???? -->
+      <map code="0x107ac" name="modifiers67500"/><!-- ???? -->
+      <map code="0x107ae" name="modifiers67502"/><!-- ???? -->
+      <map code="0x107af" name="modifiers67503"/><!-- ???? -->
+      <map code="0x107b0" name="modifiers67504"/><!-- ???? -->
+      <map code="0x107b2" name="modifiers67506"/><!-- ???? -->
+      <map code="0x107b3" name="modifiers67507"/><!-- ???? -->
+      <map code="0x107b4" name="modifiers67508"/><!-- ???? -->
+      <map code="0x107b5" name="modifiers67509"/><!-- ???? -->
+      <map code="0x107b6" name="modifiers67510"/><!-- ???? -->
+      <map code="0x107b7" name="modifiers67511"/><!-- ???? -->
+      <map code="0x107b8" name="modifiers67512"/><!-- ???? -->
+      <map code="0x107bb" name="modifiers67515"/><!-- ???? -->
+      <map code="0x107bc" name="modifiers67516"/><!-- ???? -->
+      <map code="0x107bd" name="modifiers67517"/><!-- ???? -->
+      <map code="0x107be" name="modifiers67518"/><!-- ???? -->
+      <map code="0x1dfd0" name="modifiers122832"/><!-- ???? -->
+      <map code="0x1dfd1" name="modifiers122833"/><!-- ???? -->
+      <map code="0x1dfd2" name="modifiers122834"/><!-- ???? -->
+      <map code="0x1dfd3" name="modifiers122835"/><!-- ???? -->
+      <map code="0x1dfd4" name="modifiers122836"/><!-- ???? -->
+      <map code="0x1dfd5" name="modifiers122837"/><!-- ???? -->
+      <map code="0x1dfd6" name="modifiers122838"/><!-- ???? -->
+      <map code="0x1dfd9" name="modifiers122841"/><!-- ???? -->
+      <map code="0x1dfda" name="modifiers122842"/><!-- ???? -->
+      <map code="0x1dfdc" name="modifiers122844"/><!-- ???? -->
+      <map code="0x1dfdd" name="modifiers122845"/><!-- ???? -->
+      <map code="0x1dfde" name="modifiers122846"/><!-- ???? -->
+      <map code="0x1dfdf" name="modifiers122847"/><!-- ???? -->
+      <map code="0x1dfe2" name="modifiers122850"/><!-- ???? -->
+      <map code="0x1dfe3" name="modifiers122851"/><!-- ???? -->
+      <map code="0x1dfe6" name="modifiers122854"/><!-- ???? -->
+      <map code="0x1dfe7" name="modifiers122855"/><!-- ???? -->
+      <map code="0x1dfe8" name="modifiers122856"/><!-- ???? -->
+      <map code="0x1dfe9" name="modifiers122857"/><!-- ???? -->
+      <map code="0x1dfea" name="modifiers122858"/><!-- ???? -->
+      <map code="0x1dfeb" name="modifiers122859"/><!-- ???? -->
+      <map code="0x1dfec" name="modifiers122860"/><!-- ???? -->
+      <map code="0x1dfed" name="modifiers122861"/><!-- ???? -->
+      <map code="0x1dfee" name="modifiers122862"/><!-- ???? -->
+      <map code="0x1dfef" name="modifiers122863"/><!-- ???? -->
+      <map code="0x1dff0" name="modifiers122864"/><!-- ???? -->
+      <map code="0x1dff1" name="modifiers122865"/><!-- ???? -->
+      <map code="0x1dff2" name="modifiers122866"/><!-- ???? -->
+      <map code="0x1dff3" name="modifiers122867"/><!-- ???? -->
+      <map code="0x1dff4" name="modifiers122868"/><!-- ???? -->
+      <map code="0x1dff5" name="modifiers122869"/><!-- ???? -->
+      <map code="0x1dff7" name="modifiers122871"/><!-- ???? -->
+      <map code="0x1dff8" name="modifiers122872"/><!-- ???? -->
+      <map code="0x1dff9" name="modifiers122873"/><!-- ???? -->
+      <map code="0x1dffa" name="modifiers122874"/><!-- ???? -->
+      <map code="0x1dffb" name="modifiers122875"/><!-- ???? -->
+      <map code="0x1dffc" name="modifiers122876"/><!-- ???? -->
+      <map code="0x1dffd" name="modifiers122877"/><!-- ???? -->
+      <map code="0x1dffe" name="modifiers122878"/><!-- ???? -->
+      <map code="0x1e030" name="modifiers122928"/><!-- ???? -->
+      <map code="0x1e031" name="modifiers122929"/><!-- ???? -->
+      <map code="0x1e032" name="modifiers122930"/><!-- ???? -->
+      <map code="0x1e033" name="modifiers122931"/><!-- ???? -->
+      <map code="0x1e034" name="modifiers122932"/><!-- ???? -->
+      <map code="0x1e035" name="modifiers122933"/><!-- ???? -->
+      <map code="0x1e036" name="modifiers122934"/><!-- ???? -->
+      <map code="0x1e037" name="modifiers122935"/><!-- ???? -->
+      <map code="0x1e038" name="modifiers122936"/><!-- ???? -->
+      <map code="0x1e039" name="modifiers122937"/><!-- ???? -->
+      <map code="0x1e03a" name="modifiers122938"/><!-- ???? -->
+      <map code="0x1e03b" name="modifiers122939"/><!-- ???? -->
+      <map code="0x1e03c" name="modifiers122940"/><!-- ???? -->
+      <map code="0x1e03d" name="modifiers122941"/><!-- ???? -->
+      <map code="0x1e03e" name="modifiers122942"/><!-- ???? -->
+      <map code="0x1e03f" name="modifiers122943"/><!-- ???? -->
+      <map code="0x1e040" name="modifiers122944"/><!-- ???? -->
+      <map code="0x1e041" name="modifiers122945"/><!-- ???? -->
+      <map code="0x1e042" name="modifiers122946"/><!-- ???? -->
+      <map code="0x1e043" name="modifiers122947"/><!-- ???? -->
+      <map code="0x1e044" name="modifiers122948"/><!-- ???? -->
+      <map code="0x1e045" name="modifiers122949"/><!-- ???? -->
+      <map code="0x1e046" name="modifiers122950"/><!-- ???? -->
+      <map code="0x1e047" name="modifiers122951"/><!-- ???? -->
+      <map code="0x1e048" name="modifiers122952"/><!-- ???? -->
+      <map code="0x1e049" name="modifiers122953"/><!-- ???? -->
+      <map code="0x1e04b" name="modifiers122955"/><!-- ???? -->
+      <map code="0x1e04c" name="modifiers122956"/><!-- ???? -->
+      <map code="0x1e04d" name="modifiers122957"/><!-- ???? -->
+      <map code="0x1e04e" name="modifiers122958"/><!-- ???? -->
+      <map code="0x1e04f" name="modifiers122959"/><!-- ???? -->
+      <map code="0x1e050" name="modifiers122960"/><!-- ???? -->
+      <map code="0x1e051" name="modifiers122961"/><!-- ???? -->
+      <map code="0x1e052" name="modifiers122962"/><!-- ???? -->
+      <map code="0x1e053" name="modifiers122963"/><!-- ???? -->
+      <map code="0x1e054" name="modifiers122964"/><!-- ???? -->
+      <map code="0x1e055" name="modifiers122965"/><!-- ???? -->
+      <map code="0x1e056" name="modifiers122966"/><!-- ???? -->
+      <map code="0x1e057" name="modifiers122967"/><!-- ???? -->
+      <map code="0x1e058" name="modifiers122968"/><!-- ???? -->
+      <map code="0x1e059" name="modifiers122969"/><!-- ???? -->
+      <map code="0x1e05a" name="modifiers122970"/><!-- ???? -->
+      <map code="0x1e05b" name="modifiers122971"/><!-- ???? -->
+      <map code="0x1e05c" name="modifiers122972"/><!-- ???? -->
+      <map code="0x1e05d" name="modifiers122973"/><!-- ???? -->
+      <map code="0x1e05e" name="modifiers122974"/><!-- ???? -->
+      <map code="0x1e05f" name="modifiers122975"/><!-- ???? -->
+      <map code="0x1e060" name="modifiers122976"/><!-- ???? -->
+      <map code="0x1e061" name="modifiers122977"/><!-- ???? -->
+      <map code="0x1e062" name="modifiers122978"/><!-- ???? -->
+      <map code="0x1e063" name="modifiers122979"/><!-- ???? -->
+      <map code="0x1e064" name="modifiers122980"/><!-- ???? -->
+      <map code="0x1e065" name="modifiers122981"/><!-- ???? -->
+      <map code="0x1e066" name="modifiers122982"/><!-- ???? -->
+      <map code="0x1e067" name="modifiers122983"/><!-- ???? -->
+      <map code="0x1e068" name="modifiers122984"/><!-- ???? -->
+      <map code="0x1e069" name="modifiers122985"/><!-- ???? -->
+      <map code="0x1e06a" name="modifiers122986"/><!-- ???? -->
+      <map code="0x1e06b" name="modifiers122987"/><!-- ???? -->
+      <map code="0x1e06d" name="modifiers122989"/><!-- ???? -->
+    </cmap_format_12>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x558" name="modifiers1368"/><!-- ???? -->
+      <map code="0x58b" name="modifiers1419"/><!-- ???? -->
+      <map code="0x58c" name="modifiers1420"/><!-- ???? -->
+      <map code="0x2071" name="modifiers8305"/><!-- SUPERSCRIPT LATIN SMALL LETTER I -->
+      <map code="0x207a" name="modifiers8314"/><!-- SUPERSCRIPT PLUS SIGN -->
+      <map code="0x207b" name="modifiers8315"/><!-- SUPERSCRIPT MINUS -->
+      <map code="0x207c" name="modifiers8316"/><!-- SUPERSCRIPT EQUALS SIGN -->
+      <map code="0x207d" name="modifiers8317"/><!-- SUPERSCRIPT LEFT PARENTHESIS -->
+      <map code="0x207e" name="modifiers8318"/><!-- SUPERSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x208a" name="modifiers8330"/><!-- SUBSCRIPT PLUS SIGN -->
+      <map code="0x208b" name="modifiers8331"/><!-- SUBSCRIPT MINUS -->
+      <map code="0x208c" name="modifiers8332"/><!-- SUBSCRIPT EQUALS SIGN -->
+      <map code="0x208d" name="modifiers8333"/><!-- SUBSCRIPT LEFT PARENTHESIS -->
+      <map code="0x208e" name="modifiers8334"/><!-- SUBSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x2095" name="modifiers8341"/><!-- LATIN SUBSCRIPT SMALL LETTER H -->
+      <map code="0x2096" name="modifiers8342"/><!-- LATIN SUBSCRIPT SMALL LETTER K -->
+      <map code="0x2097" name="modifiers8343"/><!-- LATIN SUBSCRIPT SMALL LETTER L -->
+      <map code="0x2098" name="modifiers8344"/><!-- LATIN SUBSCRIPT SMALL LETTER M -->
+      <map code="0x2099" name="modifiers8345"/><!-- LATIN SUBSCRIPT SMALL LETTER N -->
+      <map code="0x209a" name="modifiers8346"/><!-- LATIN SUBSCRIPT SMALL LETTER P -->
+      <map code="0x209b" name="modifiers8347"/><!-- LATIN SUBSCRIPT SMALL LETTER S -->
+      <map code="0x209c" name="modifiers8348"/><!-- LATIN SUBSCRIPT SMALL LETTER T -->
+      <map code="0x209d" name="modifiers8349"/><!-- ???? -->
+      <map code="0x209e" name="modifiers8350"/><!-- ???? -->
+      <map code="0x209f" name="modifiers8351"/><!-- ???? -->
+      <map code="0x2c7c" name="modifiers11388"/><!-- LATIN SUBSCRIPT SMALL LETTER J -->
+      <map code="0x2c7d" name="modifiers11389"/><!-- MODIFIER LETTER CAPITAL V -->
+      <map code="0xa69c" name="modifiers42652"/><!-- MODIFIER LETTER CYRILLIC HARD SIGN -->
+      <map code="0xa69d" name="modifiers42653"/><!-- MODIFIER LETTER CYRILLIC SOFT SIGN -->
+      <map code="0xa7f1" name="modifiers42993"/><!-- ???? -->
+      <map code="0xa7f2" name="modifiers42994"/><!-- ???? -->
+      <map code="0xa7f3" name="modifiers42995"/><!-- ???? -->
+      <map code="0xa7f4" name="modifiers42996"/><!-- ???? -->
+      <map code="0xa7f8" name="modifiers43000"/><!-- MODIFIER LETTER CAPITAL H WITH STROKE -->
+      <map code="0xa7f9" name="modifiers43001"/><!-- MODIFIER LETTER SMALL LIGATURE OE -->
+      <map code="0xab5e" name="modifiers43870"/><!-- MODIFIER LETTER SMALL L WITH MIDDLE TILDE -->
+      <map code="0xab69" name="modifiers43881"/><!-- MODIFIER LETTER SMALL TURNED W -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x558" name="modifiers1368"/><!-- ???? -->
+      <map code="0x58b" name="modifiers1419"/><!-- ???? -->
+      <map code="0x58c" name="modifiers1420"/><!-- ???? -->
+      <map code="0x2071" name="modifiers8305"/><!-- SUPERSCRIPT LATIN SMALL LETTER I -->
+      <map code="0x207a" name="modifiers8314"/><!-- SUPERSCRIPT PLUS SIGN -->
+      <map code="0x207b" name="modifiers8315"/><!-- SUPERSCRIPT MINUS -->
+      <map code="0x207c" name="modifiers8316"/><!-- SUPERSCRIPT EQUALS SIGN -->
+      <map code="0x207d" name="modifiers8317"/><!-- SUPERSCRIPT LEFT PARENTHESIS -->
+      <map code="0x207e" name="modifiers8318"/><!-- SUPERSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x208a" name="modifiers8330"/><!-- SUBSCRIPT PLUS SIGN -->
+      <map code="0x208b" name="modifiers8331"/><!-- SUBSCRIPT MINUS -->
+      <map code="0x208c" name="modifiers8332"/><!-- SUBSCRIPT EQUALS SIGN -->
+      <map code="0x208d" name="modifiers8333"/><!-- SUBSCRIPT LEFT PARENTHESIS -->
+      <map code="0x208e" name="modifiers8334"/><!-- SUBSCRIPT RIGHT PARENTHESIS -->
+      <map code="0x2095" name="modifiers8341"/><!-- LATIN SUBSCRIPT SMALL LETTER H -->
+      <map code="0x2096" name="modifiers8342"/><!-- LATIN SUBSCRIPT SMALL LETTER K -->
+      <map code="0x2097" name="modifiers8343"/><!-- LATIN SUBSCRIPT SMALL LETTER L -->
+      <map code="0x2098" name="modifiers8344"/><!-- LATIN SUBSCRIPT SMALL LETTER M -->
+      <map code="0x2099" name="modifiers8345"/><!-- LATIN SUBSCRIPT SMALL LETTER N -->
+      <map code="0x209a" name="modifiers8346"/><!-- LATIN SUBSCRIPT SMALL LETTER P -->
+      <map code="0x209b" name="modifiers8347"/><!-- LATIN SUBSCRIPT SMALL LETTER S -->
+      <map code="0x209c" name="modifiers8348"/><!-- LATIN SUBSCRIPT SMALL LETTER T -->
+      <map code="0x209d" name="modifiers8349"/><!-- ???? -->
+      <map code="0x209e" name="modifiers8350"/><!-- ???? -->
+      <map code="0x209f" name="modifiers8351"/><!-- ???? -->
+      <map code="0x2c7c" name="modifiers11388"/><!-- LATIN SUBSCRIPT SMALL LETTER J -->
+      <map code="0x2c7d" name="modifiers11389"/><!-- MODIFIER LETTER CAPITAL V -->
+      <map code="0xa69c" name="modifiers42652"/><!-- MODIFIER LETTER CYRILLIC HARD SIGN -->
+      <map code="0xa69d" name="modifiers42653"/><!-- MODIFIER LETTER CYRILLIC SOFT SIGN -->
+      <map code="0xa7f1" name="modifiers42993"/><!-- ???? -->
+      <map code="0xa7f2" name="modifiers42994"/><!-- ???? -->
+      <map code="0xa7f3" name="modifiers42995"/><!-- ???? -->
+      <map code="0xa7f4" name="modifiers42996"/><!-- ???? -->
+      <map code="0xa7f8" name="modifiers43000"/><!-- MODIFIER LETTER CAPITAL H WITH STROKE -->
+      <map code="0xa7f9" name="modifiers43001"/><!-- MODIFIER LETTER SMALL LIGATURE OE -->
+      <map code="0xab5e" name="modifiers43870"/><!-- MODIFIER LETTER SMALL L WITH MIDDLE TILDE -->
+      <map code="0xab69" name="modifiers43881"/><!-- MODIFIER LETTER SMALL TURNED W -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="modifiers11388" width="391" lsb="59"/>
+    <mtx name="modifiers11389" width="855" lsb="59"/>
+    <mtx name="modifiers122832" width="675" lsb="30"/>
+    <mtx name="modifiers122833" width="607" lsb="83"/>
+    <mtx name="modifiers122834" width="756" lsb="59"/>
+    <mtx name="modifiers122835" width="756" lsb="59"/>
+    <mtx name="modifiers122836" width="805" lsb="59"/>
+    <mtx name="modifiers122837" width="475" lsb="45"/>
+    <mtx name="modifiers122838" width="474" lsb="59"/>
+    <mtx name="modifiers122841" width="491" lsb="59"/>
+    <mtx name="modifiers122842" width="769" lsb="30"/>
+    <mtx name="modifiers122844" width="782" lsb="46"/>
+    <mtx name="modifiers122845" width="500" lsb="61"/>
+    <mtx name="modifiers122846" width="1240" lsb="59"/>
+    <mtx name="modifiers122847" width="1240" lsb="59"/>
+    <mtx name="modifiers122850" width="541" lsb="30"/>
+    <mtx name="modifiers122851" width="443" lsb="30"/>
+    <mtx name="modifiers122854" width="708" lsb="30"/>
+    <mtx name="modifiers122855" width="593" lsb="47"/>
+    <mtx name="modifiers122856" width="721" lsb="88"/>
+    <mtx name="modifiers122857" width="673" lsb="30"/>
+    <mtx name="modifiers122858" width="563" lsb="87"/>
+    <mtx name="modifiers122859" width="419" lsb="61"/>
+    <mtx name="modifiers122860" width="425" lsb="30"/>
+    <mtx name="modifiers122861" width="759" lsb="39"/>
+    <mtx name="modifiers122862" width="861" lsb="31"/>
+    <mtx name="modifiers122863" width="811" lsb="59"/>
+    <mtx name="modifiers122864" width="529" lsb="59"/>
+    <mtx name="modifiers122865" width="782" lsb="59"/>
+    <mtx name="modifiers122866" width="556" lsb="59"/>
+    <mtx name="modifiers122867" width="930" lsb="70"/>
+    <mtx name="modifiers122868" width="946" lsb="55"/>
+    <mtx name="modifiers122869" width="744" lsb="58"/>
+    <mtx name="modifiers122871" width="748" lsb="74"/>
+    <mtx name="modifiers122872" width="580" lsb="58"/>
+    <mtx name="modifiers122873" width="569" lsb="47"/>
+    <mtx name="modifiers122874" width="756" lsb="59"/>
+    <mtx name="modifiers122875" width="606" lsb="59"/>
+    <mtx name="modifiers122876" width="657" lsb="59"/>
+    <mtx name="modifiers122877" width="773" lsb="30"/>
+    <mtx name="modifiers122878" width="556" lsb="59"/>
+    <mtx name="modifiers122928" width="661" lsb="71"/>
+    <mtx name="modifiers122929" width="693" lsb="49"/>
+    <mtx name="modifiers122930" width="670" lsb="68"/>
+    <mtx name="modifiers122931" width="535" lsb="51"/>
+    <mtx name="modifiers122932" width="726" lsb="22"/>
+    <mtx name="modifiers122933" width="661" lsb="47"/>
+    <mtx name="modifiers122934" width="967" lsb="22"/>
+    <mtx name="modifiers122935" width="610" lsb="39"/>
+    <mtx name="modifiers122936" width="714" lsb="86"/>
+    <mtx name="modifiers122937" width="650" lsb="61"/>
+    <mtx name="modifiers122938" width="703" lsb="56"/>
+    <mtx name="modifiers122939" width="807" lsb="83"/>
+    <mtx name="modifiers122940" width="693" lsb="49"/>
+    <mtx name="modifiers122941" width="714" lsb="92"/>
+    <mtx name="modifiers122942" width="725" lsb="75"/>
+    <mtx name="modifiers122943" width="577" lsb="38"/>
+    <mtx name="modifiers122944" width="589" lsb="16"/>
+    <mtx name="modifiers122945" width="640" lsb="27"/>
+    <mtx name="modifiers122946" width="978" lsb="52"/>
+    <mtx name="modifiers122947" width="656" lsb="49"/>
+    <mtx name="modifiers122948" width="733" lsb="60"/>
+    <mtx name="modifiers122949" width="676" lsb="80"/>
+    <mtx name="modifiers122950" width="979" lsb="84"/>
+    <mtx name="modifiers122951" width="900" lsb="89"/>
+    <mtx name="modifiers122952" width="600" lsb="35"/>
+    <mtx name="modifiers122953" width="949" lsb="70"/>
+    <mtx name="modifiers122955" width="662" lsb="47"/>
+    <mtx name="modifiers122956" width="302" lsb="85"/>
+    <mtx name="modifiers122957" width="307" lsb="11"/>
+    <mtx name="modifiers122958" width="693" lsb="49"/>
+    <mtx name="modifiers122959" width="638" lsb="33"/>
+    <mtx name="modifiers122960" width="302" lsb="91"/>
+    <mtx name="modifiers122961" width="661" lsb="71"/>
+    <mtx name="modifiers122962" width="693" lsb="49"/>
+    <mtx name="modifiers122963" width="670" lsb="68"/>
+    <mtx name="modifiers122964" width="535" lsb="51"/>
+    <mtx name="modifiers122965" width="726" lsb="22"/>
+    <mtx name="modifiers122966" width="661" lsb="47"/>
+    <mtx name="modifiers122967" width="967" lsb="22"/>
+    <mtx name="modifiers122968" width="610" lsb="39"/>
+    <mtx name="modifiers122969" width="714" lsb="86"/>
+    <mtx name="modifiers122970" width="650" lsb="61"/>
+    <mtx name="modifiers122971" width="703" lsb="56"/>
+    <mtx name="modifiers122972" width="693" lsb="49"/>
+    <mtx name="modifiers122973" width="714" lsb="92"/>
+    <mtx name="modifiers122974" width="577" lsb="38"/>
+    <mtx name="modifiers122975" width="640" lsb="27"/>
+    <mtx name="modifiers122976" width="978" lsb="52"/>
+    <mtx name="modifiers122977" width="656" lsb="49"/>
+    <mtx name="modifiers122978" width="733" lsb="60"/>
+    <mtx name="modifiers122979" width="676" lsb="80"/>
+    <mtx name="modifiers122980" width="979" lsb="84"/>
+    <mtx name="modifiers122981" width="751" lsb="17"/>
+    <mtx name="modifiers122982" width="900" lsb="89"/>
+    <mtx name="modifiers122983" width="535" lsb="52"/>
+    <mtx name="modifiers122984" width="302" lsb="85"/>
+    <mtx name="modifiers122985" width="598" lsb="52"/>
+    <mtx name="modifiers122986" width="714" lsb="92"/>
+    <mtx name="modifiers122987" width="572" lsb="33"/>
+    <mtx name="modifiers122989" width="638" lsb="33"/>
+    <mtx name="modifiers1368" width="574" lsb="106"/>
+    <mtx name="modifiers1419" width="722" lsb="105"/>
+    <mtx name="modifiers1420" width="321" lsb="52"/>
+    <mtx name="modifiers42652" width="751" lsb="17"/>
+    <mtx name="modifiers42653" width="657" lsb="69"/>
+    <mtx name="modifiers42993" width="715" lsb="59"/>
+    <mtx name="modifiers42994" width="781" lsb="59"/>
+    <mtx name="modifiers42995" width="658" lsb="59"/>
+    <mtx name="modifiers42996" width="949" lsb="59"/>
+    <mtx name="modifiers43000" width="1012" lsb="59"/>
+    <mtx name="modifiers43001" width="1240" lsb="59"/>
+    <mtx name="modifiers43870" width="506" lsb="30"/>
+    <mtx name="modifiers43881" width="1067" lsb="59"/>
+    <mtx name="modifiers67457" width="0" lsb="-108"/>
+    <mtx name="modifiers67458" width="0" lsb="-108"/>
+    <mtx name="modifiers67459" width="1137" lsb="59"/>
+    <mtx name="modifiers67460" width="697" lsb="71"/>
+    <mtx name="modifiers67461" width="706" lsb="59"/>
+    <mtx name="modifiers67463" width="1162" lsb="57"/>
+    <mtx name="modifiers67465" width="1249" lsb="40"/>
+    <mtx name="modifiers67466" width="1187" lsb="54"/>
+    <mtx name="modifiers67467" width="773" lsb="30"/>
+    <mtx name="modifiers67468" width="886" lsb="59"/>
+    <mtx name="modifiers67469" width="755" lsb="30"/>
+    <mtx name="modifiers67470" width="673" lsb="59"/>
+    <mtx name="modifiers67471" width="726" lsb="60"/>
+    <mtx name="modifiers67472" width="1043" lsb="58"/>
+    <mtx name="modifiers67473" width="681" lsb="30"/>
+    <mtx name="modifiers67474" width="695" lsb="77"/>
+    <mtx name="modifiers67475" width="756" lsb="30"/>
+    <mtx name="modifiers67476" width="711" lsb="30"/>
+    <mtx name="modifiers67477" width="728" lsb="59"/>
+    <mtx name="modifiers67478" width="771" lsb="103"/>
+    <mtx name="modifiers67479" width="748" lsb="100"/>
+    <mtx name="modifiers67480" width="443" lsb="30"/>
+    <mtx name="modifiers67481" width="801" lsb="79"/>
+    <mtx name="modifiers67482" width="730" lsb="75"/>
+    <mtx name="modifiers67483" width="484" lsb="30"/>
+    <mtx name="modifiers67486" width="795" lsb="72"/>
+    <mtx name="modifiers67488" width="686" lsb="59"/>
+    <mtx name="modifiers67490" width="828" lsb="59"/>
+    <mtx name="modifiers67491" width="1045" lsb="65"/>
+    <mtx name="modifiers67492" width="946" lsb="68"/>
+    <mtx name="modifiers67493" width="657" lsb="59"/>
+    <mtx name="modifiers67494" width="500" lsb="61"/>
+    <mtx name="modifiers67496" width="500" lsb="61"/>
+    <mtx name="modifiers67497" width="419" lsb="61"/>
+    <mtx name="modifiers67498" width="676" lsb="61"/>
+    <mtx name="modifiers67499" width="1043" lsb="35"/>
+    <mtx name="modifiers67500" width="918" lsb="37"/>
+    <mtx name="modifiers67502" width="692" lsb="30"/>
+    <mtx name="modifiers67503" width="451" lsb="30"/>
+    <mtx name="modifiers67504" width="695" lsb="31"/>
+    <mtx name="modifiers67506" width="635" lsb="31"/>
+    <mtx name="modifiers67507" width="530" lsb="30"/>
+    <mtx name="modifiers67508" width="531" lsb="31"/>
+    <mtx name="modifiers67509" width="945" lsb="74"/>
+    <mtx name="modifiers67510" width="221" lsb="59"/>
+    <mtx name="modifiers67511" width="394" lsb="59"/>
+    <mtx name="modifiers67512" width="563" lsb="59"/>
+    <mtx name="modifiers67515" width="556" lsb="59"/>
+    <mtx name="modifiers67516" width="530" lsb="30"/>
+    <mtx name="modifiers67517" width="567" lsb="47"/>
+    <mtx name="modifiers67518" width="606" lsb="59"/>
+    <mtx name="modifiers8305" width="246" lsb="59"/>
+    <mtx name="modifiers8314" width="726" lsb="42"/>
+    <mtx name="modifiers8315" width="726" lsb="47"/>
+    <mtx name="modifiers8316" width="726" lsb="49"/>
+    <mtx name="modifiers8317" width="399" lsb="85"/>
+    <mtx name="modifiers8318" width="399" lsb="86"/>
+    <mtx name="modifiers8330" width="726" lsb="42"/>
+    <mtx name="modifiers8331" width="726" lsb="47"/>
+    <mtx name="modifiers8332" width="726" lsb="49"/>
+    <mtx name="modifiers8333" width="399" lsb="85"/>
+    <mtx name="modifiers8334" width="399" lsb="86"/>
+    <mtx name="modifiers8341" width="629" lsb="59"/>
+    <mtx name="modifiers8342" width="606" lsb="59"/>
+    <mtx name="modifiers8343" width="376" lsb="59"/>
+    <mtx name="modifiers8344" width="922" lsb="59"/>
+    <mtx name="modifiers8345" width="629" lsb="59"/>
+    <mtx name="modifiers8346" width="657" lsb="59"/>
+    <mtx name="modifiers8347" width="564" lsb="59"/>
+    <mtx name="modifiers8348" width="556" lsb="59"/>
+    <mtx name="modifiers8349" width="1067" lsb="59"/>
+    <mtx name="modifiers8350" width="686" lsb="59"/>
+    <mtx name="modifiers8351" width="621" lsb="59"/>
+  </hmtx>
+
+</ttFont>

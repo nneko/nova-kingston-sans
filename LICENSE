@@ -127,3 +127,84 @@ Redistribution and use in source and binary forms, with or without modification,
 3. Neither the name of the copyright holder nor the names of its contributors may be used to endorse or promote products derived from this software without specific prior written permission.
 
 THIS SOFTWARE IS PROVIDED BY THE COPYRIGHT HOLDERS AND CONTRIBUTORS "AS IS" AND ANY EXPRESS OR IMPLIED WARRANTIES, INCLUDING, BUT NOT LIMITED TO, THE IMPLIED WARRANTIES OF MERCHANTABILITY AND FITNESS FOR A PARTICULAR PURPOSE ARE DISCLAIMED. IN NO EVENT SHALL THE COPYRIGHT HOLDER OR CONTRIBUTORS BE LIABLE FOR ANY DIRECT, INDIRECT, INCIDENTAL, SPECIAL, EXEMPLARY, OR CONSEQUENTIAL DAMAGES (INCLUDING, BUT NOT LIMITED TO, PROCUREMENT OF SUBSTITUTE GOODS OR SERVICES; LOSS OF USE, DATA, OR PROFITS; OR BUSINESS INTERRUPTION) HOWEVER CAUSED AND ON ANY THEORY OF LIABILITY, WHETHER IN CONTRACT, STRICT LIABILITY, OR TORT (INCLUDING NEGLIGENCE OR OTHERWISE) ARISING IN ANY WAY OUT OF THE USE OF THIS SOFTWARE, EVEN IF ADVISED OF THE POSSIBILITY OF SUCH DAMAGE.
+
+Additional font credits for the expanded sources
+------------------------------------------------
+
+The expanded sources include modified Noto outlines and layout data. The SIL Open Font License above applies to these font contributions. See source/SOURCES.md and source/licences for individual records.
+
+Copyright 2012 Google Inc. All Rights Reserved.
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/math)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/symbols)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/adlam)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/arabic)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/armenian)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/balinese)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bamum)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/bengali)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/canadian-aboriginal)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/cherokee)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/cuneiform)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/devanagari)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/egyptian-hieroglyphs)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/ethiopic)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/georgian)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/gujarati)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/gurmukhi)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/hebrew)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/javanese)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/kannada)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/khmer)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/lao)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/malayalam)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/mongolian)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/myanmar)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/oriya)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/sinhala)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/syriac)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tai-tham)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tamil)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/telugu)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/thai)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/vai)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/yi)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tangut)
+
+Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tibetan)
+
+Copyright (c) 2024 by Fitzgerald P. Köeingsegg. All rights reserved.

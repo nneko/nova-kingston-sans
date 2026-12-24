@@ -1,6 +1,8 @@
-![Nova Kingston Sans with samples of Latin, Greek, Cyrillic, Han, Japanese kana and Korean Hangul](docs/banner.svg)
+![Nova Kingston Sans with extended Latin, Greek, Cyrillic, Arabic, Hebrew, Tamil, Thai, Japanese, Han and Korean samples](docs/banner.svg)
 
-# Nova Kingston Sans 1.0
+# Nova Kingston Sans 2.0.0
+
+Version 2.0.0 expands the multilingual family and refines the letterforms across all five styles. The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](source/licences) with the sources.
 
 [Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](LICENSE)
 
@@ -14,15 +16,21 @@ Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** 
 
 ## Three influences in the lettering
 
-[**Chiron GoRound TC**](https://github.com/chiron-fonts/chiron-go-round-tc) supplied the starting outlines. Its rounded stroke endings informed the soft caps of the **H** and the way curves flow into straight strokes. That shared construction connects the Latin and East Asian forms.
+[**Chiron GoRound TC**](resources/chiron/) supplied the starting outlines. Its rounded stroke endings informed the soft caps of the **H** and the way curves flow into straight strokes. That shared construction connects the Latin and East Asian forms.
 
 [**Proxima Nova**](https://www.marksimonson.com/fonts/view/proxima-nova/) inspired the balance between simple geometry and comfortable reading proportions. Compare the round **o** with the narrower **n** and the open mouth of the **e**.
 
 [**Gotham**](https://www.typography.com/fonts/gotham) inspired the directness of the capitals. The wide stance of the **H** and the clear horizontal arms of the **E** give short labels the confidence of street lettering.
 
+## Family and coverage
+
+Regular, SemiBold, Bold, Italic and Monospace share a common design. In **BANK**, the nearly level waist of B leads into the arch of A. The diagonal of N sweeps down to the right and the upper arm of K answers it in the opposite direction.
+
+The expanded source review maps 141,602 distinct Unicode code points across the base and fifteen companion groups per style. Shared characters count once. The [style guide](docs/Specification.html#repertoire) describes script conventions and partial coverage. The [source notes](source/README.md) explain how the groups fit together.
+
 ## Use the fonts
 
-Download the [release files](https://github.com/nneko/nova-Kingston-sans/releases). Install the OpenType files for desktop use or serve the WOFF files on the web. Keep the accompanying LICENSE with the fonts.
+For published versions, download the [release files](https://github.com/nneko/nova-Kingston-sans/releases). Install the OpenType files for desktop use or serve the WOFF files on the web. Keep the accompanying LICENSE with the fonts.
 
 ## Build from source
 
@@ -39,6 +47,7 @@ make
 | `make woff` | Build the required OpenType files and package web fonts in `build/woff/` |
 | `make` | Build both formats, run the full suite and verify both optical modes |
 | `make all` | Build both formats |
+| `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make review` | Generate manual inspection SVGs and the interactive checklist from local CSV references |
 | `make test` | Build both formats and run the regression suite |
 | `make test-all` | Include rendering, geometry and optical comparisons against bundled fonts |
@@ -46,6 +55,9 @@ make
 | `make test-heights` | Check the Latin guides and measure the bundled reference fonts |
 | `make test-heights-csv` | Check the same guides using the saved reference measurements |
 | `make docs` | Generate a new documentation snapshot under `build/docs/` without replacing existing files. |
+| `make family` | Build the expanded base and fifteen [companion groups](source/README.md) from this repository. |
+| `make family-check` | Check shaped text, coverage and open geometry findings. The script proofs remain under review. |
+| `make -k release-check` | Run the core and expanded tests and enforce full Unicode coverage. The review sources currently fail this gate. |
 | `make banner` | Draw the README specimen from compiled glyphs in `build/banner.svg` |
 
 ## Project files

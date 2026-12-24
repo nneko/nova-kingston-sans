@@ -1,0 +1,62 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="seal249856"/>
+    <GlyphID id="2" name="seal249857"/>
+    <GlyphID id="3" name="seal249858"/>
+    <GlyphID id="4" name="seal249859"/>
+    <GlyphID id="5" name="seal249860"/>
+    <GlyphID id="6" name="seal249862"/>
+    <GlyphID id="7" name="seal249863"/>
+    <GlyphID id="8" name="seal249864"/>
+    <GlyphID id="9" name="seal249871"/>
+    <GlyphID id="10" name="seal249872"/>
+    <GlyphID id="11" name="seal249873"/>
+    <GlyphID id="12" name="seal249874"/>
+    <GlyphID id="13" name="seal249875"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="52" language="0" nGroups="3">
+      <map code="0x3d000" name="seal249856"/><!-- ???? -->
+      <map code="0x3d001" name="seal249857"/><!-- ???? -->
+      <map code="0x3d002" name="seal249858"/><!-- ???? -->
+      <map code="0x3d003" name="seal249859"/><!-- ???? -->
+      <map code="0x3d004" name="seal249860"/><!-- ???? -->
+      <map code="0x3d006" name="seal249862"/><!-- ???? -->
+      <map code="0x3d007" name="seal249863"/><!-- ???? -->
+      <map code="0x3d008" name="seal249864"/><!-- ???? -->
+      <map code="0x3d00f" name="seal249871"/><!-- ???? -->
+      <map code="0x3d010" name="seal249872"/><!-- ???? -->
+      <map code="0x3d011" name="seal249873"/><!-- ???? -->
+      <map code="0x3d012" name="seal249874"/><!-- ???? -->
+      <map code="0x3d013" name="seal249875"/><!-- ???? -->
+    </cmap_format_12>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="seal249856" width="1800" lsb="214"/>
+    <mtx name="seal249857" width="1800" lsb="223"/>
+    <mtx name="seal249858" width="1800" lsb="300"/>
+    <mtx name="seal249859" width="1800" lsb="212"/>
+    <mtx name="seal249860" width="1800" lsb="245"/>
+    <mtx name="seal249862" width="1800" lsb="133"/>
+    <mtx name="seal249863" width="1800" lsb="135"/>
+    <mtx name="seal249864" width="1800" lsb="187"/>
+    <mtx name="seal249871" width="1800" lsb="412"/>
+    <mtx name="seal249872" width="1800" lsb="317"/>
+    <mtx name="seal249873" width="1800" lsb="369"/>
+    <mtx name="seal249874" width="1800" lsb="229"/>
+    <mtx name="seal249875" width="1800" lsb="297"/>
+  </hmtx>
+
+</ttFont>

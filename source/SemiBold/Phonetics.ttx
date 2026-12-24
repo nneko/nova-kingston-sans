@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="phonetics592"/>
+    <GlyphID id="2" name="phonetics596"/>
+    <GlyphID id="3" name="phonetics600"/>
+    <GlyphID id="4" name="phonetics613"/>
+    <GlyphID id="5" name="phonetics623"/>
+    <GlyphID id="6" name="phonetics633"/>
+    <GlyphID id="7" name="phonetics647"/>
+    <GlyphID id="8" name="phonetics652"/>
+    <GlyphID id="9" name="phonetics653"/>
+    <GlyphID id="10" name="phonetics654"/>
+    <GlyphID id="11" name="phonetics670"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x250" name="phonetics592"/><!-- LATIN SMALL LETTER TURNED A -->
+      <map code="0x254" name="phonetics596"/><!-- LATIN SMALL LETTER OPEN O -->
+      <map code="0x258" name="phonetics600"/><!-- LATIN SMALL LETTER REVERSED E -->
+      <map code="0x265" name="phonetics613"/><!-- LATIN SMALL LETTER TURNED H -->
+      <map code="0x26f" name="phonetics623"/><!-- LATIN SMALL LETTER TURNED M -->
+      <map code="0x279" name="phonetics633"/><!-- LATIN SMALL LETTER TURNED R -->
+      <map code="0x287" name="phonetics647"/><!-- LATIN SMALL LETTER TURNED T -->
+      <map code="0x28c" name="phonetics652"/><!-- LATIN SMALL LETTER TURNED V -->
+      <map code="0x28d" name="phonetics653"/><!-- LATIN SMALL LETTER TURNED W -->
+      <map code="0x28e" name="phonetics654"/><!-- LATIN SMALL LETTER TURNED Y -->
+      <map code="0x29e" name="phonetics670"/><!-- LATIN SMALL LETTER TURNED K -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x250" name="phonetics592"/><!-- LATIN SMALL LETTER TURNED A -->
+      <map code="0x254" name="phonetics596"/><!-- LATIN SMALL LETTER OPEN O -->
+      <map code="0x258" name="phonetics600"/><!-- LATIN SMALL LETTER REVERSED E -->
+      <map code="0x265" name="phonetics613"/><!-- LATIN SMALL LETTER TURNED H -->
+      <map code="0x26f" name="phonetics623"/><!-- LATIN SMALL LETTER TURNED M -->
+      <map code="0x279" name="phonetics633"/><!-- LATIN SMALL LETTER TURNED R -->
+      <map code="0x287" name="phonetics647"/><!-- LATIN SMALL LETTER TURNED T -->
+      <map code="0x28c" name="phonetics652"/><!-- LATIN SMALL LETTER TURNED V -->
+      <map code="0x28d" name="phonetics653"/><!-- LATIN SMALL LETTER TURNED W -->
+      <map code="0x28e" name="phonetics654"/><!-- LATIN SMALL LETTER TURNED Y -->
+      <map code="0x29e" name="phonetics670"/><!-- LATIN SMALL LETTER TURNED K -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1600" lsb="0"/>
+    <mtx name="phonetics592" width="1068" lsb="92"/>
+    <mtx name="phonetics596" width="1030" lsb="91"/>
+    <mtx name="phonetics600" width="1146" lsb="92"/>
+    <mtx name="phonetics613" width="1074" lsb="92"/>
+    <mtx name="phonetics623" width="1558" lsb="92"/>
+    <mtx name="phonetics633" width="846" lsb="95"/>
+    <mtx name="phonetics647" width="954" lsb="92"/>
+    <mtx name="phonetics652" width="1166" lsb="85"/>
+    <mtx name="phonetics653" width="1798" lsb="92"/>
+    <mtx name="phonetics654" width="1168" lsb="91"/>
+    <mtx name="phonetics670" width="1036" lsb="92"/>
+  </hmtx>
+
+</ttFont>

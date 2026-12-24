@@ -10,6 +10,10 @@ CFF := $(STYLES:%=build/outlines/%.cff)
 .SECONDARY: $(CFF)
 all: otf woff
 
+.PHONY: clean
+clean:
+	rm -rf ./build
+
 outlines: $(CFF)
 
 otf: $(OTF)
@@ -52,6 +56,10 @@ test-render: otf check-python
 	$(PYTHON) -B tests/integration/render.py
 
 test-geometry: otf check-python
+	$(PYTHON) -B tests/integration/capital_proportions.py
+	$(PYTHON) -B tests/integration/latin_joins.py
+	$(PYTHON) -B tests/integration/diagonal_quality.py
+	$(PYTHON) -B tests/integration/script_weights.py
 	$(PYTHON) -B tests/integration/baseline.py
 	$(PYTHON) -B tests/integration/terminals.py
 	$(PYTHON) -B tests/integration/roundness.py
@@ -93,3 +101,40 @@ test-heights: $(OTF) check-python
 
 test-heights-csv: $(OTF) check-python
 	$(PYTHON) -B tests/integration/height_benchmark.py --csv
+
+.PHONY: family family-check family-inventory
+family: otf
+	$(PYTHON) -B aux/build-family.py
+
+family-inventory: family check-python
+	$(PYTHON) -B aux/coverage.py
+
+family-check: family-inventory
+	$(PYTHON) -B tests/integration/han_repertoire.py
+	$(PYTHON) -B tests/integration/mapped_ink.py
+	$(PYTHON) -B tests/integration/sheet_spacing.py
+	$(PYTHON) -B tests/integration/sheet_labels.py
+	$(PYTHON) -B tests/integration/symbol_construction.py
+	$(PYTHON) -B tests/integration/derived_capitals.py
+	$(PYTHON) -B tests/integration/runic_geometry.py
+	$(PYTHON) -B tests/integration/archaic_numbers.py
+	$(PYTHON) -B tests/integration/vector_masters.py
+	$(PYTHON) -B tests/integration/ogham_wedges.py
+	$(PYTHON) -B tests/integration/modifier_bases.py
+	$(PYTHON) -B tests/integration/notation.py
+	$(PYTHON) -B tests/integration/slot_inventory.py
+	$(PYTHON) -B tests/integration/script_sources.py
+	$(PYTHON) -B tests/integration/script_shaping.py
+	$(PYTHON) -B tests/integration/script_spacing.py
+	$(PYTHON) -B aux/check-family.py
+	$(PYTHON) -B aux/check-script-geometry.py
+
+.PHONY: unicode-check release-check
+unicode-check: family-inventory
+	$(PYTHON) -B -c "import csv; n=sum(1 for _ in csv.DictReader(open('build/expanded/Gaps.csv'))); print(n, 'unmapped Unicode assignments'); raise SystemExit(int(n>0))"
+
+release-check: verify review family-check unicode-check test-version
+
+.PHONY: test-version
+test-version: all family check-python
+	$(PYTHON) -B tests/integration/release_version.py

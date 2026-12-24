@@ -1,0 +1,104 @@
+{
+  "": [
+    "arabic",
+    "hebrew"
+  ],
+  "ExtendedIndic": [
+    "devanagari",
+    "bengali",
+    "gujarati",
+    "gurmukhi",
+    "oriya"
+  ],
+  "ExtendedSouth": [
+    "tamil",
+    "telugu",
+    "kannada",
+    "malayalam",
+    "sinhala"
+  ],
+  "ExtendedSoutheast": [
+    "thai",
+    "lao",
+    "khmer",
+    "myanmar",
+    "balinese",
+    "javanese",
+    "taitham"
+  ],
+  "ExtendedCaucasus": [
+    "armenian",
+    "georgian",
+    "syriac"
+  ],
+  "ExtendedEthiopic": [
+    "ethiopic"
+  ],
+  "ExtendedSymbols": [
+    "cells",
+    "phonetics",
+    "geometry",
+    "notation",
+    "outlined"
+  ],
+  "ExtendedLetters": [
+    "letters",
+    "modifiers",
+    "runic",
+    "archaicnumbers",
+    "ogham",
+    "wedge"
+  ],
+  "ExtendedMathematics": [
+    "maths"
+  ],
+  "ExtendedSigns": [
+    "symbols"
+  ],
+  "ExtendedHanOne": [
+    "han01",
+    "han02",
+    "han03",
+    "han04",
+    "han05",
+    "han06",
+    "han07",
+    "han08",
+    "han09",
+    "han10",
+    "han11"
+  ],
+  "ExtendedHanTwo": [
+    "han12",
+    "han13",
+    "han14",
+    "han15",
+    "han16",
+    "han17",
+    "han18",
+    "han19",
+    "han20",
+    "han21"
+  ],
+  "ExtendedHistoric": [
+    "hieroglyphs",
+    "cuneiform",
+    "seal",
+    "egyptian"
+  ],
+  "ExtendedAsian": [
+    "yi",
+    "tangut",
+    "mongolian",
+    "tibetan"
+  ],
+  "ExtendedAmerican": [
+    "syllabics",
+    "cherokee"
+  ],
+  "ExtendedAfrican": [
+    "vai",
+    "bamum",
+    "adlam"
+  ]
+}

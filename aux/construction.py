@@ -88,7 +88,7 @@ def refresh(page, regular):
     for style in ['Regular','SemiBold','Bold','Italic','Monospace']:
         other=face(regular.with_name('NovaKingstonSans-'+style+'.otf'))
         rows+=f'<tr><td>{style}</td><td>{angle(other,"/"):+.1f}°</td><td>{angle(other,chr(92)):+.1f}°</td></tr>'
-    details=f"""<section id="construction"><small>04A / LETTER CONSTRUCTION</small>
+    details=f"""<section id="construction"><small>09 / BOWLS AND STEMS</small>
 <h2>One body, two directions</h2>
 <p>Follow the bowls of <b>b</b> and <b>p</b>. Each touches the baseline and the 1,020-unit body line. In Regular the stem of b rises to about 1,397, just below the capital height. The stem of p drops to −390. In <b>á</b> the acute sits above the same body line without pushing the letter down.</p>
 {a}
@@ -96,27 +96,96 @@ def refresh(page, regular):
 <p>The double-storey <b>a</b> has a small opening under its upper arch. Its lower bowl closes against the right stem, leaving a counter with a rounded left side. Preserve both spaces as the weight increases. On <b>5</b>, the top bar is level, the short stroke below it leans slightly and the lower bowl returns to the baseline. The Regular figure reaches 1,429 units, just below the capitals.</p>
 {b}
 <h3>Slashes and diagonal joins</h3>
-<p>Keep the slash strokes steady through the middle and round their tips. In upright styles the pair leans in opposite directions. Italic shifts both strokes to the right. In <b>K</b> and <b>k</b>, join the diagonals directly to the stem. An extra bend at the join makes a small notch, especially in Bold.</p>
+<p>Keep the slash strokes steady through the middle and round their tips. In upright styles the pair leans in opposite directions. Italic shifts both strokes to the right. In <b>K</b> and <b>k</b>, join the diagonals directly to the stem. An extra bend at the join makes a small notch, especially in Bold. In capital K, let the upper arm rise and ease toward its end like the shoulder of n. Let the lower arm steepen like the diagonal of N. Keep the arch shallow along both flanks and the stem straight. Preserve the original lowercase k.</p>
 {c}
 <table><thead><tr><th>Style</th><th>Forward slash</th><th>Backslash</th></tr></thead><tbody>{rows}</tbody></table>
 <p>These angles describe the current outlines. Measure from vertical through the stroke centres at y = 200 and y = 1,200. Positive angles lean right as the stroke rises. Each diagonal follows its own construction.</p></section>"""
-    marker='<section id="construction">'
-    return page[:page.index(marker)]+details+page[page.index('<section><small>05 / RELEASE'):]
+    # Preserve the guides but always draw the letterforms from the chosen face.
+    for style, word in [('Regular','HANNAH'), ('SemiBold','ANnÑŃŇ'),
+                        ('Regular','NHRMK'), ('Bold','NHRMK')]:
+        sample = face(regular.with_name(f'NovaKingstonSans-{style}.otf'))
+        plate_id = f'aria-label="{style} {word}"'
+        start = page.index(plate_id)
+        end = page.index('</svg>',start)
+        # Preserve the centre of the plate while using actual shaped advances.
+        pattern = r'<path transform="translate\(([-.0-9]+) ([-.0-9]+)\) scale\(([.0-9]+) -[.0-9]+\)" d="[^"]+"\s*/>'
+        positions = re.findall(pattern,page[start:end])
+        buffer = hb.Buffer()
+        buffer.add_str(word)
+        buffer.guess_segment_properties()
+        hb.shape(sample,buffer)
+        advances = [p.x_advance for p in buffer.glyph_positions]
+        scale = float(positions[0][2])
+        origin = (float(positions[0][0])+float(positions[-1][0])-scale*sum(advances[:-1]))/2
+        indices = iter(range(len(word)))
+        def refresh_path(match):
+            i = next(indices)
+            x = origin + scale*(sum(advances[:i])+buffer.glyph_positions[i].x_offset)
+            return glyph(sample,word[i],x,float(match[2]),scale)
+        drawing,count = re.subn(pattern,refresh_path,page[start:end])
+        if count != len(word):
+            raise ValueError(plate_id)
+        page = page[:start]+drawing+page[end:]
+    for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
+        sample = face(regular.with_name(f'NovaKingstonSans-{style}.otf'))
+        plate_id = f'aria-label="{style} ƞƟƠơƢƣ ŖĶ Çç Ęę"'
+        start = page.index(plate_id)
+        end = page.index('</svg>', start)
+        word = 'ƞƟƠơƢƣŖĶÇçĘę'
+        letters = iter(word)
+        def extended_path(match):
+            return ' d="' + glyph(sample,next(letters),0,0,1).split(' d="')[1].split('"')[0] + '"'
+        drawing,count = re.subn(r' d="[^"]*"',extended_path,page[start:end])
+        if count != len(word):
+            raise ValueError(plate_id)
+        page = page[:start]+drawing+page[end:]
+    marker='<section id="construction">' 
+    start = page.index(marker)
+    end = page.index('</section>',start)+len('</section>')
+    return page[:start]+details+page[end:]
 
 
 def specimen_row(font, header):
     """Draw the same outlined script samples in both banners."""
-    groups = [(110,'Hbpá','Latin','letters'), (287,'7:45','Numerals','and punctuation'),
-              (419,'Ω','Greek','omega'), (534,'Ж','Cyrillic','zhe'),
-              (660,'あ','Japanese','a'), (786,'永','Han','eternity'),
-              (909,'한','Korean','han')]
-    description = 'Nova Kingston Sans. Latin H, b, p and á. Numerals and punctuation, 7:45. Greek omega. Cyrillic zhe. Japanese a. Han eternity. Korean han.'
-    header = re.sub(r'<svg [^>]+>', '<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+description+'" viewBox="0 0 1000 295">',header,count=1)
+    from pathlib import Path
+    from xml.etree import ElementTree as ET
+    from fontTools.svgLib.path import parse_path
+    from fontTools.pens.boundsPen import BoundsPen
+    samples = [
+        ('ĄÑ','Latin','extended'), ('7:45','Numerals','and punctuation'),
+        ('Ω','Greek','omega'), ('Ж','Cyrillic','zhe'), ('ა','Georgian','an'),
+        ('ש','Hebrew','shin'), ('م','Arabic','meem'), ('ሀ','Ethiopic','ha'), ('Ꭰ','Cherokee','a'),
+        ('क','Devanagari','ka'), ('ক','Bengali','ka'), ('அ','Tamil','a'),
+        ('క','Telugu','ka'), ('ක','Sinhala','ka'), ('ก','Thai','ko kai'),
+        ('あ','Japanese','a'), ('永','Han','eternity'), ('한','Korean','han')]
+    centers=(76,202,318,419,520,621,722,823,924)
+    groups=[(centers[i%9],*item) for i,item in enumerate(samples)]
+    description = 'Nova Kingston Sans. '+'. '.join(f'{letters}, {script} {meaning}' for _,letters,script,meaning in groups)
+    folder=Path(__file__).resolve().parents[1]/'source'/'Regular'
+    def source_sample(script,letter,center):
+        stem=folder/script.capitalize()
+        code=hex(ord(letter))
+        name=next(m.attrib['name'] for m in ET.parse(stem.with_suffix('.ttx')).iter('map') if m.get('code')==code)
+        d=next(g[0].attrib['d'] for g in ET.parse(stem.with_suffix('.svg')).getroot() if g.get('id')==name)
+        pen=BoundsPen(None)
+        parse_path(d,pen)
+        l,b,r,t=pen.bounds
+        # Keep the Latin sample's em scale. Fitting each ink box to 44
+        # enlarges short letters and changes their apparent stroke weight.
+        z=min(.027,54/(r-l))
+        x=center-z*(l+r)/2
+        y=184+z*(t+b)/2
+        return f'<path fill="#123841" transform="translate({x} {y}) scale({z} {-z})" d="{d}"/>'
+    header = re.sub(r'<svg [^>]+>', '<svg xmlns="http://www.w3.org/2000/svg" role="img" aria-label="'+description+'" viewBox="0 0 1000 400">',header,count=1)
     header += '<path d="M35 135H965" stroke="#abc6bc" stroke-width="1"/>'
-    for center, letters, script, meaning in groups:
+    for index,(center,letters,script,meaning) in enumerate(groups):
+        header+=f'<g transform="translate(0 {122*(index//9)})" aria-label="{script} {meaning}">' 
         for text, baseline, scale, gap, colour in (
-                (letters,205,.032,1 if script=='Numerals' else 5,'#123841'), (script,251,.010,0,'#00665f'),
-                (meaning,274,.009,0,'#365957')):
+                (letters,205,.027,1 if script=='Numerals' else 5,'#123841'), (script,231,.0081,0,'#00665f'),
+                (meaning,251,.0075,0,'#365957')):
+            if baseline==205 and script not in ('Latin','Numerals','Greek','Cyrillic','Japanese','Han','Korean'):
+                header+=source_sample(script,letters,center)
+                continue
             widths = [font.get_glyph_h_advance(font.get_nominal_glyph(ord(ch)))*scale for ch in text]
             x = center - (sum(widths)+gap*(len(text)-1))/2
             header += '<g fill="'+colour+'">'
@@ -124,4 +193,5 @@ def specimen_row(font, header):
                 header += glyph(font,ch,x,baseline,scale)
                 x += width+gap
             header += '</g>'
+        header+='</g>'
     return header

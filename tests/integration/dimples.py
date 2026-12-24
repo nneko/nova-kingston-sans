@@ -180,5 +180,5 @@ if __name__=='__main__':
     assert not failures,(len(failures),failures[:10])
     # Some inflections and abrupt turns are designed features. Report any
     # change to those separately from the unconditional terminal rule.
-    expected=Path('tests/fixtures/dimples.sha256').read_text()
-    assert summary==expected,sorted(set(summary.splitlines())-set(expected.splitlines()))[:20]
+    from indicator_limits import check_curves
+    check_curves(output/'dimples.csv',summary)

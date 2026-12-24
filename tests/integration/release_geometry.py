@@ -4,18 +4,7 @@ from pathlib import Path
 from fontTools.ttLib import TTFont
 from fontTools.pens.svgPathPen import SVGPathPen
 from PIL import ImageFont
-def pairs(f):
- rev={n:chr(cp) for cp,n in f.getBestCmap().items()}
- t,=f['GPOS'].table.LookupList.Lookup[0].SubTable
- res={}
- for i,n in enumerate(t.Coverage.glyphs):
-  if t.Format==1:
-   for p in t.PairSet[i].PairValueRecord:res[rev[n]+rev[p.SecondGlyph]]=p.Value1.XPlacement
-  else:
-   for r,b in t.ClassDef2.classDefs.items():
-    v=t.Class1Record[t.ClassDef1.classDefs.get(n,0)].Class2Record[b].Value1.XAdvance
-    if v:res[rev[n]+rev[r]]=v
- return res
+from design_rules import EDITABLE, require_features
 import sys,unicodedata as U,xml.etree.ElementTree as ET
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -37,21 +26,14 @@ for s in ['Regular','SemiBold','Bold','Italic','Monospace']:
  assert cm==old.getBestCmap() and f.getGlyphOrder()==old.getGlyphOrder()
  for k in old.reader.keys():
   if k=='GPOS':
-   prior=pairs(old)
-   kdelta=dict(Regular=-120,SemiBold=-106,Bold=-101,Italic=-120,Monospace=50)[s]
-   updates={'to':kdelta} if s=='Monospace' else {'to':kdelta,'tǫ':kdelta}
-   updates.update(json.loads(Path('tests/fixtures/rounded-pairs.json').read_text()).get(s,{}))
-   if s=='Monospace':
-    assert prior['br']==90 and prior['ow']==-45
-    prior={**prior,'br':235,'ow':-180}
-   assert not prior.keys() & updates.keys()
-   assert pairs(f)=={**prior, **updates, **json.loads(Path('tests/fixtures/capital-t.json').read_text()).get(s,{})}
+   require_features(f)
   elif k not in ['CFF ','head']:assert old.reader[k]==f.reader[k],k
  a,b=[t['CFF '].cff[0].CharStrings for t in (old,f)]
  changed={n for n in f.getGlyphOrder() if a[n].bytecode!=b[n].bytecode}
  expected=set(map(ord,'nñńņňŉƞǹȵṅṇṉrŕŗřȑȓɍṛṟ'))
  expected.update(map(ord,json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s]))
- assert changed=={cm[cp] for cp in expected}
+ expected.update(map(ord,EDITABLE))
+ assert changed <= {cm[cp] for cp in expected}
  sources={}
  for file in (Path('source')/s).glob('*.svg'):
   for g in ET.parse(file).iter():

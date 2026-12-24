@@ -1,0 +1,3241 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="thai1"/>
+    <GlyphID id="2" name="thai2"/>
+    <GlyphID id="3" name="thai3"/>
+    <GlyphID id="4" name="thai4"/>
+    <GlyphID id="5" name="thai5"/>
+    <GlyphID id="6" name="thai6"/>
+    <GlyphID id="7" name="thai7"/>
+    <GlyphID id="8" name="thai8"/>
+    <GlyphID id="9" name="thai9"/>
+    <GlyphID id="10" name="thai10"/>
+    <GlyphID id="11" name="thai11"/>
+    <GlyphID id="12" name="thai12"/>
+    <GlyphID id="13" name="thai13"/>
+    <GlyphID id="14" name="thai14"/>
+    <GlyphID id="15" name="thai15"/>
+    <GlyphID id="16" name="thai16"/>
+    <GlyphID id="17" name="thai17"/>
+    <GlyphID id="18" name="thai18"/>
+    <GlyphID id="19" name="thai19"/>
+    <GlyphID id="20" name="thai20"/>
+    <GlyphID id="21" name="thai21"/>
+    <GlyphID id="22" name="thai22"/>
+    <GlyphID id="23" name="thai23"/>
+    <GlyphID id="24" name="thai24"/>
+    <GlyphID id="25" name="thai25"/>
+    <GlyphID id="26" name="thai26"/>
+    <GlyphID id="27" name="thai27"/>
+    <GlyphID id="28" name="thai28"/>
+    <GlyphID id="29" name="thai29"/>
+    <GlyphID id="30" name="thai30"/>
+    <GlyphID id="31" name="thai31"/>
+    <GlyphID id="32" name="thai32"/>
+    <GlyphID id="33" name="thai33"/>
+    <GlyphID id="34" name="thai34"/>
+    <GlyphID id="35" name="thai35"/>
+    <GlyphID id="36" name="thai36"/>
+    <GlyphID id="37" name="thai37"/>
+    <GlyphID id="38" name="thai38"/>
+    <GlyphID id="39" name="thai39"/>
+    <GlyphID id="40" name="thai40"/>
+    <GlyphID id="41" name="thai41"/>
+    <GlyphID id="42" name="thai42"/>
+    <GlyphID id="43" name="thai43"/>
+    <GlyphID id="44" name="thai44"/>
+    <GlyphID id="45" name="thai45"/>
+    <GlyphID id="46" name="thai46"/>
+    <GlyphID id="47" name="thai47"/>
+    <GlyphID id="48" name="thai48"/>
+    <GlyphID id="49" name="thai49"/>
+    <GlyphID id="50" name="thai50"/>
+    <GlyphID id="51" name="thai51"/>
+    <GlyphID id="52" name="thai52"/>
+    <GlyphID id="53" name="thai53"/>
+    <GlyphID id="54" name="thai54"/>
+    <GlyphID id="55" name="thai55"/>
+    <GlyphID id="56" name="thai56"/>
+    <GlyphID id="57" name="thai57"/>
+    <GlyphID id="58" name="thai58"/>
+    <GlyphID id="59" name="thai59"/>
+    <GlyphID id="60" name="thai60"/>
+    <GlyphID id="61" name="thai61"/>
+    <GlyphID id="62" name="thai62"/>
+    <GlyphID id="63" name="thai63"/>
+    <GlyphID id="64" name="thai64"/>
+    <GlyphID id="65" name="thai65"/>
+    <GlyphID id="66" name="thai66"/>
+    <GlyphID id="67" name="thai67"/>
+    <GlyphID id="68" name="thai68"/>
+    <GlyphID id="69" name="thai69"/>
+    <GlyphID id="70" name="thai70"/>
+    <GlyphID id="71" name="thai71"/>
+    <GlyphID id="72" name="thai72"/>
+    <GlyphID id="73" name="thai73"/>
+    <GlyphID id="74" name="thai74"/>
+    <GlyphID id="75" name="thai75"/>
+    <GlyphID id="76" name="thai76"/>
+    <GlyphID id="77" name="thai77"/>
+    <GlyphID id="78" name="thai78"/>
+    <GlyphID id="79" name="thai79"/>
+    <GlyphID id="80" name="thai80"/>
+    <GlyphID id="81" name="thai81"/>
+    <GlyphID id="82" name="thai82"/>
+    <GlyphID id="83" name="thai83"/>
+    <GlyphID id="84" name="thai84"/>
+    <GlyphID id="85" name="thai85"/>
+    <GlyphID id="86" name="thai86"/>
+    <GlyphID id="87" name="thai87"/>
+    <GlyphID id="88" name="thai88"/>
+    <GlyphID id="89" name="thai89"/>
+    <GlyphID id="90" name="thai90"/>
+    <GlyphID id="91" name="thai91"/>
+    <GlyphID id="92" name="thai92"/>
+    <GlyphID id="93" name="thai93"/>
+    <GlyphID id="94" name="thai94"/>
+    <GlyphID id="95" name="thai95"/>
+    <GlyphID id="96" name="thai96"/>
+    <GlyphID id="97" name="thai97"/>
+    <GlyphID id="98" name="thai98"/>
+    <GlyphID id="99" name="thai99"/>
+    <GlyphID id="100" name="thai100"/>
+    <GlyphID id="101" name="thai101"/>
+    <GlyphID id="102" name="thai102"/>
+    <GlyphID id="103" name="thai103"/>
+    <GlyphID id="104" name="thai104"/>
+    <GlyphID id="105" name="thai105"/>
+    <GlyphID id="106" name="thai106"/>
+    <GlyphID id="107" name="thai107"/>
+    <GlyphID id="108" name="thai108"/>
+    <GlyphID id="109" name="thai109"/>
+    <GlyphID id="110" name="thai110"/>
+    <GlyphID id="111" name="thai111"/>
+    <GlyphID id="112" name="thai112"/>
+    <GlyphID id="113" name="thai113"/>
+    <GlyphID id="114" name="thai114"/>
+    <GlyphID id="115" name="thai115"/>
+    <GlyphID id="116" name="thai116"/>
+    <GlyphID id="117" name="thai117"/>
+    <GlyphID id="118" name="thai118"/>
+    <GlyphID id="119" name="thai119"/>
+    <GlyphID id="120" name="thai120"/>
+    <GlyphID id="121" name="thai121"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0xe01" name="thai25"/><!-- THAI CHARACTER KO KAI -->
+      <map code="0xe02" name="thai19"/><!-- THAI CHARACTER KHO KHAI -->
+      <map code="0xe03" name="thai21"/><!-- THAI CHARACTER KHO KHUAT -->
+      <map code="0xe04" name="thai22"/><!-- THAI CHARACTER KHO KHWAI -->
+      <map code="0xe05" name="thai20"/><!-- THAI CHARACTER KHO KHON -->
+      <map code="0xe06" name="thai23"/><!-- THAI CHARACTER KHO RAKHANG -->
+      <map code="0xe07" name="thai53"/><!-- THAI CHARACTER NGO NGU -->
+      <map code="0xe08" name="thai4"/><!-- THAI CHARACTER CHO CHAN -->
+      <map code="0xe09" name="thai6"/><!-- THAI CHARACTER CHO CHING -->
+      <map code="0xe0a" name="thai5"/><!-- THAI CHARACTER CHO CHANG -->
+      <map code="0xe0b" name="thai96"/><!-- THAI CHARACTER SO SO -->
+      <map code="0xe0c" name="thai7"/><!-- THAI CHARACTER CHO CHOE -->
+      <map code="0xe0d" name="thai119"/><!-- THAI CHARACTER YO YING -->
+      <map code="0xe0e" name="thai8"/><!-- THAI CHARACTER DO CHADA -->
+      <map code="0xe0f" name="thai109"/><!-- THAI CHARACTER TO PATAK -->
+      <map code="0xe10" name="thai104"/><!-- THAI CHARACTER THO THAN -->
+      <map code="0xe11" name="thai101"/><!-- THAI CHARACTER THO NANGMONTHO -->
+      <map code="0xe12" name="thai102"/><!-- THAI CHARACTER THO PHUTHAO -->
+      <map code="0xe13" name="thai57"/><!-- THAI CHARACTER NO NEN -->
+      <map code="0xe14" name="thai10"/><!-- THAI CHARACTER DO DEK -->
+      <map code="0xe15" name="thai111"/><!-- THAI CHARACTER TO TAO -->
+      <map code="0xe16" name="thai107"/><!-- THAI CHARACTER THO THUNG -->
+      <map code="0xe17" name="thai103"/><!-- THAI CHARACTER THO THAHAN -->
+      <map code="0xe18" name="thai106"/><!-- THAI CHARACTER THO THONG -->
+      <map code="0xe19" name="thai58"/><!-- THAI CHARACTER NO NU -->
+      <map code="0xe1a" name="thai3"/><!-- THAI CHARACTER BO BAIMAI -->
+      <map code="0xe1b" name="thai67"/><!-- THAI CHARACTER PO PLA -->
+      <map code="0xe1c" name="thai65"/><!-- THAI CHARACTER PHO PHUNG -->
+      <map code="0xe1d" name="thai13"/><!-- THAI CHARACTER FO FA -->
+      <map code="0xe1e" name="thai64"/><!-- THAI CHARACTER PHO PHAN -->
+      <map code="0xe1f" name="thai14"/><!-- THAI CHARACTER FO FAN -->
+      <map code="0xe20" name="thai66"/><!-- THAI CHARACTER PHO SAMPHAO -->
+      <map code="0xe21" name="thai52"/><!-- THAI CHARACTER MO MA -->
+      <map code="0xe22" name="thai118"/><!-- THAI CHARACTER YO YAK -->
+      <map code="0xe23" name="thai68"/><!-- THAI CHARACTER RO RUA -->
+      <map code="0xe24" name="thai69"/><!-- THAI CHARACTER RU -->
+      <map code="0xe25" name="thai29"/><!-- THAI CHARACTER LO LING -->
+      <map code="0xe26" name="thai30"/><!-- THAI CHARACTER LU -->
+      <map code="0xe27" name="thai116"/><!-- THAI CHARACTER WO WAEN -->
+      <map code="0xe28" name="thai95"/><!-- THAI CHARACTER SO SALA -->
+      <map code="0xe29" name="thai94"/><!-- THAI CHARACTER SO RUSI -->
+      <map code="0xe2a" name="thai97"/><!-- THAI CHARACTER SO SUA -->
+      <map code="0xe2b" name="thai17"/><!-- THAI CHARACTER HO HIP -->
+      <map code="0xe2c" name="thai27"/><!-- THAI CHARACTER LO CHULA -->
+      <map code="0xe2d" name="thai59"/><!-- THAI CHARACTER O ANG -->
+      <map code="0xe2e" name="thai18"/><!-- THAI CHARACTER HO NOKHUK -->
+      <map code="0xe2f" name="thai61"/><!-- THAI CHARACTER PAIYANNOI -->
+      <map code="0xe30" name="thai72"/><!-- THAI CHARACTER SARA A -->
+      <map code="0xe31" name="thai41"/><!-- THAI CHARACTER MAI HAN-AKAT -->
+      <map code="0xe32" name="thai73"/><!-- THAI CHARACTER SARA AA -->
+      <map code="0xe33" name="thai77"/><!-- THAI CHARACTER SARA AM -->
+      <map code="0xe34" name="thai79"/><!-- THAI CHARACTER SARA I -->
+      <map code="0xe35" name="thai81"/><!-- THAI CHARACTER SARA II -->
+      <map code="0xe36" name="thai86"/><!-- THAI CHARACTER SARA UE -->
+      <map code="0xe37" name="thai88"/><!-- THAI CHARACTER SARA UEE -->
+      <map code="0xe38" name="thai84"/><!-- THAI CHARACTER SARA U -->
+      <map code="0xe39" name="thai90"/><!-- THAI CHARACTER SARA UU -->
+      <map code="0xe3a" name="thai62"/><!-- THAI CHARACTER PHINTHU -->
+      <map code="0xe3f" name="thai2"/><!-- THAI CURRENCY SYMBOL BAHT -->
+      <map code="0xe40" name="thai78"/><!-- THAI CHARACTER SARA E -->
+      <map code="0xe41" name="thai74"/><!-- THAI CHARACTER SARA AE -->
+      <map code="0xe42" name="thai83"/><!-- THAI CHARACTER SARA O -->
+      <map code="0xe43" name="thai76"/><!-- THAI CHARACTER SARA AI MAIMUAN -->
+      <map code="0xe44" name="thai75"/><!-- THAI CHARACTER SARA AI MAIMALAI -->
+      <map code="0xe45" name="thai26"/><!-- THAI CHARACTER LAKKHANGYAO -->
+      <map code="0xe46" name="thai51"/><!-- THAI CHARACTER MAIYAMOK -->
+      <map code="0xe47" name="thai49"/><!-- THAI CHARACTER MAITAIKHU -->
+      <map code="0xe48" name="thai38"/><!-- THAI CHARACTER MAI EK -->
+      <map code="0xe49" name="thai43"/><!-- THAI CHARACTER MAI THO -->
+      <map code="0xe4a" name="thai46"/><!-- THAI CHARACTER MAI TRI -->
+      <map code="0xe4b" name="thai35"/><!-- THAI CHARACTER MAI CHATTAWA -->
+      <map code="0xe4c" name="thai98"/><!-- THAI CHARACTER THANTHAKHAT -->
+      <map code="0xe4d" name="thai54"/><!-- THAI CHARACTER NIKHAHIT -->
+      <map code="0xe4e" name="thai117"/><!-- THAI CHARACTER YAMAKKAN -->
+      <map code="0xe4f" name="thai15"/><!-- THAI CHARACTER FONGMAN -->
+      <map code="0xe50" name="thai121"/><!-- THAI DIGIT ZERO -->
+      <map code="0xe51" name="thai60"/><!-- THAI DIGIT ONE -->
+      <map code="0xe52" name="thai112"/><!-- THAI DIGIT TWO -->
+      <map code="0xe53" name="thai108"/><!-- THAI DIGIT THREE -->
+      <map code="0xe54" name="thai16"/><!-- THAI DIGIT FOUR -->
+      <map code="0xe55" name="thai12"/><!-- THAI DIGIT FIVE -->
+      <map code="0xe56" name="thai93"/><!-- THAI DIGIT SIX -->
+      <map code="0xe57" name="thai92"/><!-- THAI DIGIT SEVEN -->
+      <map code="0xe58" name="thai11"/><!-- THAI DIGIT EIGHT -->
+      <map code="0xe59" name="thai56"/><!-- THAI DIGIT NINE -->
+      <map code="0xe5a" name="thai1"/><!-- THAI CHARACTER ANGKHANKHU -->
+      <map code="0xe5b" name="thai24"/><!-- THAI CHARACTER KHOMUT -->
+      <map code="0x200c" name="thai113"/><!-- ZERO WIDTH NON-JOINER -->
+      <map code="0x200d" name="thai114"/><!-- ZERO WIDTH JOINER -->
+      <map code="0x25cc" name="thai115"/><!-- DOTTED CIRCLE -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0xe01" name="thai25"/><!-- THAI CHARACTER KO KAI -->
+      <map code="0xe02" name="thai19"/><!-- THAI CHARACTER KHO KHAI -->
+      <map code="0xe03" name="thai21"/><!-- THAI CHARACTER KHO KHUAT -->
+      <map code="0xe04" name="thai22"/><!-- THAI CHARACTER KHO KHWAI -->
+      <map code="0xe05" name="thai20"/><!-- THAI CHARACTER KHO KHON -->
+      <map code="0xe06" name="thai23"/><!-- THAI CHARACTER KHO RAKHANG -->
+      <map code="0xe07" name="thai53"/><!-- THAI CHARACTER NGO NGU -->
+      <map code="0xe08" name="thai4"/><!-- THAI CHARACTER CHO CHAN -->
+      <map code="0xe09" name="thai6"/><!-- THAI CHARACTER CHO CHING -->
+      <map code="0xe0a" name="thai5"/><!-- THAI CHARACTER CHO CHANG -->
+      <map code="0xe0b" name="thai96"/><!-- THAI CHARACTER SO SO -->
+      <map code="0xe0c" name="thai7"/><!-- THAI CHARACTER CHO CHOE -->
+      <map code="0xe0d" name="thai119"/><!-- THAI CHARACTER YO YING -->
+      <map code="0xe0e" name="thai8"/><!-- THAI CHARACTER DO CHADA -->
+      <map code="0xe0f" name="thai109"/><!-- THAI CHARACTER TO PATAK -->
+      <map code="0xe10" name="thai104"/><!-- THAI CHARACTER THO THAN -->
+      <map code="0xe11" name="thai101"/><!-- THAI CHARACTER THO NANGMONTHO -->
+      <map code="0xe12" name="thai102"/><!-- THAI CHARACTER THO PHUTHAO -->
+      <map code="0xe13" name="thai57"/><!-- THAI CHARACTER NO NEN -->
+      <map code="0xe14" name="thai10"/><!-- THAI CHARACTER DO DEK -->
+      <map code="0xe15" name="thai111"/><!-- THAI CHARACTER TO TAO -->
+      <map code="0xe16" name="thai107"/><!-- THAI CHARACTER THO THUNG -->
+      <map code="0xe17" name="thai103"/><!-- THAI CHARACTER THO THAHAN -->
+      <map code="0xe18" name="thai106"/><!-- THAI CHARACTER THO THONG -->
+      <map code="0xe19" name="thai58"/><!-- THAI CHARACTER NO NU -->
+      <map code="0xe1a" name="thai3"/><!-- THAI CHARACTER BO BAIMAI -->
+      <map code="0xe1b" name="thai67"/><!-- THAI CHARACTER PO PLA -->
+      <map code="0xe1c" name="thai65"/><!-- THAI CHARACTER PHO PHUNG -->
+      <map code="0xe1d" name="thai13"/><!-- THAI CHARACTER FO FA -->
+      <map code="0xe1e" name="thai64"/><!-- THAI CHARACTER PHO PHAN -->
+      <map code="0xe1f" name="thai14"/><!-- THAI CHARACTER FO FAN -->
+      <map code="0xe20" name="thai66"/><!-- THAI CHARACTER PHO SAMPHAO -->
+      <map code="0xe21" name="thai52"/><!-- THAI CHARACTER MO MA -->
+      <map code="0xe22" name="thai118"/><!-- THAI CHARACTER YO YAK -->
+      <map code="0xe23" name="thai68"/><!-- THAI CHARACTER RO RUA -->
+      <map code="0xe24" name="thai69"/><!-- THAI CHARACTER RU -->
+      <map code="0xe25" name="thai29"/><!-- THAI CHARACTER LO LING -->
+      <map code="0xe26" name="thai30"/><!-- THAI CHARACTER LU -->
+      <map code="0xe27" name="thai116"/><!-- THAI CHARACTER WO WAEN -->
+      <map code="0xe28" name="thai95"/><!-- THAI CHARACTER SO SALA -->
+      <map code="0xe29" name="thai94"/><!-- THAI CHARACTER SO RUSI -->
+      <map code="0xe2a" name="thai97"/><!-- THAI CHARACTER SO SUA -->
+      <map code="0xe2b" name="thai17"/><!-- THAI CHARACTER HO HIP -->
+      <map code="0xe2c" name="thai27"/><!-- THAI CHARACTER LO CHULA -->
+      <map code="0xe2d" name="thai59"/><!-- THAI CHARACTER O ANG -->
+      <map code="0xe2e" name="thai18"/><!-- THAI CHARACTER HO NOKHUK -->
+      <map code="0xe2f" name="thai61"/><!-- THAI CHARACTER PAIYANNOI -->
+      <map code="0xe30" name="thai72"/><!-- THAI CHARACTER SARA A -->
+      <map code="0xe31" name="thai41"/><!-- THAI CHARACTER MAI HAN-AKAT -->
+      <map code="0xe32" name="thai73"/><!-- THAI CHARACTER SARA AA -->
+      <map code="0xe33" name="thai77"/><!-- THAI CHARACTER SARA AM -->
+      <map code="0xe34" name="thai79"/><!-- THAI CHARACTER SARA I -->
+      <map code="0xe35" name="thai81"/><!-- THAI CHARACTER SARA II -->
+      <map code="0xe36" name="thai86"/><!-- THAI CHARACTER SARA UE -->
+      <map code="0xe37" name="thai88"/><!-- THAI CHARACTER SARA UEE -->
+      <map code="0xe38" name="thai84"/><!-- THAI CHARACTER SARA U -->
+      <map code="0xe39" name="thai90"/><!-- THAI CHARACTER SARA UU -->
+      <map code="0xe3a" name="thai62"/><!-- THAI CHARACTER PHINTHU -->
+      <map code="0xe3f" name="thai2"/><!-- THAI CURRENCY SYMBOL BAHT -->
+      <map code="0xe40" name="thai78"/><!-- THAI CHARACTER SARA E -->
+      <map code="0xe41" name="thai74"/><!-- THAI CHARACTER SARA AE -->
+      <map code="0xe42" name="thai83"/><!-- THAI CHARACTER SARA O -->
+      <map code="0xe43" name="thai76"/><!-- THAI CHARACTER SARA AI MAIMUAN -->
+      <map code="0xe44" name="thai75"/><!-- THAI CHARACTER SARA AI MAIMALAI -->
+      <map code="0xe45" name="thai26"/><!-- THAI CHARACTER LAKKHANGYAO -->
+      <map code="0xe46" name="thai51"/><!-- THAI CHARACTER MAIYAMOK -->
+      <map code="0xe47" name="thai49"/><!-- THAI CHARACTER MAITAIKHU -->
+      <map code="0xe48" name="thai38"/><!-- THAI CHARACTER MAI EK -->
+      <map code="0xe49" name="thai43"/><!-- THAI CHARACTER MAI THO -->
+      <map code="0xe4a" name="thai46"/><!-- THAI CHARACTER MAI TRI -->
+      <map code="0xe4b" name="thai35"/><!-- THAI CHARACTER MAI CHATTAWA -->
+      <map code="0xe4c" name="thai98"/><!-- THAI CHARACTER THANTHAKHAT -->
+      <map code="0xe4d" name="thai54"/><!-- THAI CHARACTER NIKHAHIT -->
+      <map code="0xe4e" name="thai117"/><!-- THAI CHARACTER YAMAKKAN -->
+      <map code="0xe4f" name="thai15"/><!-- THAI CHARACTER FONGMAN -->
+      <map code="0xe50" name="thai121"/><!-- THAI DIGIT ZERO -->
+      <map code="0xe51" name="thai60"/><!-- THAI DIGIT ONE -->
+      <map code="0xe52" name="thai112"/><!-- THAI DIGIT TWO -->
+      <map code="0xe53" name="thai108"/><!-- THAI DIGIT THREE -->
+      <map code="0xe54" name="thai16"/><!-- THAI DIGIT FOUR -->
+      <map code="0xe55" name="thai12"/><!-- THAI DIGIT FIVE -->
+      <map code="0xe56" name="thai93"/><!-- THAI DIGIT SIX -->
+      <map code="0xe57" name="thai92"/><!-- THAI DIGIT SEVEN -->
+      <map code="0xe58" name="thai11"/><!-- THAI DIGIT EIGHT -->
+      <map code="0xe59" name="thai56"/><!-- THAI DIGIT NINE -->
+      <map code="0xe5a" name="thai1"/><!-- THAI CHARACTER ANGKHANKHU -->
+      <map code="0xe5b" name="thai24"/><!-- THAI CHARACTER KHOMUT -->
+      <map code="0x200c" name="thai113"/><!-- ZERO WIDTH NON-JOINER -->
+      <map code="0x200d" name="thai114"/><!-- ZERO WIDTH JOINER -->
+      <map code="0x25cc" name="thai115"/><!-- DOTTED CIRCLE -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1200" lsb="188"/>
+    <mtx name="thai1" width="1534" lsb="169"/>
+    <mtx name="thai10" width="1232" lsb="197"/>
+    <mtx name="thai100" width="0" lsb="-172"/>
+    <mtx name="thai101" width="1252" lsb="201"/>
+    <mtx name="thai102" width="1806" lsb="204"/>
+    <mtx name="thai103" width="1218" lsb="173"/>
+    <mtx name="thai104" width="1094" lsb="13"/>
+    <mtx name="thai105" width="1094" lsb="221"/>
+    <mtx name="thai106" width="1088" lsb="171"/>
+    <mtx name="thai107" width="1204" lsb="196"/>
+    <mtx name="thai108" width="1118" lsb="182"/>
+    <mtx name="thai109" width="1206" lsb="40"/>
+    <mtx name="thai11" width="1130" lsb="179"/>
+    <mtx name="thai110" width="1206" lsb="40"/>
+    <mtx name="thai111" width="1272" lsb="205"/>
+    <mtx name="thai112" width="1226" lsb="184"/>
+    <mtx name="thai113" width="0" lsb="-87"/>
+    <mtx name="thai114" width="0" lsb="-87"/>
+    <mtx name="thai115" width="1188" lsb="198"/>
+    <mtx name="thai116" width="984" lsb="86"/>
+    <mtx name="thai117" width="0" lsb="-310"/>
+    <mtx name="thai118" width="1188" lsb="192"/>
+    <mtx name="thai119" width="1818" lsb="196"/>
+    <mtx name="thai12" width="1080" lsb="182"/>
+    <mtx name="thai120" width="1782" lsb="196"/>
+    <mtx name="thai121" width="1140" lsb="185"/>
+    <mtx name="thai13" width="1304" lsb="176"/>
+    <mtx name="thai14" width="1364" lsb="272"/>
+    <mtx name="thai15" width="1190" lsb="189"/>
+    <mtx name="thai16" width="1078" lsb="181"/>
+    <mtx name="thai17" width="1174" lsb="183"/>
+    <mtx name="thai18" width="1120" lsb="185"/>
+    <mtx name="thai19" width="1094" lsb="206"/>
+    <mtx name="thai2" width="1168" lsb="177"/>
+    <mtx name="thai20" width="1242" lsb="167"/>
+    <mtx name="thai21" width="1098" lsb="208"/>
+    <mtx name="thai22" width="1228" lsb="167"/>
+    <mtx name="thai23" width="1196" lsb="152"/>
+    <mtx name="thai24" width="1744" lsb="180"/>
+    <mtx name="thai25" width="1200" lsb="157"/>
+    <mtx name="thai26" width="812" lsb="178"/>
+    <mtx name="thai27" width="1336" lsb="253"/>
+    <mtx name="thai28" width="1298" lsb="231"/>
+    <mtx name="thai29" width="1142" lsb="143"/>
+    <mtx name="thai3" width="1208" lsb="221"/>
+    <mtx name="thai30" width="1206" lsb="40"/>
+    <mtx name="thai31" width="1206" lsb="40"/>
+    <mtx name="thai32" width="1886" lsb="40"/>
+    <mtx name="thai33" width="0" lsb="-851"/>
+    <mtx name="thai34" width="0" lsb="-1429"/>
+    <mtx name="thai35" width="0" lsb="-378"/>
+    <mtx name="thai36" width="0" lsb="-664"/>
+    <mtx name="thai37" width="0" lsb="-132"/>
+    <mtx name="thai38" width="0" lsb="-127"/>
+    <mtx name="thai39" width="0" lsb="-459"/>
+    <mtx name="thai4" width="1064" lsb="229"/>
+    <mtx name="thai40" width="0" lsb="-43"/>
+    <mtx name="thai41" width="0" lsb="-411"/>
+    <mtx name="thai42" width="0" lsb="-743"/>
+    <mtx name="thai43" width="0" lsb="-509"/>
+    <mtx name="thai44" width="0" lsb="-761"/>
+    <mtx name="thai45" width="0" lsb="-215"/>
+    <mtx name="thai46" width="0" lsb="-588"/>
+    <mtx name="thai47" width="0" lsb="-860"/>
+    <mtx name="thai48" width="0" lsb="-257"/>
+    <mtx name="thai49" width="0" lsb="-640"/>
+    <mtx name="thai5" width="1100" lsb="206"/>
+    <mtx name="thai50" width="0" lsb="-852"/>
+    <mtx name="thai51" width="1190" lsb="280"/>
+    <mtx name="thai52" width="1228" lsb="182"/>
+    <mtx name="thai53" width="1074" lsb="198"/>
+    <mtx name="thai54" width="0" lsb="-292"/>
+    <mtx name="thai55" width="0" lsb="-646"/>
+    <mtx name="thai56" width="1008" lsb="182"/>
+    <mtx name="thai57" width="1818" lsb="196"/>
+    <mtx name="thai58" width="1226" lsb="216"/>
+    <mtx name="thai59" width="1148" lsb="185"/>
+    <mtx name="thai6" width="1208" lsb="214"/>
+    <mtx name="thai60" width="1090" lsb="199"/>
+    <mtx name="thai61" width="1038" lsb="169"/>
+    <mtx name="thai62" width="0" lsb="-461"/>
+    <mtx name="thai63" width="0" lsb="-497"/>
+    <mtx name="thai64" width="1390" lsb="275"/>
+    <mtx name="thai65" width="1296" lsb="176"/>
+    <mtx name="thai66" width="1206" lsb="40"/>
+    <mtx name="thai67" width="1210" lsb="221"/>
+    <mtx name="thai68" width="976" lsb="90"/>
+    <mtx name="thai69" width="1204" lsb="196"/>
+    <mtx name="thai7" width="1812" lsb="196"/>
+    <mtx name="thai70" width="1204" lsb="196"/>
+    <mtx name="thai71" width="1884" lsb="196"/>
+    <mtx name="thai72" width="676" lsb="128"/>
+    <mtx name="thai73" width="812" lsb="178"/>
+    <mtx name="thai74" width="1136" lsb="220"/>
+    <mtx name="thai75" width="608" lsb="248"/>
+    <mtx name="thai76" width="578" lsb="200"/>
+    <mtx name="thai77" width="812" lsb="-292"/>
+    <mtx name="thai78" width="590" lsb="220"/>
+    <mtx name="thai79" width="0" lsb="-802"/>
+    <mtx name="thai8" width="1206" lsb="40"/>
+    <mtx name="thai80" width="0" lsb="-922"/>
+    <mtx name="thai81" width="0" lsb="-802"/>
+    <mtx name="thai82" width="0" lsb="-922"/>
+    <mtx name="thai83" width="616" lsb="248"/>
+    <mtx name="thai84" width="0" lsb="-471"/>
+    <mtx name="thai85" width="0" lsb="-512"/>
+    <mtx name="thai86" width="0" lsb="-802"/>
+    <mtx name="thai87" width="0" lsb="-922"/>
+    <mtx name="thai88" width="0" lsb="-802"/>
+    <mtx name="thai89" width="0" lsb="-922"/>
+    <mtx name="thai9" width="1206" lsb="40"/>
+    <mtx name="thai90" width="0" lsb="-810"/>
+    <mtx name="thai91" width="0" lsb="-853"/>
+    <mtx name="thai92" width="1440" lsb="182"/>
+    <mtx name="thai93" width="1040" lsb="163"/>
+    <mtx name="thai94" width="1280" lsb="223"/>
+    <mtx name="thai95" width="1256" lsb="167"/>
+    <mtx name="thai96" width="1112" lsb="216"/>
+    <mtx name="thai97" width="1144" lsb="143"/>
+    <mtx name="thai98" width="0" lsb="-306"/>
+    <mtx name="thai99" width="0" lsb="-700"/>
+  </hmtx>
+
+  <GDEF>
+    <Version value="0x00010002"/>
+    <GlyphClassDef>
+      <ClassDef glyph="thai10" class="1"/>
+      <ClassDef glyph="thai100" class="3"/>
+      <ClassDef glyph="thai101" class="1"/>
+      <ClassDef glyph="thai102" class="1"/>
+      <ClassDef glyph="thai103" class="1"/>
+      <ClassDef glyph="thai104" class="1"/>
+      <ClassDef glyph="thai105" class="1"/>
+      <ClassDef glyph="thai106" class="1"/>
+      <ClassDef glyph="thai107" class="1"/>
+      <ClassDef glyph="thai109" class="1"/>
+      <ClassDef glyph="thai110" class="1"/>
+      <ClassDef glyph="thai111" class="1"/>
+      <ClassDef glyph="thai115" class="1"/>
+      <ClassDef glyph="thai116" class="1"/>
+      <ClassDef glyph="thai117" class="3"/>
+      <ClassDef glyph="thai118" class="1"/>
+      <ClassDef glyph="thai119" class="1"/>
+      <ClassDef glyph="thai120" class="1"/>
+      <ClassDef glyph="thai13" class="1"/>
+      <ClassDef glyph="thai14" class="1"/>
+      <ClassDef glyph="thai17" class="1"/>
+      <ClassDef glyph="thai18" class="1"/>
+      <ClassDef glyph="thai19" class="1"/>
+      <ClassDef glyph="thai20" class="1"/>
+      <ClassDef glyph="thai21" class="1"/>
+      <ClassDef glyph="thai22" class="1"/>
+      <ClassDef glyph="thai23" class="1"/>
+      <ClassDef glyph="thai25" class="1"/>
+      <ClassDef glyph="thai27" class="1"/>
+      <ClassDef glyph="thai28" class="1"/>
+      <ClassDef glyph="thai29" class="1"/>
+      <ClassDef glyph="thai3" class="1"/>
+      <ClassDef glyph="thai30" class="1"/>
+      <ClassDef glyph="thai31" class="1"/>
+      <ClassDef glyph="thai33" class="3"/>
+      <ClassDef glyph="thai34" class="3"/>
+      <ClassDef glyph="thai35" class="3"/>
+      <ClassDef glyph="thai36" class="3"/>
+      <ClassDef glyph="thai37" class="3"/>
+      <ClassDef glyph="thai38" class="3"/>
+      <ClassDef glyph="thai39" class="3"/>
+      <ClassDef glyph="thai4" class="1"/>
+      <ClassDef glyph="thai40" class="3"/>
+      <ClassDef glyph="thai41" class="3"/>
+      <ClassDef glyph="thai42" class="3"/>
+      <ClassDef glyph="thai43" class="3"/>
+      <ClassDef glyph="thai44" class="3"/>
+      <ClassDef glyph="thai45" class="3"/>
+      <ClassDef glyph="thai46" class="3"/>
+      <ClassDef glyph="thai47" class="3"/>
+      <ClassDef glyph="thai48" class="3"/>
+      <ClassDef glyph="thai49" class="3"/>
+      <ClassDef glyph="thai5" class="1"/>
+      <ClassDef glyph="thai50" class="3"/>
+      <ClassDef glyph="thai52" class="1"/>
+      <ClassDef glyph="thai53" class="1"/>
+      <ClassDef glyph="thai54" class="3"/>
+      <ClassDef glyph="thai55" class="3"/>
+      <ClassDef glyph="thai57" class="1"/>
+      <ClassDef glyph="thai58" class="1"/>
+      <ClassDef glyph="thai59" class="1"/>
+      <ClassDef glyph="thai6" class="1"/>
+      <ClassDef glyph="thai62" class="3"/>
+      <ClassDef glyph="thai63" class="3"/>
+      <ClassDef glyph="thai64" class="1"/>
+      <ClassDef glyph="thai65" class="1"/>
+      <ClassDef glyph="thai66" class="1"/>
+      <ClassDef glyph="thai67" class="1"/>
+      <ClassDef glyph="thai68" class="1"/>
+      <ClassDef glyph="thai69" class="1"/>
+      <ClassDef glyph="thai7" class="1"/>
+      <ClassDef glyph="thai70" class="1"/>
+      <ClassDef glyph="thai79" class="3"/>
+      <ClassDef glyph="thai8" class="1"/>
+      <ClassDef glyph="thai80" class="3"/>
+      <ClassDef glyph="thai81" class="3"/>
+      <ClassDef glyph="thai82" class="3"/>
+      <ClassDef glyph="thai84" class="3"/>
+      <ClassDef glyph="thai85" class="3"/>
+      <ClassDef glyph="thai86" class="3"/>
+      <ClassDef glyph="thai87" class="3"/>
+      <ClassDef glyph="thai88" class="3"/>
+      <ClassDef glyph="thai89" class="3"/>
+      <ClassDef glyph="thai9" class="1"/>
+      <ClassDef glyph="thai90" class="3"/>
+      <ClassDef glyph="thai91" class="3"/>
+      <ClassDef glyph="thai94" class="1"/>
+      <ClassDef glyph="thai95" class="1"/>
+      <ClassDef glyph="thai96" class="1"/>
+      <ClassDef glyph="thai97" class="1"/>
+      <ClassDef glyph="thai98" class="3"/>
+      <ClassDef glyph="thai99" class="3"/>
+    </GlyphClassDef>
+    <MarkGlyphSetsDef>
+      <MarkSetTableFormat value="1"/>
+      <!-- MarkSetCount=4 -->
+      <Coverage index="0">
+        <Glyph value="thai34"/>
+      </Coverage>
+      <Coverage index="1">
+        <Glyph value="thai35"/>
+        <Glyph value="thai36"/>
+        <Glyph value="thai37"/>
+        <Glyph value="thai38"/>
+        <Glyph value="thai39"/>
+        <Glyph value="thai40"/>
+        <Glyph value="thai41"/>
+        <Glyph value="thai42"/>
+        <Glyph value="thai43"/>
+        <Glyph value="thai44"/>
+        <Glyph value="thai45"/>
+        <Glyph value="thai46"/>
+        <Glyph value="thai47"/>
+        <Glyph value="thai48"/>
+        <Glyph value="thai49"/>
+        <Glyph value="thai50"/>
+        <Glyph value="thai54"/>
+        <Glyph value="thai55"/>
+        <Glyph value="thai79"/>
+        <Glyph value="thai80"/>
+        <Glyph value="thai81"/>
+        <Glyph value="thai82"/>
+        <Glyph value="thai86"/>
+        <Glyph value="thai87"/>
+        <Glyph value="thai88"/>
+        <Glyph value="thai89"/>
+        <Glyph value="thai98"/>
+        <Glyph value="thai99"/>
+        <Glyph value="thai100"/>
+        <Glyph value="thai117"/>
+      </Coverage>
+      <Coverage index="2">
+        <Glyph value="thai33"/>
+        <Glyph value="thai34"/>
+        <Glyph value="thai62"/>
+        <Glyph value="thai63"/>
+        <Glyph value="thai84"/>
+        <Glyph value="thai85"/>
+        <Glyph value="thai90"/>
+        <Glyph value="thai91"/>
+      </Coverage>
+      <Coverage index="3">
+        <Glyph value="thai35"/>
+        <Glyph value="thai36"/>
+        <Glyph value="thai37"/>
+        <Glyph value="thai38"/>
+        <Glyph value="thai39"/>
+        <Glyph value="thai40"/>
+        <Glyph value="thai41"/>
+        <Glyph value="thai42"/>
+        <Glyph value="thai43"/>
+        <Glyph value="thai44"/>
+        <Glyph value="thai45"/>
+        <Glyph value="thai46"/>
+        <Glyph value="thai47"/>
+        <Glyph value="thai48"/>
+        <Glyph value="thai49"/>
+        <Glyph value="thai50"/>
+        <Glyph value="thai54"/>
+        <Glyph value="thai55"/>
+        <Glyph value="thai79"/>
+        <Glyph value="thai80"/>
+        <Glyph value="thai81"/>
+        <Glyph value="thai82"/>
+        <Glyph value="thai86"/>
+        <Glyph value="thai87"/>
+        <Glyph value="thai88"/>
+        <Glyph value="thai89"/>
+        <Glyph value="thai98"/>
+        <Glyph value="thai99"/>
+        <Glyph value="thai100"/>
+        <Glyph value="thai117"/>
+      </Coverage>
+    </MarkGlyphSetsDef>
+  </GDEF>
+
+  <GSUB>
+    <Version value="0x00010000"/>
+    <ScriptList>
+      <!-- ScriptCount=6 -->
+      <ScriptRecord index="0">
+        <ScriptTag value="DFLT"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="1">
+        <ScriptTag value="cyrl"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="2">
+        <ScriptTag value="dev2"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="3">
+        <ScriptTag value="grek"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="4">
+        <ScriptTag value="latn"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="5">
+        <ScriptTag value="thai"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=4 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+            <FeatureIndex index="2" value="2"/>
+            <FeatureIndex index="3" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+    </ScriptList>
+    <FeatureList>
+      <!-- FeatureCount=4 -->
+      <FeatureRecord index="0">
+        <FeatureTag value="aalt"/>
+        <Feature>
+          <!-- LookupCount=2 -->
+          <LookupListIndex index="0" value="0"/>
+          <LookupListIndex index="1" value="1"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="1">
+        <FeatureTag value="ccmp"/>
+        <Feature>
+          <!-- LookupCount=5 -->
+          <LookupListIndex index="0" value="5"/>
+          <LookupListIndex index="1" value="6"/>
+          <LookupListIndex index="2" value="7"/>
+          <LookupListIndex index="3" value="10"/>
+          <LookupListIndex index="4" value="12"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="2">
+        <FeatureTag value="liga"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="14"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="3">
+        <FeatureTag value="ss01"/>
+        <Feature>
+          <FeatureParamsStylisticSet>
+            <Version value="0"/>
+            <UINameID value="256"/>  <!-- Tailless tho than / yo ying -->
+          </FeatureParamsStylisticSet>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="15"/>
+        </Feature>
+      </FeatureRecord>
+    </FeatureList>
+    <LookupList>
+      <!-- LookupCount=16 -->
+      <Lookup index="0">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai104" out="thai105"/>
+          <Substitution in="thai109" out="thai110"/>
+          <Substitution in="thai119" out="thai120"/>
+          <Substitution in="thai27" out="thai28"/>
+          <Substitution in="thai30" out="thai31"/>
+          <Substitution in="thai41" out="thai42"/>
+          <Substitution in="thai49" out="thai50"/>
+          <Substitution in="thai54" out="thai55"/>
+          <Substitution in="thai62" out="thai63"/>
+          <Substitution in="thai69" out="thai70"/>
+          <Substitution in="thai79" out="thai80"/>
+          <Substitution in="thai8" out="thai9"/>
+          <Substitution in="thai81" out="thai82"/>
+          <Substitution in="thai86" out="thai87"/>
+          <Substitution in="thai88" out="thai89"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="1">
+        <LookupType value="3"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <AlternateSubst index="0">
+          <AlternateSet glyph="thai33">
+            <Alternate glyph="thai34"/>
+            <Alternate glyph="thai84"/>
+            <Alternate glyph="thai90"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai35">
+            <Alternate glyph="thai36"/>
+            <Alternate glyph="thai37"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai38">
+            <Alternate glyph="thai39"/>
+            <Alternate glyph="thai40"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai43">
+            <Alternate glyph="thai44"/>
+            <Alternate glyph="thai45"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai46">
+            <Alternate glyph="thai47"/>
+            <Alternate glyph="thai48"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai84">
+            <Alternate glyph="thai33"/>
+            <Alternate glyph="thai85"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai90">
+            <Alternate glyph="thai33"/>
+            <Alternate glyph="thai91"/>
+          </AlternateSet>
+          <AlternateSet glyph="thai98">
+            <Alternate glyph="thai99"/>
+            <Alternate glyph="thai100"/>
+          </AlternateSet>
+        </AlternateSubst>
+      </Lookup>
+      <Lookup index="2">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai84" out="thai33"/>
+          <Substitution in="thai90" out="thai33"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="3">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai33" out="thai84"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="4">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai33" out="thai90"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="5">
+        <LookupType value="2"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MultipleSubst index="0">
+          <Substitution in="thai77" out="thai54,thai73"/>
+        </MultipleSubst>
+      </Lookup>
+      <Lookup index="6">
+        <LookupType value="5"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <ContextSubst index="0" Format="1">
+          <Coverage>
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </Coverage>
+          <!-- SubRuleSetCount=2 -->
+          <SubRuleSet index="0">
+            <!-- SubRuleCount=1 -->
+            <SubRule index="0">
+              <!-- GlyphCount=2 -->
+              <!-- SubstCount=2 -->
+              <Input index="0" value="thai33"/>
+              <SubstLookupRecord index="0">
+                <SequenceIndex value="0"/>
+                <LookupListIndex value="2"/>
+              </SubstLookupRecord>
+              <SubstLookupRecord index="1">
+                <SequenceIndex value="1"/>
+                <LookupListIndex value="3"/>
+              </SubstLookupRecord>
+            </SubRule>
+          </SubRuleSet>
+          <SubRuleSet index="1">
+            <!-- SubRuleCount=1 -->
+            <SubRule index="0">
+              <!-- GlyphCount=2 -->
+              <!-- SubstCount=2 -->
+              <Input index="0" value="thai33"/>
+              <SubstLookupRecord index="0">
+                <SequenceIndex value="0"/>
+                <LookupListIndex value="2"/>
+              </SubstLookupRecord>
+              <SubstLookupRecord index="1">
+                <SequenceIndex value="1"/>
+                <LookupListIndex value="4"/>
+              </SubstLookupRecord>
+            </SubRule>
+          </SubRuleSet>
+        </ContextSubst>
+      </Lookup>
+      <Lookup index="7">
+        <LookupType value="6"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=8 -->
+        <ChainContextSubst index="0" Format="3">
+          <!-- BacktrackGlyphCount=0 -->
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai8"/>
+            <Glyph value="thai30"/>
+            <Glyph value="thai69"/>
+            <Glyph value="thai104"/>
+            <Glyph value="thai109"/>
+            <Glyph value="thai119"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=1 -->
+          <LookAheadCoverage index="0">
+            <Glyph value="thai62"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </LookAheadCoverage>
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="1" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai9"/>
+            <Glyph value="thai31"/>
+            <Glyph value="thai70"/>
+            <Glyph value="thai110"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai62"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="2" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai42"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai50"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai55"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai80"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai82"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai87"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai89"/>
+            <Glyph value="thai98"/>
+            <Glyph value="thai117"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai98"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="3" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai13"/>
+            <Glyph value="thai14"/>
+            <Glyph value="thai67"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai98"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="9"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="4" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai36"/>
+            <Glyph value="thai39"/>
+            <Glyph value="thai44"/>
+            <Glyph value="thai47"/>
+            <Glyph value="thai99"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai98"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="5" Format="3">
+          <!-- BacktrackGlyphCount=2 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai62"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </BacktrackCoverage>
+          <BacktrackCoverage index="1">
+            <Glyph value="thai13"/>
+            <Glyph value="thai14"/>
+            <Glyph value="thai67"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai98"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="9"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="6" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai42"/>
+            <Glyph value="thai50"/>
+            <Glyph value="thai80"/>
+            <Glyph value="thai82"/>
+            <Glyph value="thai87"/>
+            <Glyph value="thai89"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai41"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai88"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <ChainContextSubst index="7" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai7"/>
+            <Glyph value="thai57"/>
+            <Glyph value="thai102"/>
+            <Glyph value="thai119"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai33"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="8"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+      </Lookup>
+      <Lookup index="8">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai104" out="thai105"/>
+          <Substitution in="thai109" out="thai110"/>
+          <Substitution in="thai119" out="thai120"/>
+          <Substitution in="thai30" out="thai31"/>
+          <Substitution in="thai33" out="thai34"/>
+          <Substitution in="thai35" out="thai37"/>
+          <Substitution in="thai38" out="thai40"/>
+          <Substitution in="thai41" out="thai42"/>
+          <Substitution in="thai43" out="thai45"/>
+          <Substitution in="thai46" out="thai48"/>
+          <Substitution in="thai49" out="thai50"/>
+          <Substitution in="thai62" out="thai63"/>
+          <Substitution in="thai69" out="thai70"/>
+          <Substitution in="thai79" out="thai80"/>
+          <Substitution in="thai8" out="thai9"/>
+          <Substitution in="thai81" out="thai82"/>
+          <Substitution in="thai84" out="thai85"/>
+          <Substitution in="thai86" out="thai87"/>
+          <Substitution in="thai88" out="thai89"/>
+          <Substitution in="thai90" out="thai91"/>
+          <Substitution in="thai98" out="thai100"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="9">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai35" out="thai36"/>
+          <Substitution in="thai38" out="thai39"/>
+          <Substitution in="thai41" out="thai42"/>
+          <Substitution in="thai43" out="thai44"/>
+          <Substitution in="thai46" out="thai47"/>
+          <Substitution in="thai49" out="thai50"/>
+          <Substitution in="thai54" out="thai55"/>
+          <Substitution in="thai79" out="thai80"/>
+          <Substitution in="thai81" out="thai82"/>
+          <Substitution in="thai86" out="thai87"/>
+          <Substitution in="thai88" out="thai89"/>
+          <Substitution in="thai98" out="thai99"/>
+        </SingleSubst>
+      </Lookup>
+      <Lookup index="10">
+        <LookupType value="6"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <ChainContextSubst index="0" Format="3">
+          <!-- BacktrackGlyphCount=0 -->
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai119"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=1 -->
+          <LookAheadCoverage index="0">
+            <Glyph value="thai34"/>
+          </LookAheadCoverage>
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="11"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <MarkFilteringSet value="0"/>
+      </Lookup>
+      <Lookup index="11">
+        <LookupType value="1"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai119" out="thai120"/>
+        </SingleSubst>
+        <MarkFilteringSet value="0"/>
+      </Lookup>
+      <Lookup index="12">
+        <LookupType value="6"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <ChainContextSubst index="0" Format="3">
+          <!-- BacktrackGlyphCount=0 -->
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai27"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=1 -->
+          <LookAheadCoverage index="0">
+            <Glyph value="thai35"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai98"/>
+            <Glyph value="thai117"/>
+          </LookAheadCoverage>
+          <!-- SubstCount=1 -->
+          <SubstLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="13"/>
+          </SubstLookupRecord>
+        </ChainContextSubst>
+        <MarkFilteringSet value="1"/>
+      </Lookup>
+      <Lookup index="13">
+        <LookupType value="1"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai27" out="thai28"/>
+        </SingleSubst>
+        <MarkFilteringSet value="1"/>
+      </Lookup>
+      <Lookup index="14">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <LigatureSubst index="0">
+          <LigatureSet glyph="thai30">
+            <Ligature components="thai26" glyph="thai32"/>
+          </LigatureSet>
+          <LigatureSet glyph="thai69">
+            <Ligature components="thai26" glyph="thai71"/>
+          </LigatureSet>
+        </LigatureSubst>
+      </Lookup>
+      <Lookup index="15">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SingleSubst index="0">
+          <Substitution in="thai104" out="thai105"/>
+          <Substitution in="thai119" out="thai120"/>
+        </SingleSubst>
+      </Lookup>
+    </LookupList>
+  </GSUB>
+
+  <GPOS>
+    <Version value="0x00010000"/>
+    <ScriptList>
+      <!-- ScriptCount=6 -->
+      <ScriptRecord index="0">
+        <ScriptTag value="DFLT"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="1">
+        <ScriptTag value="cyrl"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="2">
+        <ScriptTag value="dev2"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="3">
+        <ScriptTag value="grek"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="4">
+        <ScriptTag value="latn"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=3 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="2"/>
+            <FeatureIndex index="2" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+      <ScriptRecord index="5">
+        <ScriptTag value="thai"/>
+        <Script>
+          <DefaultLangSys>
+            <ReqFeatureIndex value="65535"/>
+            <!-- FeatureCount=4 -->
+            <FeatureIndex index="0" value="0"/>
+            <FeatureIndex index="1" value="1"/>
+            <FeatureIndex index="2" value="2"/>
+            <FeatureIndex index="3" value="3"/>
+          </DefaultLangSys>
+          <!-- LangSysCount=0 -->
+        </Script>
+      </ScriptRecord>
+    </ScriptList>
+    <FeatureList>
+      <!-- FeatureCount=4 -->
+      <FeatureRecord index="0">
+        <FeatureTag value="dist"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="1"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="1">
+        <FeatureTag value="kern"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="3"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="2">
+        <FeatureTag value="mark"/>
+        <Feature>
+          <!-- LookupCount=1 -->
+          <LookupListIndex index="0" value="0"/>
+        </Feature>
+      </FeatureRecord>
+      <FeatureRecord index="3">
+        <FeatureTag value="mkmk"/>
+        <Feature>
+          <!-- LookupCount=2 -->
+          <LookupListIndex index="0" value="4"/>
+          <LookupListIndex index="1" value="5"/>
+        </Feature>
+      </FeatureRecord>
+    </FeatureList>
+    <LookupList>
+      <!-- LookupCount=6 -->
+      <Lookup index="0">
+        <LookupType value="4"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <MarkBasePos index="0" Format="1">
+          <MarkCoverage>
+            <Glyph value="thai33"/>
+            <Glyph value="thai34"/>
+            <Glyph value="thai35"/>
+            <Glyph value="thai36"/>
+            <Glyph value="thai37"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai39"/>
+            <Glyph value="thai40"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai42"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai44"/>
+            <Glyph value="thai45"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai47"/>
+            <Glyph value="thai48"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai50"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai55"/>
+            <Glyph value="thai62"/>
+            <Glyph value="thai63"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai80"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai82"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai85"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai87"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai89"/>
+            <Glyph value="thai90"/>
+            <Glyph value="thai91"/>
+            <Glyph value="thai98"/>
+            <Glyph value="thai99"/>
+            <Glyph value="thai100"/>
+            <Glyph value="thai117"/>
+          </MarkCoverage>
+          <BaseCoverage>
+            <Glyph value="thai3"/>
+            <Glyph value="thai4"/>
+            <Glyph value="thai5"/>
+            <Glyph value="thai6"/>
+            <Glyph value="thai7"/>
+            <Glyph value="thai8"/>
+            <Glyph value="thai9"/>
+            <Glyph value="thai10"/>
+            <Glyph value="thai13"/>
+            <Glyph value="thai14"/>
+            <Glyph value="thai17"/>
+            <Glyph value="thai18"/>
+            <Glyph value="thai19"/>
+            <Glyph value="thai20"/>
+            <Glyph value="thai21"/>
+            <Glyph value="thai22"/>
+            <Glyph value="thai23"/>
+            <Glyph value="thai25"/>
+            <Glyph value="thai27"/>
+            <Glyph value="thai28"/>
+            <Glyph value="thai29"/>
+            <Glyph value="thai30"/>
+            <Glyph value="thai31"/>
+            <Glyph value="thai52"/>
+            <Glyph value="thai53"/>
+            <Glyph value="thai57"/>
+            <Glyph value="thai58"/>
+            <Glyph value="thai59"/>
+            <Glyph value="thai64"/>
+            <Glyph value="thai65"/>
+            <Glyph value="thai66"/>
+            <Glyph value="thai67"/>
+            <Glyph value="thai68"/>
+            <Glyph value="thai69"/>
+            <Glyph value="thai70"/>
+            <Glyph value="thai94"/>
+            <Glyph value="thai95"/>
+            <Glyph value="thai96"/>
+            <Glyph value="thai97"/>
+            <Glyph value="thai101"/>
+            <Glyph value="thai102"/>
+            <Glyph value="thai103"/>
+            <Glyph value="thai104"/>
+            <Glyph value="thai105"/>
+            <Glyph value="thai106"/>
+            <Glyph value="thai107"/>
+            <Glyph value="thai109"/>
+            <Glyph value="thai110"/>
+            <Glyph value="thai111"/>
+            <Glyph value="thai115"/>
+            <Glyph value="thai116"/>
+            <Glyph value="thai118"/>
+            <Glyph value="thai119"/>
+            <Glyph value="thai120"/>
+          </BaseCoverage>
+          <!-- ClassCount=2 -->
+          <MarkArray>
+            <!-- MarkCount=38 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-70"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-112"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="9">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-263"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="10">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="11">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1074"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="12">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="13">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="14">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="15">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="16">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="17">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="18">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="19">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="20">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="21">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-219"/>
+                <YCoordinate value="-324"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="22">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="23">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="24">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="25">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="26">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="27">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-219"/>
+                <YCoordinate value="-326"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="28">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="29">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="30">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="31">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-263"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="32">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="33">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-217"/>
+                <YCoordinate value="-326"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="34">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="35">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-381"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="36">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="37">
+              <Class value="1"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </MarkArray>
+          <BaseArray>
+            <!-- BaseCount=54 -->
+            <BaseRecord index="0">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1004"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1233"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="1">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="854"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1093"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="2">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="890"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1142"/>
+                <YCoordinate value="1068"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="3">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1046"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1215"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="4">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1608"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1837"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="5">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="977"/>
+                <YCoordinate value="-378"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1209"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="6">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="987"/>
+                <YCoordinate value="-324"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1209"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="7">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1070"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1243"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="8">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1120"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="997"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="9">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1102"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1143"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="10">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1036"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1231"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="11">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="908"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1125"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="12">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="890"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1119"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="13">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1078"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1245"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="14">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="896"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1125"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="15">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1066"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1233"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="16">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="996"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1223"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="17">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1040"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1207"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="18">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1076"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" empty="1"/>
+            </BaseRecord>
+            <BaseRecord index="19">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1058"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1293"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="20">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="980"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1139"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="21">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="977"/>
+                <YCoordinate value="-378"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1209"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="22">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="987"/>
+                <YCoordinate value="-324"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1217"/>
+                <YCoordinate value="1082"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="23">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1022"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1255"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="24">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="790"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1067"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="25">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1640"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1829"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="26">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1048"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1237"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="27">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="878"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1139"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="28">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1110"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1413"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="29">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1120"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1309"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="30">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1044"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1211"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="31">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1004"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="945"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="32">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="798"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1085"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="33">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="975"/>
+                <YCoordinate value="-378"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1197"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="34">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="985"/>
+                <YCoordinate value="-324"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1215"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="35">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1012"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1263"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="36">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1046"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1245"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="37">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="904"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1175"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="38">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="980"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1169"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="39">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1094"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1261"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="40">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1662"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1889"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="41">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1056"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1223"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="42">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="855"/>
+                <YCoordinate value="-378"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1121"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="43">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="854"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1147"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="44">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="892"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1133"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="45">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1042"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1209"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="46">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="977"/>
+                <YCoordinate value="-378"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1211"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="47">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="987"/>
+                <YCoordinate value="-324"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1209"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="48">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1110"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1275"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="49">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1092"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1281"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="50">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="722"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1015"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="51">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="982"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1215"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="52">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1479"/>
+                <YCoordinate value="-322"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1829"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+            <BaseRecord index="53">
+              <BaseAnchor index="0" Format="1">
+                <XCoordinate value="1584"/>
+                <YCoordinate value="0"/>
+              </BaseAnchor>
+              <BaseAnchor index="1" Format="1">
+                <XCoordinate value="1809"/>
+                <YCoordinate value="1072"/>
+              </BaseAnchor>
+            </BaseRecord>
+          </BaseArray>
+        </MarkBasePos>
+      </Lookup>
+      <Lookup index="1">
+        <LookupType value="8"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <ChainContextPos index="0" Format="3">
+          <!-- BacktrackGlyphCount=1 -->
+          <BacktrackCoverage index="0">
+            <Glyph value="thai33"/>
+          </BacktrackCoverage>
+          <!-- InputGlyphCount=1 -->
+          <InputCoverage index="0">
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </InputCoverage>
+          <!-- LookAheadGlyphCount=0 -->
+          <!-- PosCount=1 -->
+          <PosLookupRecord index="0">
+            <SequenceIndex value="0"/>
+            <LookupListIndex value="2"/>
+          </PosLookupRecord>
+        </ChainContextPos>
+      </Lookup>
+      <Lookup index="2">
+        <LookupType value="1"/>
+        <LookupFlag value="0"/>
+        <!-- SubTableCount=1 -->
+        <SinglePos index="0" Format="1">
+          <Coverage>
+            <Glyph value="thai84"/>
+            <Glyph value="thai90"/>
+          </Coverage>
+          <ValueFormat value="2"/>
+          <Value YPlacement="-300"/>
+        </SinglePos>
+      </Lookup>
+      <Lookup index="3">
+        <LookupType value="2"/>
+        <LookupFlag value="8"/><!-- ignoreMarks -->
+        <!-- SubTableCount=2 -->
+        <PairPos index="0" Format="1">
+          <Coverage>
+            <Glyph value="thai12"/>
+            <Glyph value="thai16"/>
+            <Glyph value="thai56"/>
+            <Glyph value="thai60"/>
+            <Glyph value="thai74"/>
+            <Glyph value="thai75"/>
+            <Glyph value="thai76"/>
+            <Glyph value="thai78"/>
+            <Glyph value="thai83"/>
+            <Glyph value="thai121"/>
+          </Coverage>
+          <ValueFormat1 value="4"/>
+          <ValueFormat2 value="0"/>
+          <!-- PairSetCount=10 -->
+          <PairSet index="0">
+            <!-- PairValueCount=1 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai11"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="1">
+            <!-- PairValueCount=1 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai11"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="2">
+            <!-- PairValueCount=6 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai11"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai12"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai16"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai60"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai93"/>
+              <Value1 XAdvance="20"/>
+            </PairValueRecord>
+            <PairValueRecord index="5">
+              <SecondGlyph value="thai121"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="3">
+            <!-- PairValueCount=1 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai93"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="4">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai53"/>
+              <Value1 XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai68"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai106"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai116"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai118"/>
+              <Value1 XAdvance="-60"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="5">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai53"/>
+              <Value1 XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai68"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai106"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai116"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai118"/>
+              <Value1 XAdvance="-60"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="6">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai53"/>
+              <Value1 XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai68"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai106"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai116"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai118"/>
+              <Value1 XAdvance="-60"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="7">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai53"/>
+              <Value1 XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai68"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai106"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai116"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai118"/>
+              <Value1 XAdvance="-60"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="8">
+            <!-- PairValueCount=5 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai53"/>
+              <Value1 XAdvance="-80"/>
+            </PairValueRecord>
+            <PairValueRecord index="1">
+              <SecondGlyph value="thai68"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="2">
+              <SecondGlyph value="thai106"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+            <PairValueRecord index="3">
+              <SecondGlyph value="thai116"/>
+              <Value1 XAdvance="-20"/>
+            </PairValueRecord>
+            <PairValueRecord index="4">
+              <SecondGlyph value="thai118"/>
+              <Value1 XAdvance="-60"/>
+            </PairValueRecord>
+          </PairSet>
+          <PairSet index="9">
+            <!-- PairValueCount=1 -->
+            <PairValueRecord index="0">
+              <SecondGlyph value="thai93"/>
+              <Value1 XAdvance="-40"/>
+            </PairValueRecord>
+          </PairSet>
+        </PairPos>
+        <PairPos index="1" Format="2">
+          <Coverage>
+            <Glyph value="thai12"/>
+            <Glyph value="thai16"/>
+            <Glyph value="thai74"/>
+            <Glyph value="thai75"/>
+            <Glyph value="thai76"/>
+            <Glyph value="thai78"/>
+            <Glyph value="thai83"/>
+          </Coverage>
+          <ValueFormat1 value="4"/>
+          <ValueFormat2 value="0"/>
+          <ClassDef1>
+            <ClassDef glyph="thai12" class="1"/>
+            <ClassDef glyph="thai16" class="1"/>
+          </ClassDef1>
+          <ClassDef2>
+            <ClassDef glyph="thai10" class="6"/>
+            <ClassDef glyph="thai101" class="8"/>
+            <ClassDef glyph="thai102" class="6"/>
+            <ClassDef glyph="thai104" class="5"/>
+            <ClassDef glyph="thai105" class="5"/>
+            <ClassDef glyph="thai107" class="1"/>
+            <ClassDef glyph="thai111" class="6"/>
+            <ClassDef glyph="thai119" class="1"/>
+            <ClassDef glyph="thai120" class="1"/>
+            <ClassDef glyph="thai121" class="11"/>
+            <ClassDef glyph="thai14" class="7"/>
+            <ClassDef glyph="thai18" class="10"/>
+            <ClassDef glyph="thai19" class="2"/>
+            <ClassDef glyph="thai20" class="4"/>
+            <ClassDef glyph="thai21" class="2"/>
+            <ClassDef glyph="thai22" class="4"/>
+            <ClassDef glyph="thai23" class="8"/>
+            <ClassDef glyph="thai27" class="7"/>
+            <ClassDef glyph="thai29" class="9"/>
+            <ClassDef glyph="thai3" class="3"/>
+            <ClassDef glyph="thai4" class="5"/>
+            <ClassDef glyph="thai5" class="2"/>
+            <ClassDef glyph="thai57" class="1"/>
+            <ClassDef glyph="thai58" class="12"/>
+            <ClassDef glyph="thai59" class="10"/>
+            <ClassDef glyph="thai6" class="3"/>
+            <ClassDef glyph="thai60" class="11"/>
+            <ClassDef glyph="thai64" class="7"/>
+            <ClassDef glyph="thai67" class="3"/>
+            <ClassDef glyph="thai69" class="1"/>
+            <ClassDef glyph="thai7" class="1"/>
+            <ClassDef glyph="thai70" class="1"/>
+            <ClassDef glyph="thai71" class="1"/>
+            <ClassDef glyph="thai94" class="3"/>
+            <ClassDef glyph="thai95" class="4"/>
+            <ClassDef glyph="thai96" class="2"/>
+            <ClassDef glyph="thai97" class="9"/>
+          </ClassDef2>
+          <!-- Class1Count=2 -->
+          <!-- Class2Count=13 -->
+          <Class1Record index="0">
+            <Class2Record index="0">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="1">
+              <Value1 XAdvance="-30"/>
+            </Class2Record>
+            <Class2Record index="2">
+              <Value1 XAdvance="-24"/>
+            </Class2Record>
+            <Class2Record index="3">
+              <Value1 XAdvance="-22"/>
+            </Class2Record>
+            <Class2Record index="4">
+              <Value1 XAdvance="-20"/>
+            </Class2Record>
+            <Class2Record index="5">
+              <Value1 XAdvance="-58"/>
+            </Class2Record>
+            <Class2Record index="6">
+              <Value1 XAdvance="-20"/>
+            </Class2Record>
+            <Class2Record index="7">
+              <Value1 XAdvance="-38"/>
+            </Class2Record>
+            <Class2Record index="8">
+              <Value1 XAdvance="-20"/>
+            </Class2Record>
+            <Class2Record index="9">
+              <Value1 XAdvance="-20"/>
+            </Class2Record>
+            <Class2Record index="10">
+              <Value1 XAdvance="-20"/>
+            </Class2Record>
+            <Class2Record index="11">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="12">
+              <Value1 XAdvance="-12"/>
+            </Class2Record>
+          </Class1Record>
+          <Class1Record index="1">
+            <Class2Record index="0">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="1">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="2">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="3">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="4">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="5">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="6">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="7">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="8">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="9">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="10">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+            <Class2Record index="11">
+              <Value1 XAdvance="-40"/>
+            </Class2Record>
+            <Class2Record index="12">
+              <Value1 XAdvance="0"/>
+            </Class2Record>
+          </Class1Record>
+        </PairPos>
+      </Lookup>
+      <Lookup index="4">
+        <LookupType value="6"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <MarkMarkPos index="0" Format="1">
+          <Mark1Coverage>
+            <Glyph value="thai33"/>
+            <Glyph value="thai34"/>
+            <Glyph value="thai62"/>
+            <Glyph value="thai63"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai85"/>
+            <Glyph value="thai90"/>
+            <Glyph value="thai91"/>
+          </Mark1Coverage>
+          <Mark2Coverage>
+            <Glyph value="thai62"/>
+            <Glyph value="thai63"/>
+            <Glyph value="thai84"/>
+            <Glyph value="thai85"/>
+            <Glyph value="thai90"/>
+            <Glyph value="thai91"/>
+          </Mark2Coverage>
+          <!-- ClassCount=1 -->
+          <Mark1Array>
+            <!-- MarkCount=8 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-70"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-112"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-219"/>
+                <YCoordinate value="-324"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-219"/>
+                <YCoordinate value="-326"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-178"/>
+                <YCoordinate value="0"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-217"/>
+                <YCoordinate value="-326"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </Mark1Array>
+          <Mark2Array>
+            <!-- Mark2Count=6 -->
+            <Mark2Record index="0">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-244"/>
+                <YCoordinate value="-372"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="1">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-281"/>
+                <YCoordinate value="-686"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="2">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-274"/>
+                <YCoordinate value="-542"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="3">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-311"/>
+                <YCoordinate value="-846"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="4">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-271"/>
+                <YCoordinate value="-530"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="5">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-309"/>
+                <YCoordinate value="-846"/>
+              </Mark2Anchor>
+            </Mark2Record>
+          </Mark2Array>
+        </MarkMarkPos>
+        <MarkFilteringSet value="2"/>
+      </Lookup>
+      <Lookup index="5">
+        <LookupType value="6"/>
+        <LookupFlag value="16"/><!-- useMarkFilteringSet -->
+        <!-- SubTableCount=1 -->
+        <MarkMarkPos index="0" Format="1">
+          <Mark1Coverage>
+            <Glyph value="thai35"/>
+            <Glyph value="thai36"/>
+            <Glyph value="thai37"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai39"/>
+            <Glyph value="thai40"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai42"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai44"/>
+            <Glyph value="thai45"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai47"/>
+            <Glyph value="thai48"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai50"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai55"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai80"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai82"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai87"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai89"/>
+            <Glyph value="thai98"/>
+            <Glyph value="thai99"/>
+            <Glyph value="thai100"/>
+            <Glyph value="thai117"/>
+          </Mark1Coverage>
+          <Mark2Coverage>
+            <Glyph value="thai35"/>
+            <Glyph value="thai36"/>
+            <Glyph value="thai37"/>
+            <Glyph value="thai38"/>
+            <Glyph value="thai39"/>
+            <Glyph value="thai40"/>
+            <Glyph value="thai41"/>
+            <Glyph value="thai42"/>
+            <Glyph value="thai43"/>
+            <Glyph value="thai44"/>
+            <Glyph value="thai45"/>
+            <Glyph value="thai46"/>
+            <Glyph value="thai47"/>
+            <Glyph value="thai48"/>
+            <Glyph value="thai49"/>
+            <Glyph value="thai50"/>
+            <Glyph value="thai54"/>
+            <Glyph value="thai55"/>
+            <Glyph value="thai79"/>
+            <Glyph value="thai80"/>
+            <Glyph value="thai81"/>
+            <Glyph value="thai82"/>
+            <Glyph value="thai86"/>
+            <Glyph value="thai87"/>
+            <Glyph value="thai88"/>
+            <Glyph value="thai89"/>
+            <Glyph value="thai98"/>
+            <Glyph value="thai99"/>
+            <Glyph value="thai100"/>
+            <Glyph value="thai117"/>
+          </Mark2Coverage>
+          <!-- ClassCount=1 -->
+          <Mark1Array>
+            <!-- MarkCount=30 -->
+            <MarkRecord index="0">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="1">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="2">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="3">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="4">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="5">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="6">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="7">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-263"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="8">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="9">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1074"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="10">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="11">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="12">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="13">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="14">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="15">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="16">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="17">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-267"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="18">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="19">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="20">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="21">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="22">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="23">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-265"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="24">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="25">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-263"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="26">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="27">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="-381"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="28">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </MarkAnchor>
+            </MarkRecord>
+            <MarkRecord index="29">
+              <Class value="0"/>
+              <MarkAnchor Format="1">
+                <XCoordinate value="11"/>
+                <YCoordinate value="1072"/>
+              </MarkAnchor>
+            </MarkRecord>
+          </Mark1Array>
+          <Mark2Array>
+            <!-- Mark2Count=30 -->
+            <Mark2Record index="0">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-22"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="1">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-310"/>
+                <YCoordinate value="1688"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="2">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="178"/>
+                <YCoordinate value="2018"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="3">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="120"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="4">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-214"/>
+                <YCoordinate value="1688"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="5">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="178"/>
+                <YCoordinate value="2018"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="6">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="134"/>
+                <YCoordinate value="1430"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="7">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-294"/>
+                <YCoordinate value="1464"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="8">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-86"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="9">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-258"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="10">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="178"/>
+                <YCoordinate value="2018"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="11">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-102"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="12">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-382"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="13">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="178"/>
+                <YCoordinate value="2018"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="14">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-94"/>
+                <YCoordinate value="1690"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="15">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-343"/>
+                <YCoordinate value="1648"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="16">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="36"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="17">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-316"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="18">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="73"/>
+                <YCoordinate value="1426"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="19">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-203"/>
+                <YCoordinate value="1426"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="20">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="94"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="21">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-182"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="22">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="36"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="23">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-182"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="24">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-36"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="25">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-302"/>
+                <YCoordinate value="1544"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="26">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="56"/>
+                <YCoordinate value="1542"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="27">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="-355"/>
+                <YCoordinate value="1434"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="28">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="178"/>
+                <YCoordinate value="2020"/>
+              </Mark2Anchor>
+            </Mark2Record>
+            <Mark2Record index="29">
+              <Mark2Anchor index="0" Format="1">
+                <XCoordinate value="60"/>
+                <YCoordinate value="1532"/>
+              </Mark2Anchor>
+            </Mark2Record>
+          </Mark2Array>
+        </MarkMarkPos>
+        <MarkFilteringSet value="3"/>
+      </Lookup>
+    </LookupList>
+  </GPOS>
+
+</ttFont>

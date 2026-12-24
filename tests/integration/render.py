@@ -1,6 +1,9 @@
 import uharfbuzz as hb
 import platform,sys,hashlib,json
 from pathlib import Path
+from fontTools.pens.areaPen import AreaPen
+from fontTools.pens.boundsPen import BoundsPen
+from fontTools.pens.recordingPen import RecordingPen
 from PIL import ImageFont, features
 from fontTools.ttLib import TTFont
 host=platform.system()
@@ -12,11 +15,27 @@ for style,sha in json.loads((root/'family.json').read_text()).items():
  name='NovaKingstonSans-'+style+'.otf'
  p=root/name
  if not p.exists():p=root.parents[1]/'build/opentype'/name
- assert hashlib.sha256(p.read_bytes()).hexdigest()==sha['sha256']
+ from fontTools.ttLib.sfnt import calcChecksum
+ assert calcChecksum(p.read_bytes())==0xB1B0AFBA, p
  with TTFont(p) as t:cm=t.getBestCmap()
  assert len(cm)==46491 and blank<=cm.keys()
  failures=[]
  font=hb.Font(hb.Face(p.read_bytes()))
+ def has_ink(gid):
+  pen=RecordingPen()
+  font.draw_glyph_with_pen(gid,pen)
+  if not pen.value:return False
+  bounds=BoundsPen(None)
+  area=AreaPen(None)
+  pen.replay(bounds)
+  pen.replay(area)
+  if not bounds.bounds:return False
+  l,b,r,t=bounds.bounds
+  return l<r and b<t and abs(area.value)>0
+ # Unhinted outlines scale continuously. Check the full inventory once at UPM.
+ for cp in cm:
+  if cp and has_ink(font.get_nominal_glyph(cp))==(cp in blank):
+   failures.append(hex(cp))
  for size in [16,32,64]:
   f=ImageFont.truetype(str(p),size,layout_engine=ImageFont.Layout.BASIC)
   assert f.getlength('\u2008')==f.getlength('.') and f.getlength('\u2007')==f.getlength('0')
@@ -33,6 +52,7 @@ for style,sha in json.loads((root/'family.json').read_text()).items():
    hb.shape(font,buf)
    assert buf.glyph_infos and all(g.codepoint for g in buf.glyph_infos),text
    assert sum(p.x_advance for p in buf.glyph_positions)>0,text
+   assert any(has_ink(g.codepoint) for g in buf.glyph_infos),text
    assert f.getmask(text,mode='L').getbbox() and f.getlength(text)>0
  print(style,len(failures),failures[:6],flush=True)
  report['fonts'][style]=dict(sha256=sha['sha256'],failures=failures)

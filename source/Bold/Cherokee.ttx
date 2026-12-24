@@ -1,0 +1,709 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="cherokee5024"/>
+    <GlyphID id="2" name="cherokee5025"/>
+    <GlyphID id="3" name="cherokee5026"/>
+    <GlyphID id="4" name="cherokee5027"/>
+    <GlyphID id="5" name="cherokee5028"/>
+    <GlyphID id="6" name="cherokee5029"/>
+    <GlyphID id="7" name="cherokee5030"/>
+    <GlyphID id="8" name="cherokee5031"/>
+    <GlyphID id="9" name="cherokee5032"/>
+    <GlyphID id="10" name="cherokee5033"/>
+    <GlyphID id="11" name="cherokee5034"/>
+    <GlyphID id="12" name="cherokee5035"/>
+    <GlyphID id="13" name="cherokee5036"/>
+    <GlyphID id="14" name="cherokee5037"/>
+    <GlyphID id="15" name="cherokee5038"/>
+    <GlyphID id="16" name="cherokee5039"/>
+    <GlyphID id="17" name="cherokee5040"/>
+    <GlyphID id="18" name="cherokee5041"/>
+    <GlyphID id="19" name="cherokee5042"/>
+    <GlyphID id="20" name="cherokee5043"/>
+    <GlyphID id="21" name="cherokee5044"/>
+    <GlyphID id="22" name="cherokee5045"/>
+    <GlyphID id="23" name="cherokee5046"/>
+    <GlyphID id="24" name="cherokee5047"/>
+    <GlyphID id="25" name="cherokee5048"/>
+    <GlyphID id="26" name="cherokee5049"/>
+    <GlyphID id="27" name="cherokee5050"/>
+    <GlyphID id="28" name="cherokee5051"/>
+    <GlyphID id="29" name="cherokee5052"/>
+    <GlyphID id="30" name="cherokee5053"/>
+    <GlyphID id="31" name="cherokee5054"/>
+    <GlyphID id="32" name="cherokee5055"/>
+    <GlyphID id="33" name="cherokee5056"/>
+    <GlyphID id="34" name="cherokee5057"/>
+    <GlyphID id="35" name="cherokee5058"/>
+    <GlyphID id="36" name="cherokee5059"/>
+    <GlyphID id="37" name="cherokee5060"/>
+    <GlyphID id="38" name="cherokee5061"/>
+    <GlyphID id="39" name="cherokee5062"/>
+    <GlyphID id="40" name="cherokee5063"/>
+    <GlyphID id="41" name="cherokee5064"/>
+    <GlyphID id="42" name="cherokee5065"/>
+    <GlyphID id="43" name="cherokee5066"/>
+    <GlyphID id="44" name="cherokee5067"/>
+    <GlyphID id="45" name="cherokee5068"/>
+    <GlyphID id="46" name="cherokee5069"/>
+    <GlyphID id="47" name="cherokee5070"/>
+    <GlyphID id="48" name="cherokee5071"/>
+    <GlyphID id="49" name="cherokee5072"/>
+    <GlyphID id="50" name="cherokee5073"/>
+    <GlyphID id="51" name="cherokee5074"/>
+    <GlyphID id="52" name="cherokee5075"/>
+    <GlyphID id="53" name="cherokee5076"/>
+    <GlyphID id="54" name="cherokee5077"/>
+    <GlyphID id="55" name="cherokee5078"/>
+    <GlyphID id="56" name="cherokee5079"/>
+    <GlyphID id="57" name="cherokee5080"/>
+    <GlyphID id="58" name="cherokee5081"/>
+    <GlyphID id="59" name="cherokee5082"/>
+    <GlyphID id="60" name="cherokee5083"/>
+    <GlyphID id="61" name="cherokee5084"/>
+    <GlyphID id="62" name="cherokee5085"/>
+    <GlyphID id="63" name="cherokee5086"/>
+    <GlyphID id="64" name="cherokee5087"/>
+    <GlyphID id="65" name="cherokee5088"/>
+    <GlyphID id="66" name="cherokee5089"/>
+    <GlyphID id="67" name="cherokee5090"/>
+    <GlyphID id="68" name="cherokee5091"/>
+    <GlyphID id="69" name="cherokee5092"/>
+    <GlyphID id="70" name="cherokee5093"/>
+    <GlyphID id="71" name="cherokee5094"/>
+    <GlyphID id="72" name="cherokee5095"/>
+    <GlyphID id="73" name="cherokee5096"/>
+    <GlyphID id="74" name="cherokee5097"/>
+    <GlyphID id="75" name="cherokee5098"/>
+    <GlyphID id="76" name="cherokee5099"/>
+    <GlyphID id="77" name="cherokee5100"/>
+    <GlyphID id="78" name="cherokee5101"/>
+    <GlyphID id="79" name="cherokee5102"/>
+    <GlyphID id="80" name="cherokee5103"/>
+    <GlyphID id="81" name="cherokee5104"/>
+    <GlyphID id="82" name="cherokee5105"/>
+    <GlyphID id="83" name="cherokee5106"/>
+    <GlyphID id="84" name="cherokee5107"/>
+    <GlyphID id="85" name="cherokee5108"/>
+    <GlyphID id="86" name="cherokee5109"/>
+    <GlyphID id="87" name="cherokee5112"/>
+    <GlyphID id="88" name="cherokee5113"/>
+    <GlyphID id="89" name="cherokee5114"/>
+    <GlyphID id="90" name="cherokee5115"/>
+    <GlyphID id="91" name="cherokee5116"/>
+    <GlyphID id="92" name="cherokee5117"/>
+    <GlyphID id="93" name="cherokee43888"/>
+    <GlyphID id="94" name="cherokee43889"/>
+    <GlyphID id="95" name="cherokee43890"/>
+    <GlyphID id="96" name="cherokee43891"/>
+    <GlyphID id="97" name="cherokee43892"/>
+    <GlyphID id="98" name="cherokee43893"/>
+    <GlyphID id="99" name="cherokee43894"/>
+    <GlyphID id="100" name="cherokee43895"/>
+    <GlyphID id="101" name="cherokee43896"/>
+    <GlyphID id="102" name="cherokee43897"/>
+    <GlyphID id="103" name="cherokee43898"/>
+    <GlyphID id="104" name="cherokee43899"/>
+    <GlyphID id="105" name="cherokee43900"/>
+    <GlyphID id="106" name="cherokee43901"/>
+    <GlyphID id="107" name="cherokee43902"/>
+    <GlyphID id="108" name="cherokee43903"/>
+    <GlyphID id="109" name="cherokee43904"/>
+    <GlyphID id="110" name="cherokee43905"/>
+    <GlyphID id="111" name="cherokee43906"/>
+    <GlyphID id="112" name="cherokee43907"/>
+    <GlyphID id="113" name="cherokee43908"/>
+    <GlyphID id="114" name="cherokee43909"/>
+    <GlyphID id="115" name="cherokee43910"/>
+    <GlyphID id="116" name="cherokee43911"/>
+    <GlyphID id="117" name="cherokee43912"/>
+    <GlyphID id="118" name="cherokee43913"/>
+    <GlyphID id="119" name="cherokee43914"/>
+    <GlyphID id="120" name="cherokee43915"/>
+    <GlyphID id="121" name="cherokee43916"/>
+    <GlyphID id="122" name="cherokee43917"/>
+    <GlyphID id="123" name="cherokee43918"/>
+    <GlyphID id="124" name="cherokee43919"/>
+    <GlyphID id="125" name="cherokee43920"/>
+    <GlyphID id="126" name="cherokee43921"/>
+    <GlyphID id="127" name="cherokee43922"/>
+    <GlyphID id="128" name="cherokee43923"/>
+    <GlyphID id="129" name="cherokee43924"/>
+    <GlyphID id="130" name="cherokee43925"/>
+    <GlyphID id="131" name="cherokee43926"/>
+    <GlyphID id="132" name="cherokee43927"/>
+    <GlyphID id="133" name="cherokee43928"/>
+    <GlyphID id="134" name="cherokee43929"/>
+    <GlyphID id="135" name="cherokee43930"/>
+    <GlyphID id="136" name="cherokee43931"/>
+    <GlyphID id="137" name="cherokee43932"/>
+    <GlyphID id="138" name="cherokee43933"/>
+    <GlyphID id="139" name="cherokee43934"/>
+    <GlyphID id="140" name="cherokee43935"/>
+    <GlyphID id="141" name="cherokee43936"/>
+    <GlyphID id="142" name="cherokee43937"/>
+    <GlyphID id="143" name="cherokee43938"/>
+    <GlyphID id="144" name="cherokee43939"/>
+    <GlyphID id="145" name="cherokee43940"/>
+    <GlyphID id="146" name="cherokee43941"/>
+    <GlyphID id="147" name="cherokee43942"/>
+    <GlyphID id="148" name="cherokee43943"/>
+    <GlyphID id="149" name="cherokee43944"/>
+    <GlyphID id="150" name="cherokee43945"/>
+    <GlyphID id="151" name="cherokee43946"/>
+    <GlyphID id="152" name="cherokee43947"/>
+    <GlyphID id="153" name="cherokee43948"/>
+    <GlyphID id="154" name="cherokee43949"/>
+    <GlyphID id="155" name="cherokee43950"/>
+    <GlyphID id="156" name="cherokee43951"/>
+    <GlyphID id="157" name="cherokee43952"/>
+    <GlyphID id="158" name="cherokee43953"/>
+    <GlyphID id="159" name="cherokee43954"/>
+    <GlyphID id="160" name="cherokee43955"/>
+    <GlyphID id="161" name="cherokee43956"/>
+    <GlyphID id="162" name="cherokee43957"/>
+    <GlyphID id="163" name="cherokee43958"/>
+    <GlyphID id="164" name="cherokee43959"/>
+    <GlyphID id="165" name="cherokee43960"/>
+    <GlyphID id="166" name="cherokee43961"/>
+    <GlyphID id="167" name="cherokee43962"/>
+    <GlyphID id="168" name="cherokee43963"/>
+    <GlyphID id="169" name="cherokee43964"/>
+    <GlyphID id="170" name="cherokee43965"/>
+    <GlyphID id="171" name="cherokee43966"/>
+    <GlyphID id="172" name="cherokee43967"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+      <map code="0x13a0" name="cherokee5024"/><!-- CHEROKEE LETTER A -->
+      <map code="0x13a1" name="cherokee5025"/><!-- CHEROKEE LETTER E -->
+      <map code="0x13a2" name="cherokee5026"/><!-- CHEROKEE LETTER I -->
+      <map code="0x13a3" name="cherokee5027"/><!-- CHEROKEE LETTER O -->
+      <map code="0x13a4" name="cherokee5028"/><!-- CHEROKEE LETTER U -->
+      <map code="0x13a5" name="cherokee5029"/><!-- CHEROKEE LETTER V -->
+      <map code="0x13a6" name="cherokee5030"/><!-- CHEROKEE LETTER GA -->
+      <map code="0x13a7" name="cherokee5031"/><!-- CHEROKEE LETTER KA -->
+      <map code="0x13a8" name="cherokee5032"/><!-- CHEROKEE LETTER GE -->
+      <map code="0x13a9" name="cherokee5033"/><!-- CHEROKEE LETTER GI -->
+      <map code="0x13aa" name="cherokee5034"/><!-- CHEROKEE LETTER GO -->
+      <map code="0x13ab" name="cherokee5035"/><!-- CHEROKEE LETTER GU -->
+      <map code="0x13ac" name="cherokee5036"/><!-- CHEROKEE LETTER GV -->
+      <map code="0x13ad" name="cherokee5037"/><!-- CHEROKEE LETTER HA -->
+      <map code="0x13ae" name="cherokee5038"/><!-- CHEROKEE LETTER HE -->
+      <map code="0x13af" name="cherokee5039"/><!-- CHEROKEE LETTER HI -->
+      <map code="0x13b0" name="cherokee5040"/><!-- CHEROKEE LETTER HO -->
+      <map code="0x13b1" name="cherokee5041"/><!-- CHEROKEE LETTER HU -->
+      <map code="0x13b2" name="cherokee5042"/><!-- CHEROKEE LETTER HV -->
+      <map code="0x13b3" name="cherokee5043"/><!-- CHEROKEE LETTER LA -->
+      <map code="0x13b4" name="cherokee5044"/><!-- CHEROKEE LETTER LE -->
+      <map code="0x13b5" name="cherokee5045"/><!-- CHEROKEE LETTER LI -->
+      <map code="0x13b6" name="cherokee5046"/><!-- CHEROKEE LETTER LO -->
+      <map code="0x13b7" name="cherokee5047"/><!-- CHEROKEE LETTER LU -->
+      <map code="0x13b8" name="cherokee5048"/><!-- CHEROKEE LETTER LV -->
+      <map code="0x13b9" name="cherokee5049"/><!-- CHEROKEE LETTER MA -->
+      <map code="0x13ba" name="cherokee5050"/><!-- CHEROKEE LETTER ME -->
+      <map code="0x13bb" name="cherokee5051"/><!-- CHEROKEE LETTER MI -->
+      <map code="0x13bc" name="cherokee5052"/><!-- CHEROKEE LETTER MO -->
+      <map code="0x13bd" name="cherokee5053"/><!-- CHEROKEE LETTER MU -->
+      <map code="0x13be" name="cherokee5054"/><!-- CHEROKEE LETTER NA -->
+      <map code="0x13bf" name="cherokee5055"/><!-- CHEROKEE LETTER HNA -->
+      <map code="0x13c0" name="cherokee5056"/><!-- CHEROKEE LETTER NAH -->
+      <map code="0x13c1" name="cherokee5057"/><!-- CHEROKEE LETTER NE -->
+      <map code="0x13c2" name="cherokee5058"/><!-- CHEROKEE LETTER NI -->
+      <map code="0x13c3" name="cherokee5059"/><!-- CHEROKEE LETTER NO -->
+      <map code="0x13c4" name="cherokee5060"/><!-- CHEROKEE LETTER NU -->
+      <map code="0x13c5" name="cherokee5061"/><!-- CHEROKEE LETTER NV -->
+      <map code="0x13c6" name="cherokee5062"/><!-- CHEROKEE LETTER QUA -->
+      <map code="0x13c7" name="cherokee5063"/><!-- CHEROKEE LETTER QUE -->
+      <map code="0x13c8" name="cherokee5064"/><!-- CHEROKEE LETTER QUI -->
+      <map code="0x13c9" name="cherokee5065"/><!-- CHEROKEE LETTER QUO -->
+      <map code="0x13ca" name="cherokee5066"/><!-- CHEROKEE LETTER QUU -->
+      <map code="0x13cb" name="cherokee5067"/><!-- CHEROKEE LETTER QUV -->
+      <map code="0x13cc" name="cherokee5068"/><!-- CHEROKEE LETTER SA -->
+      <map code="0x13cd" name="cherokee5069"/><!-- CHEROKEE LETTER S -->
+      <map code="0x13ce" name="cherokee5070"/><!-- CHEROKEE LETTER SE -->
+      <map code="0x13cf" name="cherokee5071"/><!-- CHEROKEE LETTER SI -->
+      <map code="0x13d0" name="cherokee5072"/><!-- CHEROKEE LETTER SO -->
+      <map code="0x13d1" name="cherokee5073"/><!-- CHEROKEE LETTER SU -->
+      <map code="0x13d2" name="cherokee5074"/><!-- CHEROKEE LETTER SV -->
+      <map code="0x13d3" name="cherokee5075"/><!-- CHEROKEE LETTER DA -->
+      <map code="0x13d4" name="cherokee5076"/><!-- CHEROKEE LETTER TA -->
+      <map code="0x13d5" name="cherokee5077"/><!-- CHEROKEE LETTER DE -->
+      <map code="0x13d6" name="cherokee5078"/><!-- CHEROKEE LETTER TE -->
+      <map code="0x13d7" name="cherokee5079"/><!-- CHEROKEE LETTER DI -->
+      <map code="0x13d8" name="cherokee5080"/><!-- CHEROKEE LETTER TI -->
+      <map code="0x13d9" name="cherokee5081"/><!-- CHEROKEE LETTER DO -->
+      <map code="0x13da" name="cherokee5082"/><!-- CHEROKEE LETTER DU -->
+      <map code="0x13db" name="cherokee5083"/><!-- CHEROKEE LETTER DV -->
+      <map code="0x13dc" name="cherokee5084"/><!-- CHEROKEE LETTER DLA -->
+      <map code="0x13dd" name="cherokee5085"/><!-- CHEROKEE LETTER TLA -->
+      <map code="0x13de" name="cherokee5086"/><!-- CHEROKEE LETTER TLE -->
+      <map code="0x13df" name="cherokee5087"/><!-- CHEROKEE LETTER TLI -->
+      <map code="0x13e0" name="cherokee5088"/><!-- CHEROKEE LETTER TLO -->
+      <map code="0x13e1" name="cherokee5089"/><!-- CHEROKEE LETTER TLU -->
+      <map code="0x13e2" name="cherokee5090"/><!-- CHEROKEE LETTER TLV -->
+      <map code="0x13e3" name="cherokee5091"/><!-- CHEROKEE LETTER TSA -->
+      <map code="0x13e4" name="cherokee5092"/><!-- CHEROKEE LETTER TSE -->
+      <map code="0x13e5" name="cherokee5093"/><!-- CHEROKEE LETTER TSI -->
+      <map code="0x13e6" name="cherokee5094"/><!-- CHEROKEE LETTER TSO -->
+      <map code="0x13e7" name="cherokee5095"/><!-- CHEROKEE LETTER TSU -->
+      <map code="0x13e8" name="cherokee5096"/><!-- CHEROKEE LETTER TSV -->
+      <map code="0x13e9" name="cherokee5097"/><!-- CHEROKEE LETTER WA -->
+      <map code="0x13ea" name="cherokee5098"/><!-- CHEROKEE LETTER WE -->
+      <map code="0x13eb" name="cherokee5099"/><!-- CHEROKEE LETTER WI -->
+      <map code="0x13ec" name="cherokee5100"/><!-- CHEROKEE LETTER WO -->
+      <map code="0x13ed" name="cherokee5101"/><!-- CHEROKEE LETTER WU -->
+      <map code="0x13ee" name="cherokee5102"/><!-- CHEROKEE LETTER WV -->
+      <map code="0x13ef" name="cherokee5103"/><!-- CHEROKEE LETTER YA -->
+      <map code="0x13f0" name="cherokee5104"/><!-- CHEROKEE LETTER YE -->
+      <map code="0x13f1" name="cherokee5105"/><!-- CHEROKEE LETTER YI -->
+      <map code="0x13f2" name="cherokee5106"/><!-- CHEROKEE LETTER YO -->
+      <map code="0x13f3" name="cherokee5107"/><!-- CHEROKEE LETTER YU -->
+      <map code="0x13f4" name="cherokee5108"/><!-- CHEROKEE LETTER YV -->
+      <map code="0x13f5" name="cherokee5109"/><!-- CHEROKEE LETTER MV -->
+      <map code="0x13f8" name="cherokee5112"/><!-- CHEROKEE SMALL LETTER YE -->
+      <map code="0x13f9" name="cherokee5113"/><!-- CHEROKEE SMALL LETTER YI -->
+      <map code="0x13fa" name="cherokee5114"/><!-- CHEROKEE SMALL LETTER YO -->
+      <map code="0x13fb" name="cherokee5115"/><!-- CHEROKEE SMALL LETTER YU -->
+      <map code="0x13fc" name="cherokee5116"/><!-- CHEROKEE SMALL LETTER YV -->
+      <map code="0x13fd" name="cherokee5117"/><!-- CHEROKEE SMALL LETTER MV -->
+      <map code="0xab70" name="cherokee43888"/><!-- CHEROKEE SMALL LETTER A -->
+      <map code="0xab71" name="cherokee43889"/><!-- CHEROKEE SMALL LETTER E -->
+      <map code="0xab72" name="cherokee43890"/><!-- CHEROKEE SMALL LETTER I -->
+      <map code="0xab73" name="cherokee43891"/><!-- CHEROKEE SMALL LETTER O -->
+      <map code="0xab74" name="cherokee43892"/><!-- CHEROKEE SMALL LETTER U -->
+      <map code="0xab75" name="cherokee43893"/><!-- CHEROKEE SMALL LETTER V -->
+      <map code="0xab76" name="cherokee43894"/><!-- CHEROKEE SMALL LETTER GA -->
+      <map code="0xab77" name="cherokee43895"/><!-- CHEROKEE SMALL LETTER KA -->
+      <map code="0xab78" name="cherokee43896"/><!-- CHEROKEE SMALL LETTER GE -->
+      <map code="0xab79" name="cherokee43897"/><!-- CHEROKEE SMALL LETTER GI -->
+      <map code="0xab7a" name="cherokee43898"/><!-- CHEROKEE SMALL LETTER GO -->
+      <map code="0xab7b" name="cherokee43899"/><!-- CHEROKEE SMALL LETTER GU -->
+      <map code="0xab7c" name="cherokee43900"/><!-- CHEROKEE SMALL LETTER GV -->
+      <map code="0xab7d" name="cherokee43901"/><!-- CHEROKEE SMALL LETTER HA -->
+      <map code="0xab7e" name="cherokee43902"/><!-- CHEROKEE SMALL LETTER HE -->
+      <map code="0xab7f" name="cherokee43903"/><!-- CHEROKEE SMALL LETTER HI -->
+      <map code="0xab80" name="cherokee43904"/><!-- CHEROKEE SMALL LETTER HO -->
+      <map code="0xab81" name="cherokee43905"/><!-- CHEROKEE SMALL LETTER HU -->
+      <map code="0xab82" name="cherokee43906"/><!-- CHEROKEE SMALL LETTER HV -->
+      <map code="0xab83" name="cherokee43907"/><!-- CHEROKEE SMALL LETTER LA -->
+      <map code="0xab84" name="cherokee43908"/><!-- CHEROKEE SMALL LETTER LE -->
+      <map code="0xab85" name="cherokee43909"/><!-- CHEROKEE SMALL LETTER LI -->
+      <map code="0xab86" name="cherokee43910"/><!-- CHEROKEE SMALL LETTER LO -->
+      <map code="0xab87" name="cherokee43911"/><!-- CHEROKEE SMALL LETTER LU -->
+      <map code="0xab88" name="cherokee43912"/><!-- CHEROKEE SMALL LETTER LV -->
+      <map code="0xab89" name="cherokee43913"/><!-- CHEROKEE SMALL LETTER MA -->
+      <map code="0xab8a" name="cherokee43914"/><!-- CHEROKEE SMALL LETTER ME -->
+      <map code="0xab8b" name="cherokee43915"/><!-- CHEROKEE SMALL LETTER MI -->
+      <map code="0xab8c" name="cherokee43916"/><!-- CHEROKEE SMALL LETTER MO -->
+      <map code="0xab8d" name="cherokee43917"/><!-- CHEROKEE SMALL LETTER MU -->
+      <map code="0xab8e" name="cherokee43918"/><!-- CHEROKEE SMALL LETTER NA -->
+      <map code="0xab8f" name="cherokee43919"/><!-- CHEROKEE SMALL LETTER HNA -->
+      <map code="0xab90" name="cherokee43920"/><!-- CHEROKEE SMALL LETTER NAH -->
+      <map code="0xab91" name="cherokee43921"/><!-- CHEROKEE SMALL LETTER NE -->
+      <map code="0xab92" name="cherokee43922"/><!-- CHEROKEE SMALL LETTER NI -->
+      <map code="0xab93" name="cherokee43923"/><!-- CHEROKEE SMALL LETTER NO -->
+      <map code="0xab94" name="cherokee43924"/><!-- CHEROKEE SMALL LETTER NU -->
+      <map code="0xab95" name="cherokee43925"/><!-- CHEROKEE SMALL LETTER NV -->
+      <map code="0xab96" name="cherokee43926"/><!-- CHEROKEE SMALL LETTER QUA -->
+      <map code="0xab97" name="cherokee43927"/><!-- CHEROKEE SMALL LETTER QUE -->
+      <map code="0xab98" name="cherokee43928"/><!-- CHEROKEE SMALL LETTER QUI -->
+      <map code="0xab99" name="cherokee43929"/><!-- CHEROKEE SMALL LETTER QUO -->
+      <map code="0xab9a" name="cherokee43930"/><!-- CHEROKEE SMALL LETTER QUU -->
+      <map code="0xab9b" name="cherokee43931"/><!-- CHEROKEE SMALL LETTER QUV -->
+      <map code="0xab9c" name="cherokee43932"/><!-- CHEROKEE SMALL LETTER SA -->
+      <map code="0xab9d" name="cherokee43933"/><!-- CHEROKEE SMALL LETTER S -->
+      <map code="0xab9e" name="cherokee43934"/><!-- CHEROKEE SMALL LETTER SE -->
+      <map code="0xab9f" name="cherokee43935"/><!-- CHEROKEE SMALL LETTER SI -->
+      <map code="0xaba0" name="cherokee43936"/><!-- CHEROKEE SMALL LETTER SO -->
+      <map code="0xaba1" name="cherokee43937"/><!-- CHEROKEE SMALL LETTER SU -->
+      <map code="0xaba2" name="cherokee43938"/><!-- CHEROKEE SMALL LETTER SV -->
+      <map code="0xaba3" name="cherokee43939"/><!-- CHEROKEE SMALL LETTER DA -->
+      <map code="0xaba4" name="cherokee43940"/><!-- CHEROKEE SMALL LETTER TA -->
+      <map code="0xaba5" name="cherokee43941"/><!-- CHEROKEE SMALL LETTER DE -->
+      <map code="0xaba6" name="cherokee43942"/><!-- CHEROKEE SMALL LETTER TE -->
+      <map code="0xaba7" name="cherokee43943"/><!-- CHEROKEE SMALL LETTER DI -->
+      <map code="0xaba8" name="cherokee43944"/><!-- CHEROKEE SMALL LETTER TI -->
+      <map code="0xaba9" name="cherokee43945"/><!-- CHEROKEE SMALL LETTER DO -->
+      <map code="0xabaa" name="cherokee43946"/><!-- CHEROKEE SMALL LETTER DU -->
+      <map code="0xabab" name="cherokee43947"/><!-- CHEROKEE SMALL LETTER DV -->
+      <map code="0xabac" name="cherokee43948"/><!-- CHEROKEE SMALL LETTER DLA -->
+      <map code="0xabad" name="cherokee43949"/><!-- CHEROKEE SMALL LETTER TLA -->
+      <map code="0xabae" name="cherokee43950"/><!-- CHEROKEE SMALL LETTER TLE -->
+      <map code="0xabaf" name="cherokee43951"/><!-- CHEROKEE SMALL LETTER TLI -->
+      <map code="0xabb0" name="cherokee43952"/><!-- CHEROKEE SMALL LETTER TLO -->
+      <map code="0xabb1" name="cherokee43953"/><!-- CHEROKEE SMALL LETTER TLU -->
+      <map code="0xabb2" name="cherokee43954"/><!-- CHEROKEE SMALL LETTER TLV -->
+      <map code="0xabb3" name="cherokee43955"/><!-- CHEROKEE SMALL LETTER TSA -->
+      <map code="0xabb4" name="cherokee43956"/><!-- CHEROKEE SMALL LETTER TSE -->
+      <map code="0xabb5" name="cherokee43957"/><!-- CHEROKEE SMALL LETTER TSI -->
+      <map code="0xabb6" name="cherokee43958"/><!-- CHEROKEE SMALL LETTER TSO -->
+      <map code="0xabb7" name="cherokee43959"/><!-- CHEROKEE SMALL LETTER TSU -->
+      <map code="0xabb8" name="cherokee43960"/><!-- CHEROKEE SMALL LETTER TSV -->
+      <map code="0xabb9" name="cherokee43961"/><!-- CHEROKEE SMALL LETTER WA -->
+      <map code="0xabba" name="cherokee43962"/><!-- CHEROKEE SMALL LETTER WE -->
+      <map code="0xabbb" name="cherokee43963"/><!-- CHEROKEE SMALL LETTER WI -->
+      <map code="0xabbc" name="cherokee43964"/><!-- CHEROKEE SMALL LETTER WO -->
+      <map code="0xabbd" name="cherokee43965"/><!-- CHEROKEE SMALL LETTER WU -->
+      <map code="0xabbe" name="cherokee43966"/><!-- CHEROKEE SMALL LETTER WV -->
+      <map code="0xabbf" name="cherokee43967"/><!-- CHEROKEE SMALL LETTER YA -->
+    </cmap_format_4>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+      <map code="0x13a0" name="cherokee5024"/><!-- CHEROKEE LETTER A -->
+      <map code="0x13a1" name="cherokee5025"/><!-- CHEROKEE LETTER E -->
+      <map code="0x13a2" name="cherokee5026"/><!-- CHEROKEE LETTER I -->
+      <map code="0x13a3" name="cherokee5027"/><!-- CHEROKEE LETTER O -->
+      <map code="0x13a4" name="cherokee5028"/><!-- CHEROKEE LETTER U -->
+      <map code="0x13a5" name="cherokee5029"/><!-- CHEROKEE LETTER V -->
+      <map code="0x13a6" name="cherokee5030"/><!-- CHEROKEE LETTER GA -->
+      <map code="0x13a7" name="cherokee5031"/><!-- CHEROKEE LETTER KA -->
+      <map code="0x13a8" name="cherokee5032"/><!-- CHEROKEE LETTER GE -->
+      <map code="0x13a9" name="cherokee5033"/><!-- CHEROKEE LETTER GI -->
+      <map code="0x13aa" name="cherokee5034"/><!-- CHEROKEE LETTER GO -->
+      <map code="0x13ab" name="cherokee5035"/><!-- CHEROKEE LETTER GU -->
+      <map code="0x13ac" name="cherokee5036"/><!-- CHEROKEE LETTER GV -->
+      <map code="0x13ad" name="cherokee5037"/><!-- CHEROKEE LETTER HA -->
+      <map code="0x13ae" name="cherokee5038"/><!-- CHEROKEE LETTER HE -->
+      <map code="0x13af" name="cherokee5039"/><!-- CHEROKEE LETTER HI -->
+      <map code="0x13b0" name="cherokee5040"/><!-- CHEROKEE LETTER HO -->
+      <map code="0x13b1" name="cherokee5041"/><!-- CHEROKEE LETTER HU -->
+      <map code="0x13b2" name="cherokee5042"/><!-- CHEROKEE LETTER HV -->
+      <map code="0x13b3" name="cherokee5043"/><!-- CHEROKEE LETTER LA -->
+      <map code="0x13b4" name="cherokee5044"/><!-- CHEROKEE LETTER LE -->
+      <map code="0x13b5" name="cherokee5045"/><!-- CHEROKEE LETTER LI -->
+      <map code="0x13b6" name="cherokee5046"/><!-- CHEROKEE LETTER LO -->
+      <map code="0x13b7" name="cherokee5047"/><!-- CHEROKEE LETTER LU -->
+      <map code="0x13b8" name="cherokee5048"/><!-- CHEROKEE LETTER LV -->
+      <map code="0x13b9" name="cherokee5049"/><!-- CHEROKEE LETTER MA -->
+      <map code="0x13ba" name="cherokee5050"/><!-- CHEROKEE LETTER ME -->
+      <map code="0x13bb" name="cherokee5051"/><!-- CHEROKEE LETTER MI -->
+      <map code="0x13bc" name="cherokee5052"/><!-- CHEROKEE LETTER MO -->
+      <map code="0x13bd" name="cherokee5053"/><!-- CHEROKEE LETTER MU -->
+      <map code="0x13be" name="cherokee5054"/><!-- CHEROKEE LETTER NA -->
+      <map code="0x13bf" name="cherokee5055"/><!-- CHEROKEE LETTER HNA -->
+      <map code="0x13c0" name="cherokee5056"/><!-- CHEROKEE LETTER NAH -->
+      <map code="0x13c1" name="cherokee5057"/><!-- CHEROKEE LETTER NE -->
+      <map code="0x13c2" name="cherokee5058"/><!-- CHEROKEE LETTER NI -->
+      <map code="0x13c3" name="cherokee5059"/><!-- CHEROKEE LETTER NO -->
+      <map code="0x13c4" name="cherokee5060"/><!-- CHEROKEE LETTER NU -->
+      <map code="0x13c5" name="cherokee5061"/><!-- CHEROKEE LETTER NV -->
+      <map code="0x13c6" name="cherokee5062"/><!-- CHEROKEE LETTER QUA -->
+      <map code="0x13c7" name="cherokee5063"/><!-- CHEROKEE LETTER QUE -->
+      <map code="0x13c8" name="cherokee5064"/><!-- CHEROKEE LETTER QUI -->
+      <map code="0x13c9" name="cherokee5065"/><!-- CHEROKEE LETTER QUO -->
+      <map code="0x13ca" name="cherokee5066"/><!-- CHEROKEE LETTER QUU -->
+      <map code="0x13cb" name="cherokee5067"/><!-- CHEROKEE LETTER QUV -->
+      <map code="0x13cc" name="cherokee5068"/><!-- CHEROKEE LETTER SA -->
+      <map code="0x13cd" name="cherokee5069"/><!-- CHEROKEE LETTER S -->
+      <map code="0x13ce" name="cherokee5070"/><!-- CHEROKEE LETTER SE -->
+      <map code="0x13cf" name="cherokee5071"/><!-- CHEROKEE LETTER SI -->
+      <map code="0x13d0" name="cherokee5072"/><!-- CHEROKEE LETTER SO -->
+      <map code="0x13d1" name="cherokee5073"/><!-- CHEROKEE LETTER SU -->
+      <map code="0x13d2" name="cherokee5074"/><!-- CHEROKEE LETTER SV -->
+      <map code="0x13d3" name="cherokee5075"/><!-- CHEROKEE LETTER DA -->
+      <map code="0x13d4" name="cherokee5076"/><!-- CHEROKEE LETTER TA -->
+      <map code="0x13d5" name="cherokee5077"/><!-- CHEROKEE LETTER DE -->
+      <map code="0x13d6" name="cherokee5078"/><!-- CHEROKEE LETTER TE -->
+      <map code="0x13d7" name="cherokee5079"/><!-- CHEROKEE LETTER DI -->
+      <map code="0x13d8" name="cherokee5080"/><!-- CHEROKEE LETTER TI -->
+      <map code="0x13d9" name="cherokee5081"/><!-- CHEROKEE LETTER DO -->
+      <map code="0x13da" name="cherokee5082"/><!-- CHEROKEE LETTER DU -->
+      <map code="0x13db" name="cherokee5083"/><!-- CHEROKEE LETTER DV -->
+      <map code="0x13dc" name="cherokee5084"/><!-- CHEROKEE LETTER DLA -->
+      <map code="0x13dd" name="cherokee5085"/><!-- CHEROKEE LETTER TLA -->
+      <map code="0x13de" name="cherokee5086"/><!-- CHEROKEE LETTER TLE -->
+      <map code="0x13df" name="cherokee5087"/><!-- CHEROKEE LETTER TLI -->
+      <map code="0x13e0" name="cherokee5088"/><!-- CHEROKEE LETTER TLO -->
+      <map code="0x13e1" name="cherokee5089"/><!-- CHEROKEE LETTER TLU -->
+      <map code="0x13e2" name="cherokee5090"/><!-- CHEROKEE LETTER TLV -->
+      <map code="0x13e3" name="cherokee5091"/><!-- CHEROKEE LETTER TSA -->
+      <map code="0x13e4" name="cherokee5092"/><!-- CHEROKEE LETTER TSE -->
+      <map code="0x13e5" name="cherokee5093"/><!-- CHEROKEE LETTER TSI -->
+      <map code="0x13e6" name="cherokee5094"/><!-- CHEROKEE LETTER TSO -->
+      <map code="0x13e7" name="cherokee5095"/><!-- CHEROKEE LETTER TSU -->
+      <map code="0x13e8" name="cherokee5096"/><!-- CHEROKEE LETTER TSV -->
+      <map code="0x13e9" name="cherokee5097"/><!-- CHEROKEE LETTER WA -->
+      <map code="0x13ea" name="cherokee5098"/><!-- CHEROKEE LETTER WE -->
+      <map code="0x13eb" name="cherokee5099"/><!-- CHEROKEE LETTER WI -->
+      <map code="0x13ec" name="cherokee5100"/><!-- CHEROKEE LETTER WO -->
+      <map code="0x13ed" name="cherokee5101"/><!-- CHEROKEE LETTER WU -->
+      <map code="0x13ee" name="cherokee5102"/><!-- CHEROKEE LETTER WV -->
+      <map code="0x13ef" name="cherokee5103"/><!-- CHEROKEE LETTER YA -->
+      <map code="0x13f0" name="cherokee5104"/><!-- CHEROKEE LETTER YE -->
+      <map code="0x13f1" name="cherokee5105"/><!-- CHEROKEE LETTER YI -->
+      <map code="0x13f2" name="cherokee5106"/><!-- CHEROKEE LETTER YO -->
+      <map code="0x13f3" name="cherokee5107"/><!-- CHEROKEE LETTER YU -->
+      <map code="0x13f4" name="cherokee5108"/><!-- CHEROKEE LETTER YV -->
+      <map code="0x13f5" name="cherokee5109"/><!-- CHEROKEE LETTER MV -->
+      <map code="0x13f8" name="cherokee5112"/><!-- CHEROKEE SMALL LETTER YE -->
+      <map code="0x13f9" name="cherokee5113"/><!-- CHEROKEE SMALL LETTER YI -->
+      <map code="0x13fa" name="cherokee5114"/><!-- CHEROKEE SMALL LETTER YO -->
+      <map code="0x13fb" name="cherokee5115"/><!-- CHEROKEE SMALL LETTER YU -->
+      <map code="0x13fc" name="cherokee5116"/><!-- CHEROKEE SMALL LETTER YV -->
+      <map code="0x13fd" name="cherokee5117"/><!-- CHEROKEE SMALL LETTER MV -->
+      <map code="0xab70" name="cherokee43888"/><!-- CHEROKEE SMALL LETTER A -->
+      <map code="0xab71" name="cherokee43889"/><!-- CHEROKEE SMALL LETTER E -->
+      <map code="0xab72" name="cherokee43890"/><!-- CHEROKEE SMALL LETTER I -->
+      <map code="0xab73" name="cherokee43891"/><!-- CHEROKEE SMALL LETTER O -->
+      <map code="0xab74" name="cherokee43892"/><!-- CHEROKEE SMALL LETTER U -->
+      <map code="0xab75" name="cherokee43893"/><!-- CHEROKEE SMALL LETTER V -->
+      <map code="0xab76" name="cherokee43894"/><!-- CHEROKEE SMALL LETTER GA -->
+      <map code="0xab77" name="cherokee43895"/><!-- CHEROKEE SMALL LETTER KA -->
+      <map code="0xab78" name="cherokee43896"/><!-- CHEROKEE SMALL LETTER GE -->
+      <map code="0xab79" name="cherokee43897"/><!-- CHEROKEE SMALL LETTER GI -->
+      <map code="0xab7a" name="cherokee43898"/><!-- CHEROKEE SMALL LETTER GO -->
+      <map code="0xab7b" name="cherokee43899"/><!-- CHEROKEE SMALL LETTER GU -->
+      <map code="0xab7c" name="cherokee43900"/><!-- CHEROKEE SMALL LETTER GV -->
+      <map code="0xab7d" name="cherokee43901"/><!-- CHEROKEE SMALL LETTER HA -->
+      <map code="0xab7e" name="cherokee43902"/><!-- CHEROKEE SMALL LETTER HE -->
+      <map code="0xab7f" name="cherokee43903"/><!-- CHEROKEE SMALL LETTER HI -->
+      <map code="0xab80" name="cherokee43904"/><!-- CHEROKEE SMALL LETTER HO -->
+      <map code="0xab81" name="cherokee43905"/><!-- CHEROKEE SMALL LETTER HU -->
+      <map code="0xab82" name="cherokee43906"/><!-- CHEROKEE SMALL LETTER HV -->
+      <map code="0xab83" name="cherokee43907"/><!-- CHEROKEE SMALL LETTER LA -->
+      <map code="0xab84" name="cherokee43908"/><!-- CHEROKEE SMALL LETTER LE -->
+      <map code="0xab85" name="cherokee43909"/><!-- CHEROKEE SMALL LETTER LI -->
+      <map code="0xab86" name="cherokee43910"/><!-- CHEROKEE SMALL LETTER LO -->
+      <map code="0xab87" name="cherokee43911"/><!-- CHEROKEE SMALL LETTER LU -->
+      <map code="0xab88" name="cherokee43912"/><!-- CHEROKEE SMALL LETTER LV -->
+      <map code="0xab89" name="cherokee43913"/><!-- CHEROKEE SMALL LETTER MA -->
+      <map code="0xab8a" name="cherokee43914"/><!-- CHEROKEE SMALL LETTER ME -->
+      <map code="0xab8b" name="cherokee43915"/><!-- CHEROKEE SMALL LETTER MI -->
+      <map code="0xab8c" name="cherokee43916"/><!-- CHEROKEE SMALL LETTER MO -->
+      <map code="0xab8d" name="cherokee43917"/><!-- CHEROKEE SMALL LETTER MU -->
+      <map code="0xab8e" name="cherokee43918"/><!-- CHEROKEE SMALL LETTER NA -->
+      <map code="0xab8f" name="cherokee43919"/><!-- CHEROKEE SMALL LETTER HNA -->
+      <map code="0xab90" name="cherokee43920"/><!-- CHEROKEE SMALL LETTER NAH -->
+      <map code="0xab91" name="cherokee43921"/><!-- CHEROKEE SMALL LETTER NE -->
+      <map code="0xab92" name="cherokee43922"/><!-- CHEROKEE SMALL LETTER NI -->
+      <map code="0xab93" name="cherokee43923"/><!-- CHEROKEE SMALL LETTER NO -->
+      <map code="0xab94" name="cherokee43924"/><!-- CHEROKEE SMALL LETTER NU -->
+      <map code="0xab95" name="cherokee43925"/><!-- CHEROKEE SMALL LETTER NV -->
+      <map code="0xab96" name="cherokee43926"/><!-- CHEROKEE SMALL LETTER QUA -->
+      <map code="0xab97" name="cherokee43927"/><!-- CHEROKEE SMALL LETTER QUE -->
+      <map code="0xab98" name="cherokee43928"/><!-- CHEROKEE SMALL LETTER QUI -->
+      <map code="0xab99" name="cherokee43929"/><!-- CHEROKEE SMALL LETTER QUO -->
+      <map code="0xab9a" name="cherokee43930"/><!-- CHEROKEE SMALL LETTER QUU -->
+      <map code="0xab9b" name="cherokee43931"/><!-- CHEROKEE SMALL LETTER QUV -->
+      <map code="0xab9c" name="cherokee43932"/><!-- CHEROKEE SMALL LETTER SA -->
+      <map code="0xab9d" name="cherokee43933"/><!-- CHEROKEE SMALL LETTER S -->
+      <map code="0xab9e" name="cherokee43934"/><!-- CHEROKEE SMALL LETTER SE -->
+      <map code="0xab9f" name="cherokee43935"/><!-- CHEROKEE SMALL LETTER SI -->
+      <map code="0xaba0" name="cherokee43936"/><!-- CHEROKEE SMALL LETTER SO -->
+      <map code="0xaba1" name="cherokee43937"/><!-- CHEROKEE SMALL LETTER SU -->
+      <map code="0xaba2" name="cherokee43938"/><!-- CHEROKEE SMALL LETTER SV -->
+      <map code="0xaba3" name="cherokee43939"/><!-- CHEROKEE SMALL LETTER DA -->
+      <map code="0xaba4" name="cherokee43940"/><!-- CHEROKEE SMALL LETTER TA -->
+      <map code="0xaba5" name="cherokee43941"/><!-- CHEROKEE SMALL LETTER DE -->
+      <map code="0xaba6" name="cherokee43942"/><!-- CHEROKEE SMALL LETTER TE -->
+      <map code="0xaba7" name="cherokee43943"/><!-- CHEROKEE SMALL LETTER DI -->
+      <map code="0xaba8" name="cherokee43944"/><!-- CHEROKEE SMALL LETTER TI -->
+      <map code="0xaba9" name="cherokee43945"/><!-- CHEROKEE SMALL LETTER DO -->
+      <map code="0xabaa" name="cherokee43946"/><!-- CHEROKEE SMALL LETTER DU -->
+      <map code="0xabab" name="cherokee43947"/><!-- CHEROKEE SMALL LETTER DV -->
+      <map code="0xabac" name="cherokee43948"/><!-- CHEROKEE SMALL LETTER DLA -->
+      <map code="0xabad" name="cherokee43949"/><!-- CHEROKEE SMALL LETTER TLA -->
+      <map code="0xabae" name="cherokee43950"/><!-- CHEROKEE SMALL LETTER TLE -->
+      <map code="0xabaf" name="cherokee43951"/><!-- CHEROKEE SMALL LETTER TLI -->
+      <map code="0xabb0" name="cherokee43952"/><!-- CHEROKEE SMALL LETTER TLO -->
+      <map code="0xabb1" name="cherokee43953"/><!-- CHEROKEE SMALL LETTER TLU -->
+      <map code="0xabb2" name="cherokee43954"/><!-- CHEROKEE SMALL LETTER TLV -->
+      <map code="0xabb3" name="cherokee43955"/><!-- CHEROKEE SMALL LETTER TSA -->
+      <map code="0xabb4" name="cherokee43956"/><!-- CHEROKEE SMALL LETTER TSE -->
+      <map code="0xabb5" name="cherokee43957"/><!-- CHEROKEE SMALL LETTER TSI -->
+      <map code="0xabb6" name="cherokee43958"/><!-- CHEROKEE SMALL LETTER TSO -->
+      <map code="0xabb7" name="cherokee43959"/><!-- CHEROKEE SMALL LETTER TSU -->
+      <map code="0xabb8" name="cherokee43960"/><!-- CHEROKEE SMALL LETTER TSV -->
+      <map code="0xabb9" name="cherokee43961"/><!-- CHEROKEE SMALL LETTER WA -->
+      <map code="0xabba" name="cherokee43962"/><!-- CHEROKEE SMALL LETTER WE -->
+      <map code="0xabbb" name="cherokee43963"/><!-- CHEROKEE SMALL LETTER WI -->
+      <map code="0xabbc" name="cherokee43964"/><!-- CHEROKEE SMALL LETTER WO -->
+      <map code="0xabbd" name="cherokee43965"/><!-- CHEROKEE SMALL LETTER WU -->
+      <map code="0xabbe" name="cherokee43966"/><!-- CHEROKEE SMALL LETTER WV -->
+      <map code="0xabbf" name="cherokee43967"/><!-- CHEROKEE SMALL LETTER YA -->
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1600" lsb="0"/>
+    <mtx name="cherokee43888" width="1266" lsb="99"/>
+    <mtx name="cherokee43889" width="1224" lsb="80"/>
+    <mtx name="cherokee43890" width="1146" lsb="68"/>
+    <mtx name="cherokee43891" width="1436" lsb="84"/>
+    <mtx name="cherokee43892" width="1798" lsb="84"/>
+    <mtx name="cherokee43893" width="680" lsb="59"/>
+    <mtx name="cherokee43894" width="1056" lsb="72"/>
+    <mtx name="cherokee43895" width="1360" lsb="86"/>
+    <mtx name="cherokee43896" width="1248" lsb="63"/>
+    <mtx name="cherokee43897" width="1154" lsb="50"/>
+    <mtx name="cherokee43898" width="1206" lsb="50"/>
+    <mtx name="cherokee43899" width="1026" lsb="56"/>
+    <mtx name="cherokee43900" width="1148" lsb="97"/>
+    <mtx name="cherokee43901" width="1776" lsb="50"/>
+    <mtx name="cherokee43902" width="1108" lsb="87"/>
+    <mtx name="cherokee43903" width="1404" lsb="67"/>
+    <mtx name="cherokee43904" width="1000" lsb="90"/>
+    <mtx name="cherokee43905" width="1062" lsb="70"/>
+    <mtx name="cherokee43906" width="1598" lsb="52"/>
+    <mtx name="cherokee43907" width="1754" lsb="50"/>
+    <mtx name="cherokee43908" width="1298" lsb="61"/>
+    <mtx name="cherokee43909" width="1146" lsb="71"/>
+    <mtx name="cherokee43910" width="1150" lsb="77"/>
+    <mtx name="cherokee43911" width="1710" lsb="98"/>
+    <mtx name="cherokee43912" width="1382" lsb="84"/>
+    <mtx name="cherokee43913" width="1704" lsb="50"/>
+    <mtx name="cherokee43914" width="1694" lsb="115"/>
+    <mtx name="cherokee43915" width="1368" lsb="97"/>
+    <mtx name="cherokee43916" width="1430" lsb="55"/>
+    <mtx name="cherokee43917" width="1288" lsb="50"/>
+    <mtx name="cherokee43918" width="1254" lsb="89"/>
+    <mtx name="cherokee43919" width="1290" lsb="50"/>
+    <mtx name="cherokee43920" width="1234" lsb="90"/>
+    <mtx name="cherokee43921" width="1440" lsb="60"/>
+    <mtx name="cherokee43922" width="1310" lsb="83"/>
+    <mtx name="cherokee43923" width="1026" lsb="70"/>
+    <mtx name="cherokee43924" width="1256" lsb="60"/>
+    <mtx name="cherokee43925" width="1812" lsb="59"/>
+    <mtx name="cherokee43926" width="1220" lsb="96"/>
+    <mtx name="cherokee43927" width="1678" lsb="82"/>
+    <mtx name="cherokee43928" width="1560" lsb="66"/>
+    <mtx name="cherokee43929" width="2174" lsb="50"/>
+    <mtx name="cherokee43930" width="1804" lsb="82"/>
+    <mtx name="cherokee43931" width="1088" lsb="98"/>
+    <mtx name="cherokee43932" width="1304" lsb="74"/>
+    <mtx name="cherokee43933" width="1828" lsb="83"/>
+    <mtx name="cherokee43934" width="962" lsb="50"/>
+    <mtx name="cherokee43935" width="1118" lsb="84"/>
+    <mtx name="cherokee43936" width="1140" lsb="50"/>
+    <mtx name="cherokee43937" width="1466" lsb="58"/>
+    <mtx name="cherokee43938" width="1240" lsb="94"/>
+    <mtx name="cherokee43939" width="1136" lsb="71"/>
+    <mtx name="cherokee43940" width="1802" lsb="50"/>
+    <mtx name="cherokee43941" width="1132" lsb="81"/>
+    <mtx name="cherokee43942" width="1346" lsb="83"/>
+    <mtx name="cherokee43943" width="1202" lsb="62"/>
+    <mtx name="cherokee43944" width="1276" lsb="56"/>
+    <mtx name="cherokee43945" width="1218" lsb="50"/>
+    <mtx name="cherokee43946" width="990" lsb="100"/>
+    <mtx name="cherokee43947" width="1848" lsb="71"/>
+    <mtx name="cherokee43948" width="1424" lsb="61"/>
+    <mtx name="cherokee43949" width="1124" lsb="81"/>
+    <mtx name="cherokee43950" width="1080" lsb="79"/>
+    <mtx name="cherokee43951" width="1120" lsb="77"/>
+    <mtx name="cherokee43952" width="1510" lsb="63"/>
+    <mtx name="cherokee43953" width="1598" lsb="52"/>
+    <mtx name="cherokee43954" width="1118" lsb="84"/>
+    <mtx name="cherokee43955" width="1172" lsb="72"/>
+    <mtx name="cherokee43956" width="1464" lsb="50"/>
+    <mtx name="cherokee43957" width="1552" lsb="66"/>
+    <mtx name="cherokee43958" width="1288" lsb="83"/>
+    <mtx name="cherokee43959" width="1070" lsb="63"/>
+    <mtx name="cherokee43960" width="1370" lsb="51"/>
+    <mtx name="cherokee43961" width="1434" lsb="69"/>
+    <mtx name="cherokee43962" width="1918" lsb="75"/>
+    <mtx name="cherokee43963" width="1272" lsb="88"/>
+    <mtx name="cherokee43964" width="1774" lsb="89"/>
+    <mtx name="cherokee43965" width="1076" lsb="92"/>
+    <mtx name="cherokee43966" width="1042" lsb="107"/>
+    <mtx name="cherokee43967" width="1740" lsb="82"/>
+    <mtx name="cherokee5024" width="1604" lsb="128"/>
+    <mtx name="cherokee5025" width="1530" lsb="100"/>
+    <mtx name="cherokee5026" width="1436" lsb="75"/>
+    <mtx name="cherokee5027" width="1800" lsb="103"/>
+    <mtx name="cherokee5028" width="2250" lsb="106"/>
+    <mtx name="cherokee5029" width="814" lsb="73"/>
+    <mtx name="cherokee5030" width="1364" lsb="111"/>
+    <mtx name="cherokee5031" width="1700" lsb="106"/>
+    <mtx name="cherokee5032" width="1546" lsb="77"/>
+    <mtx name="cherokee5033" width="1466" lsb="50"/>
+    <mtx name="cherokee5034" width="1520" lsb="50"/>
+    <mtx name="cherokee5035" width="1270" lsb="68"/>
+    <mtx name="cherokee5036" width="1442" lsb="120"/>
+    <mtx name="cherokee5037" width="2194" lsb="56"/>
+    <mtx name="cherokee5038" width="1366" lsb="106"/>
+    <mtx name="cherokee5039" width="1722" lsb="86"/>
+    <mtx name="cherokee5040" width="1252" lsb="114"/>
+    <mtx name="cherokee5041" width="1328" lsb="85"/>
+    <mtx name="cherokee5042" width="1920" lsb="52"/>
+    <mtx name="cherokee5043" width="2210" lsb="50"/>
+    <mtx name="cherokee5044" width="1592" lsb="54"/>
+    <mtx name="cherokee5045" width="1428" lsb="87"/>
+    <mtx name="cherokee5046" width="1444" lsb="96"/>
+    <mtx name="cherokee5047" width="2128" lsb="121"/>
+    <mtx name="cherokee5048" width="1720" lsb="102"/>
+    <mtx name="cherokee5049" width="2078" lsb="50"/>
+    <mtx name="cherokee5050" width="2138" lsb="149"/>
+    <mtx name="cherokee5051" width="1722" lsb="122"/>
+    <mtx name="cherokee5052" width="1764" lsb="62"/>
+    <mtx name="cherokee5053" width="1590" lsb="50"/>
+    <mtx name="cherokee5054" width="1574" lsb="111"/>
+    <mtx name="cherokee5055" width="1614" lsb="50"/>
+    <mtx name="cherokee5056" width="1560" lsb="109"/>
+    <mtx name="cherokee5057" width="1788" lsb="71"/>
+    <mtx name="cherokee5058" width="1630" lsb="100"/>
+    <mtx name="cherokee5059" width="1290" lsb="87"/>
+    <mtx name="cherokee5060" width="1556" lsb="74"/>
+    <mtx name="cherokee5061" width="2288" lsb="72"/>
+    <mtx name="cherokee5062" width="1548" lsb="125"/>
+    <mtx name="cherokee5063" width="2112" lsb="100"/>
+    <mtx name="cherokee5064" width="1896" lsb="84"/>
+    <mtx name="cherokee5065" width="2708" lsb="50"/>
+    <mtx name="cherokee5066" width="2250" lsb="100"/>
+    <mtx name="cherokee5067" width="1340" lsb="115"/>
+    <mtx name="cherokee5068" width="1644" lsb="92"/>
+    <mtx name="cherokee5069" width="2264" lsb="100"/>
+    <mtx name="cherokee5070" width="1252" lsb="58"/>
+    <mtx name="cherokee5071" width="1398" lsb="103"/>
+    <mtx name="cherokee5072" width="1428" lsb="50"/>
+    <mtx name="cherokee5073" width="1854" lsb="69"/>
+    <mtx name="cherokee5074" width="1518" lsb="102"/>
+    <mtx name="cherokee5075" width="1384" lsb="89"/>
+    <mtx name="cherokee5076" width="2218" lsb="50"/>
+    <mtx name="cherokee5077" width="1414" lsb="96"/>
+    <mtx name="cherokee5078" width="1676" lsb="100"/>
+    <mtx name="cherokee5079" width="1498" lsb="78"/>
+    <mtx name="cherokee5080" width="1590" lsb="70"/>
+    <mtx name="cherokee5081" width="1532" lsb="50"/>
+    <mtx name="cherokee5082" width="1234" lsb="125"/>
+    <mtx name="cherokee5083" width="2262" lsb="88"/>
+    <mtx name="cherokee5084" width="1774" lsb="71"/>
+    <mtx name="cherokee5085" width="1442" lsb="121"/>
+    <mtx name="cherokee5086" width="1334" lsb="88"/>
+    <mtx name="cherokee5087" width="1412" lsb="99"/>
+    <mtx name="cherokee5088" width="1872" lsb="76"/>
+    <mtx name="cherokee5089" width="1936" lsb="60"/>
+    <mtx name="cherokee5090" width="1398" lsb="103"/>
+    <mtx name="cherokee5091" width="1478" lsb="90"/>
+    <mtx name="cherokee5092" width="1798" lsb="54"/>
+    <mtx name="cherokee5093" width="1930" lsb="80"/>
+    <mtx name="cherokee5094" width="1612" lsb="100"/>
+    <mtx name="cherokee5095" width="1312" lsb="77"/>
+    <mtx name="cherokee5096" width="1716" lsb="64"/>
+    <mtx name="cherokee5097" width="1802" lsb="80"/>
+    <mtx name="cherokee5098" width="2330" lsb="93"/>
+    <mtx name="cherokee5099" width="1576" lsb="111"/>
+    <mtx name="cherokee5100" width="2190" lsb="102"/>
+    <mtx name="cherokee5101" width="1338" lsb="113"/>
+    <mtx name="cherokee5102" width="1308" lsb="133"/>
+    <mtx name="cherokee5103" width="2192" lsb="101"/>
+    <mtx name="cherokee5104" width="1674" lsb="81"/>
+    <mtx name="cherokee5105" width="1764" lsb="72"/>
+    <mtx name="cherokee5106" width="1602" lsb="94"/>
+    <mtx name="cherokee5107" width="1708" lsb="60"/>
+    <mtx name="cherokee5108" width="1528" lsb="120"/>
+    <mtx name="cherokee5109" width="1560" lsb="105"/>
+    <mtx name="cherokee5112" width="1364" lsb="66"/>
+    <mtx name="cherokee5113" width="1450" lsb="59"/>
+    <mtx name="cherokee5114" width="1282" lsb="74"/>
+    <mtx name="cherokee5115" width="1368" lsb="50"/>
+    <mtx name="cherokee5116" width="1224" lsb="96"/>
+    <mtx name="cherokee5117" width="1234" lsb="86"/>
+  </hmtx>
+
+</ttFont>

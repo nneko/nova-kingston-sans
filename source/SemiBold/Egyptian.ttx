@@ -1,0 +1,119 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ttFont sfntVersion="\x00\x01\x00\x00" ttLibVersion="4.58">
+
+  <GlyphOrder>
+    <!-- The 'id' attribute is only for humans; it is ignored when parsed. -->
+    <GlyphID id="0" name=".notdef"/>
+    <GlyphID id="1" name="egyptian82716"/>
+    <GlyphID id="2" name="egyptian82880"/>
+    <GlyphID id="3" name="egyptian82883"/>
+    <GlyphID id="4" name="egyptian82884"/>
+    <GlyphID id="5" name="egyptian82885"/>
+    <GlyphID id="6" name="egyptian82890"/>
+    <GlyphID id="7" name="egyptian82891"/>
+    <GlyphID id="8" name="egyptian82894"/>
+    <GlyphID id="9" name="egyptian82895"/>
+    <GlyphID id="10" name="egyptian82902"/>
+    <GlyphID id="11" name="egyptian82903"/>
+    <GlyphID id="12" name="egyptian82910"/>
+    <GlyphID id="13" name="egyptian82911"/>
+    <GlyphID id="14" name="egyptian82912"/>
+    <GlyphID id="15" name="egyptian82919"/>
+    <GlyphID id="16" name="egyptian82920"/>
+    <GlyphID id="17" name="egyptian82921"/>
+    <GlyphID id="18" name="egyptian82922"/>
+    <GlyphID id="19" name="egyptian82923"/>
+    <GlyphID id="20" name="egyptian82924"/>
+    <GlyphID id="21" name="egyptian82925"/>
+    <GlyphID id="22" name="egyptian82926"/>
+    <GlyphID id="23" name="egyptian82927"/>
+    <GlyphID id="24" name="egyptian82928"/>
+    <GlyphID id="25" name="egyptian82929"/>
+    <GlyphID id="26" name="egyptian82930"/>
+    <GlyphID id="27" name="egyptian82931"/>
+    <GlyphID id="28" name="egyptian82932"/>
+    <GlyphID id="29" name="egyptian82934"/>
+    <GlyphID id="30" name="egyptian82935"/>
+    <GlyphID id="31" name="egyptian82936"/>
+    <GlyphID id="32" name="egyptian82937"/>
+  </GlyphOrder>
+
+  <cmap>
+    <tableVersion version="0"/>
+    <cmap_format_12 platformID="3" platEncID="10" format="12" reserved="0" length="124" language="0" nGroups="9">
+      <map code="0x1431c" name="egyptian82716"/><!-- ???? -->
+      <map code="0x143c0" name="egyptian82880"/><!-- ???? -->
+      <map code="0x143c3" name="egyptian82883"/><!-- ???? -->
+      <map code="0x143c4" name="egyptian82884"/><!-- ???? -->
+      <map code="0x143c5" name="egyptian82885"/><!-- ???? -->
+      <map code="0x143ca" name="egyptian82890"/><!-- ???? -->
+      <map code="0x143cb" name="egyptian82891"/><!-- ???? -->
+      <map code="0x143ce" name="egyptian82894"/><!-- ???? -->
+      <map code="0x143cf" name="egyptian82895"/><!-- ???? -->
+      <map code="0x143d6" name="egyptian82902"/><!-- ???? -->
+      <map code="0x143d7" name="egyptian82903"/><!-- ???? -->
+      <map code="0x143de" name="egyptian82910"/><!-- ???? -->
+      <map code="0x143df" name="egyptian82911"/><!-- ???? -->
+      <map code="0x143e0" name="egyptian82912"/><!-- ???? -->
+      <map code="0x143e7" name="egyptian82919"/><!-- ???? -->
+      <map code="0x143e8" name="egyptian82920"/><!-- ???? -->
+      <map code="0x143e9" name="egyptian82921"/><!-- ???? -->
+      <map code="0x143ea" name="egyptian82922"/><!-- ???? -->
+      <map code="0x143eb" name="egyptian82923"/><!-- ???? -->
+      <map code="0x143ec" name="egyptian82924"/><!-- ???? -->
+      <map code="0x143ed" name="egyptian82925"/><!-- ???? -->
+      <map code="0x143ee" name="egyptian82926"/><!-- ???? -->
+      <map code="0x143ef" name="egyptian82927"/><!-- ???? -->
+      <map code="0x143f0" name="egyptian82928"/><!-- ???? -->
+      <map code="0x143f1" name="egyptian82929"/><!-- ???? -->
+      <map code="0x143f2" name="egyptian82930"/><!-- ???? -->
+      <map code="0x143f3" name="egyptian82931"/><!-- ???? -->
+      <map code="0x143f4" name="egyptian82932"/><!-- ???? -->
+      <map code="0x143f6" name="egyptian82934"/><!-- ???? -->
+      <map code="0x143f7" name="egyptian82935"/><!-- ???? -->
+      <map code="0x143f8" name="egyptian82936"/><!-- ???? -->
+      <map code="0x143f9" name="egyptian82937"/><!-- ???? -->
+    </cmap_format_12>
+    <cmap_format_4 platformID="3" platEncID="1" language="0">
+    </cmap_format_4>
+    <cmap_format_4 platformID="0" platEncID="3" language="0">
+    </cmap_format_4>
+  </cmap>
+
+  <hmtx>
+    <mtx name=".notdef" width="1000" lsb="0"/>
+    <mtx name="egyptian82716" width="1800" lsb="705"/>
+    <mtx name="egyptian82880" width="1800" lsb="332"/>
+    <mtx name="egyptian82883" width="1800" lsb="212"/>
+    <mtx name="egyptian82884" width="1800" lsb="212"/>
+    <mtx name="egyptian82885" width="1800" lsb="210"/>
+    <mtx name="egyptian82890" width="1800" lsb="230"/>
+    <mtx name="egyptian82891" width="1800" lsb="310"/>
+    <mtx name="egyptian82894" width="1800" lsb="322"/>
+    <mtx name="egyptian82895" width="1800" lsb="220"/>
+    <mtx name="egyptian82902" width="1800" lsb="245"/>
+    <mtx name="egyptian82903" width="1800" lsb="322"/>
+    <mtx name="egyptian82910" width="1800" lsb="212"/>
+    <mtx name="egyptian82911" width="1800" lsb="402"/>
+    <mtx name="egyptian82912" width="1800" lsb="487"/>
+    <mtx name="egyptian82919" width="1800" lsb="172"/>
+    <mtx name="egyptian82920" width="1800" lsb="400"/>
+    <mtx name="egyptian82921" width="1800" lsb="432"/>
+    <mtx name="egyptian82922" width="1800" lsb="452"/>
+    <mtx name="egyptian82923" width="1800" lsb="202"/>
+    <mtx name="egyptian82924" width="1800" lsb="650"/>
+    <mtx name="egyptian82925" width="1800" lsb="307"/>
+    <mtx name="egyptian82926" width="1800" lsb="422"/>
+    <mtx name="egyptian82927" width="1800" lsb="192"/>
+    <mtx name="egyptian82928" width="1800" lsb="192"/>
+    <mtx name="egyptian82929" width="1800" lsb="312"/>
+    <mtx name="egyptian82930" width="1800" lsb="200"/>
+    <mtx name="egyptian82931" width="1800" lsb="589"/>
+    <mtx name="egyptian82932" width="1800" lsb="199"/>
+    <mtx name="egyptian82934" width="1800" lsb="754"/>
+    <mtx name="egyptian82935" width="1800" lsb="192"/>
+    <mtx name="egyptian82936" width="1800" lsb="182"/>
+    <mtx name="egyptian82937" width="1800" lsb="210"/>
+  </hmtx>
+
+</ttFont>
