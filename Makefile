@@ -144,3 +144,7 @@ test-distribution: test-version
 
 test-version: all check-python
 	$(PYTHON) -B tests/integration/release_version.py
+
+.PHONY: release
+release: verify
+	$(PYTHON) -B aux/release.py

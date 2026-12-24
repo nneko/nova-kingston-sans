@@ -48,6 +48,7 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make family` | Build the same expanded OTF set as `make otf`. |
 | `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
+| `make release` | Run the default regression suite and package separate versioned OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make test` | Run the complete build and the standard regression checks. |
 | `make test-render` | Render every mapped character except NUL at 16, 32 and 64 pixels and shape multilingual samples. |
@@ -71,6 +72,21 @@ Run `make` from the repository root. For each style, the empty group in `source/
 Keep the README, licences and attribution files with each distribution. The core fonts under `build/core/` share names with the expanded base but contain only the original 46,491 mappings. Leave those files and the staging copies in `build/expanded/` out of release archives.
 
 The default distribution check verifies each pair against the staged OTF, compares decompressed tables except for the container checksum adjustment, and checks for 141,602 distinct assigned code points per style across all sixteen groups. Shared mappings count once. Use `make family-check` for deeper script checks and `make release-check` for the separate release gates.
+
+## Create release archives
+
+Run `make release` from the repository root. It reuses the incremental build, runs the same checks as `make` and starts packaging only after they pass. You can run it directly after `make core` or from a fresh checkout.
+
+For version 2.0.0 the two release assets are
+
+- `build/dist/Nova-Kingston-Sans-2.0.0-OTF.zip` for desktop installation
+- `build/dist/Nova-Kingston-Sans-2.0.0-WOFF.zip` for web use
+
+Each ZIP extracts into its own versioned folder with 80 fonts, the format-specific `README.txt`, `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the third-party `licences/` tree. The packager reads the version from the style dictionaries and checks both archives for the expected files and ZIP integrity before moving them into place.
+
+A successful rerun replaces the two ZIPs for that version. If tests fail, older archives may still be present. Check the command result before uploading. `make clean` removes the entire build directory, including `build/dist/`.
+
+Packaging is local. The separate `make release-check` target also enforces the extended geometry and full Unicode coverage gates. A successful `make release` does not certify those additional checks.
 
 ## Incremental builds
 

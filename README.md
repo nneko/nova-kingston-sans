@@ -115,7 +115,7 @@ make
 
 Run `make` again after edits. It reuses unchanged fonts and runs the default regression suite on every invocation. The first run after installing the incremental build update creates a local cache. Use `make clean` only when you want to start from scratch. See [incremental builds](docs/Build.md#incremental-builds) for details.
 
-Each format contains five base fonts and 75 companions. Distribute `build/opentype/` and `build/woff/` with their notices. The five core fonts in `build/core/` are intermediate files for compilation and testing.
+Each format contains five base fonts and 75 companions. Run `make release` to [package both formats](docs/Build.md#create-release-archives) with their notices in `build/dist/`. The five core fonts in `build/core/` are intermediate files for compilation and testing.
 
 | Command | Result |
 | --- | --- |
@@ -126,6 +126,7 @@ Each format contains five base fonts and 75 companions. Distribute `build/openty
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
 | `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
+| `make release` | Run the default regression suite and package separate versioned OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make review` | Generate manual inspection SVGs and the interactive checklist from local CSV references |
 | `make test` | Build both formats and run the regression suite |
