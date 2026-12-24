@@ -4,7 +4,7 @@
 
 Version 2.0.0 expands the multilingual family and refines the letterforms across all five styles. The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](source/licences) with the sources.
 
-[Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](LICENSE)
+[In use](#nova-kingston-sans-in-use) · [Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](LICENSE)
 
 **Nova Kingston Sans gives everyday lettering a new voice.**
 
@@ -117,6 +117,38 @@ Mark the language of each passage so the browser can apply the Tamil rule and th
 
 For each additional style, add an `@font-face` rule for the corresponding file in each family you use. Set SemiBold to weight 600, Bold to 700 and Italic to weight 400 with `font-style: italic`. Give Monospace a separate family name so it can be selected independently of Regular.
 
+## Nova Kingston Sans in use
+
+Follow *Kingston After Dark*, a fictional radio session, from the n-os music player to the web and the printed poster. Open any illustration to see the lettering at full size.
+
+**Using the samples** — You can use the fonts commercially in your own designs. The [gallery artwork licence](docs/samples/LICENSE.txt) allows noncommercial sharing and adaptation of the mockups, posters and embedded images. Commercial reuse of the artwork requires prior written permission.
+
+### Music player
+
+In light and dark mode, Bold brings the current track forward. Regular carries the queue, and Monospace keeps the playback times aligned as the seconds change.
+
+[![Light and dark n-os music players showing Harbour Lights and the next two tracks](docs/samples/player.svg)](docs/samples/player.svg)
+
+### Radio website
+
+The curved arm of the **K** and the arched crossbar of the **A** stand out in the headline. The same family sets the navigation, programme description and schedule.
+
+[![Island Radio home page with a Kingston After Dark headline beside a sunset over the harbour](docs/samples/radio.svg)](docs/samples/radio.svg)
+
+### Concert poster
+
+On the *Kingston After Dark* poster, Bold fills the width of the harbour scene. Extra space between the letters brings the smaller SemiBold line out to the same edges.
+
+[![Kingston After Dark concert poster with an illustrated view of the city lights reflected in Kingston Harbour at dusk](docs/samples/poster.svg)](docs/samples/poster.svg)
+
+### Family art workshops
+
+*Growing in Colour* pairs the same portrait with two kinds of light. Bold and SemiBold fill the same width at different sizes, keeping the natural spacing of both lines. In the invitation below the portrait, a single italic *a* picks up the colour of the second line.
+
+| Daylight | Blacklight |
+| --- | --- |
+| [![Growing in Colour with a smiling child painted in daylight colours](docs/samples/growing-light.svg)](docs/samples/growing-light.svg) | [![Growing in Colour with the same portrait in blue, violet and crimson](docs/samples/growing-dark.svg)](docs/samples/growing-dark.svg) |
+
 ## Build from source
 
 Linux and macOS share one build and validation suite. The full suite uses a C++17 compiler, HarfBuzz and FreeType. Follow the [build and validation guide](docs/Build.md) to prepare Python and reproduce the release. Run the following commands from the repository root after setup.
@@ -158,6 +190,8 @@ The [SVG sheets](source/) provide the outlines. Each style has XML metadata in `
 
 ## Licensing and attribution
 
-The [root LICENSE](LICENSE) contains two separate grants. SIL OFL 1.1 covers the Chiron-derived font software, including modified outlines, source fonts and distributed fonts. BSD 3-Clause applies to independently authored project tooling. Both font formats ship with the root LICENSE.
+The [root LICENSE](LICENSE) sets out the terms for the fonts, tooling and gallery artwork. SIL OFL 1.1 covers the Chiron-derived font software, including modified outlines, source fonts and distributed fonts. BSD 3-Clause applies to independently authored project tooling. Both font formats ship with the root LICENSE.
+
+The [sample artwork](docs/samples/LICENSE.txt) has separate noncommercial terms. Keep the notice with copies and identify any changes. These terms also cover images extracted from the SVGs.
 
 Reference families retain their own terms. See the [reference inventory](resources/Sources.csv) and the LICENSE in each family directory.

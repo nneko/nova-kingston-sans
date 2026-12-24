@@ -1,4 +1,4 @@
-Nova Kingston Sans 1.0
+Nova Kingston Sans 2.0.0
 
 Font software
 -------------
@@ -208,3 +208,8 @@ Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tangut)
 Copyright 2022 The Noto Project Authors (https://github.com/notofonts/tibetan)
 
 Copyright (c) 2024 by Fitzgerald P. Köeingsegg. All rights reserved.
+
+Gallery artwork
+---------------
+
+The sample designs in docs/samples/ and their embedded artwork have separate terms in docs/samples/LICENSE.txt. Commercial use of these samples requires prior written permission from the relevant rights holders. These terms apply only to the gallery artwork. They do not change the licences for the font software or tooling, or restrict commercial use of the fonts in independent designs.

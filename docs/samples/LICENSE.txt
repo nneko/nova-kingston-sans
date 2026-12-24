@@ -1,0 +1,29 @@
+Nova Kingston Sans gallery artwork licence
+
+Scope
+
+These terms cover the five sample designs in docs/samples/ and the illustrations and portraits embedded in them, including copies extracted from the SVGs. They apply only to rights the rights holders can license.
+
+    player.svg          n-os music player
+    radio.svg           Island Radio website
+    poster.svg          Kingston After Dark
+    growing-light.svg   Growing in Colour, daylight
+    growing-dark.svg    Growing in Colour, blacklight
+
+Noncommercial use
+
+You may copy, display, share and adapt the samples for noncommercial purposes. Include this licence or the notice below with each copy or adaptation. Identify any changes you make.
+
+Commercial use
+
+Commercial use requires prior written permission from the relevant rights holders. Commercial use means use primarily intended for commercial advantage or monetary compensation. Examples include advertising, business promotions, paid client work, merchandise and resale. This applies to the samples in whole or in part, including modified versions.
+
+Other rights
+
+The font software and project tooling retain their separate licences. You may use Nova Kingston Sans in your own commercial designs under the SIL Open Font License 1.1. These gallery terms do not restrict independent work created with the fonts.
+
+This licence does not grant rights to a person's likeness, privacy, trademarks or third-party material. It does not limit uses permitted by law without permission.
+
+Notice to keep with copies
+
+Nova Kingston Sans gallery artwork. Noncommercial use only. Keep this notice and identify changes. Commercial use requires prior written permission from the relevant rights holders. See docs/samples/LICENSE.txt in the Nova Kingston Sans repository.
