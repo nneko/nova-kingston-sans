@@ -1,6 +1,7 @@
 """Publish the expanded desktop set and the notices for each format."""
 from pathlib import Path
 import json
+import filecmp
 import os
 import shutil
 from tempfile import TemporaryDirectory
@@ -35,6 +36,9 @@ if __name__ == "__main__":
         for stem in stems():
             name = stem + ".otf"
             tmp = Path(staging) / name
-            shutil.copyfile(Path("build/expanded") / name, tmp)
+            source = Path("build/expanded") / name
+            if (dest / name).is_file() and filecmp.cmp(source, dest / name, shallow=False):
+                continue
+            shutil.copyfile(source, tmp)
             os.replace(tmp, dest / name)
     notices(dest, "README.txt")

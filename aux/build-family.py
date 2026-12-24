@@ -10,16 +10,40 @@ from fontTools import subset
 from fontTools.fontBuilder import FontBuilder
 
 import json
+import hashlib
+from io import BytesIO
+import os
+from tempfile import TemporaryDirectory
+from incremental import ensure, read_stamp, signature, write_stamp
 GROUPS=json.loads(Path('source/family.json').read_text())
-def build(style,group,scripts):
+def load_core(style, group):
     base=TTFont(f'build/core/opentype/NovaKingstonSans-{style}.otf',recalcTimestamp=False,recalcBBoxes=False,cfg={'fontTools.ttLib.tables.otBase:USE_HARFBUZZ_REPACKER':False})
-    root=Path('source',style)
     if group:
         options=subset.Options()
         options.name_IDs=['*']
         sub=subset.Subsetter(options=options)
         sub.populate(unicodes=list(range(32,127))+[160,0x200c,0x200d,0x25cc])
         sub.subset(base)
+    return base
+
+
+def shared_key(style, core_key):
+    # The subset includes retained layout, metrics and naming, not just the cmap.
+    stamp = Path('build/.state/subsets', style + '.json')
+    previous = read_stamp(stamp)
+    if previous.get('core') == core_key and previous.get('subset'):
+        return previous['subset']
+    stream = BytesIO()
+    with load_core(style, True) as subset_font:
+        subset_font.save(stream, reorderTables=False)
+    value = hashlib.sha256(stream.getvalue()).hexdigest()
+    write_stamp(stamp, {'core': core_key, 'subset': value})
+    return value
+
+
+def build(style,group,scripts):
+    root = Path('source', style)
+    base = load_core(style, group)
     order=list(base.getGlyphOrder())
     cmap=dict(base.getBestCmap())
     top=base['CFF '].cff[0]
@@ -83,10 +107,22 @@ def build(style,group,scripts):
     base['CFF '].cff.fontNames=[ps]
     target=Path('build/expanded')
     target.mkdir(parents=True,exist_ok=True)
-    base.save(target/(ps+'.otf'))
+    with TemporaryDirectory(dir=target) as staging:
+        tmp = Path(staging, ps+'.otf')
+        base.save(tmp)
+        os.replace(tmp, target/tmp.name)
+    base.close()
     print(ps,len(cmap),len(order),flush=True)
 if __name__=='__main__':
     for style in sys.argv[1:] or ['Regular','SemiBold','Bold','Italic','Monospace']:
-        for group,scripts in GROUPS.items():
-            build(style,group,scripts)
+        core = Path('build/core/opentype', 'NovaKingstonSans-'+style+'.otf')
+        core_key = signature([__file__, core])
+        subset_key = shared_key(style, core_key)
+        for group, scripts in GROUPS.items():
+            inputs = [Path('source', style, script.capitalize()+ext)
+                      for script in scripts for ext in ('.svg', '.ttx')]
+            key = signature([__file__, *inputs],
+                            [style, group, scripts, subset_key if group else core_key])
+            output = Path('build/expanded', 'NovaKingstonSans'+group+'-'+style+'.otf')
+            ensure(output, key, lambda: build(style, group, scripts))
 

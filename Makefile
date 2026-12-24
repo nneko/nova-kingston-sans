@@ -7,7 +7,6 @@ PYTHON ?= python3
 OTF := $(STYLES:%=build/core/opentype/NovaKingstonSans-%.otf)
 CFF := $(STYLES:%=build/outlines/%.cff)
 .PHONY: all outlines otf woff test banner FORCE
-.SECONDARY: $(CFF)
 .PHONY: core test-distribution
 all: woff
 
@@ -26,19 +25,20 @@ otf: core
 woff: otf
 	$(PYTHON) -B aux/webfonts.py
 
-# Always check for edited and missing sheets. Identical output keeps its timestamp.
+# Always check signatures, even for edits with unchanged modification times.
 FORCE:
 
-build/outlines/%.cff: FORCE source/%/dictionary.json source/%/extra/notdef.svg source/%/metadata.ttx aux/%.index aux/compile-outlines.py
-	$(PYTHON) -B aux/compile-outlines.py $*
+$(CFF): build/outlines/%.cff: FORCE source/%/dictionary.json source/%/extra/notdef.svg source/%/metadata.ttx aux/%.index aux/compile-outlines.py
+	$(PYTHON) -B aux/incremental.py outlines $*
 
-build/core/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py FORCE
-	$(PYTHON) -B aux/build.py $*
+$(OTF): build/core/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py FORCE
+	$(PYTHON) -B aux/incremental.py core $*
 
 banner: core
 	$(PYTHON) -B aux/banner.py build/banner.svg
 
 test: all check-python review test-distribution
+	$(PYTHON) -B tests/unit/test_incremental.py
 	$(PYTHON) -B tests/unit/test_manifest.py
 	$(PYTHON) -B tests/integration/test_tables.py
 	$(PYTHON) -B tests/integration/svg_outlines.py

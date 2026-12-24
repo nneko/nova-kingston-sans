@@ -34,6 +34,77 @@ The expanded source review maps 141,602 distinct Unicode code points across the 
 
 For published versions, download the [release files](https://github.com/nneko/nova-Kingston-sans/releases). Install the OpenType files for desktop use or serve the WOFF files on the web. Keep the accompanying LICENSE with the fonts.
 
+### Choose the fonts you need
+
+Start with **Nova Kingston Sans**. The base family includes Latin and extended Latin, Greek, Cyrillic, Arabic, Hebrew, Japanese kana, Korean Hangul and a core set of Han ideographs. Add companion families for the other scripts in your text. For example, a document in English, Arabic and Tamil needs the base family and **Nova Kingston Sans Extended South**.
+
+Each format includes five base files and 75 companion files across all five styles. That gives you **80 OTFs for desktop use and 80 WOFFs for the web**. Choose the format, families and styles your project uses.
+
+### Extended family coverage
+
+Each name below follows **Nova Kingston Sans** in the font menu. The table lists representative coverage. See the [script guide](docs/Specification.html#repertoire) for coverage limits and the [family manifest](source/family.json) for the source groups.
+
+| Extended family | Writing systems and characters |
+| --- | --- |
+| Extended Indic | Devanagari, Bengali, Gujarati, Gurmukhi and Odia |
+| Extended South | Tamil, Telugu, Kannada, Malayalam and Sinhala |
+| Extended Southeast | Thai, Lao, Khmer, Myanmar, Balinese, Javanese and Tai Tham |
+| Extended Caucasus | Armenian, Georgian and Syriac |
+| Extended Ethiopic | Ethiopic |
+| Extended Asian | Yi, Tangut, Mongolian and Tibetan |
+| Extended African | Vai, Bamum and Adlam |
+| Extended American | Canadian Aboriginal syllabics and Cherokee |
+| Extended HanOne | Additional Han ideographs, including the first part of CJK Extension B |
+| Extended HanTwo | Additional Han ideographs from U+2A0E3 onward, including later extensions |
+| Extended Historic | Egyptian hieroglyphs, cuneiform and selected seal script characters |
+| Extended Letters | Additional letters, modifiers, Runic, Ogham and historical numerals |
+| Extended Mathematics | Mathematical symbols and operators |
+| Extended Symbols | Braille patterns, phonetic marks, geometric forms and outlined characters |
+| Extended Signs | Additional signs, pictographs and legacy computing symbols |
+
+### Desktop use
+
+Install the base OTFs and the matching styles of any companions you need. Select **Nova Kingston Sans** in your application. If it supports a custom fallback list, put the base family first and the companions after it. Otherwise, select the companion directly for the relevant passage. For example, use **Nova Kingston Sans Extended Asian** for a Tibetan paragraph.
+
+### Web use
+
+Copy the WOFF files you need into a directory served at `/fonts/`, or adjust the URLs below. This example pairs the base family with Extended South for English and Tamil.
+
+```css
+@font-face {
+  font-family: "Nova Kingston Sans";
+  src: url("/fonts/NovaKingstonSans-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nova Kingston Sans Extended South";
+  src: url("/fonts/NovaKingstonSansExtendedSouth-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Nova Kingston Sans", "Nova Kingston Sans Extended South", sans-serif;
+}
+
+:lang(ta) {
+  font-family: "Nova Kingston Sans Extended South", "Nova Kingston Sans", sans-serif;
+}
+```
+
+Mark the language of each passage so the browser can apply the Tamil rule and the appropriate text shaping.
+
+```html
+<p lang="en">Good morning</p>
+<p lang="ta">காலை வணக்கம்</p>
+```
+
+For each additional style, add an `@font-face` rule for the corresponding file in each family you use. Set SemiBold to weight 600, Bold to 700 and Italic to weight 400 with `font-style: italic`. Give Monospace a separate family name so it can be selected independently of Regular.
+
 ## Build from source
 
 Linux and macOS share one build and validation suite. The full suite uses a C++17 compiler, HarfBuzz and FreeType. Follow the [build and validation guide](docs/Build.md) to prepare Python and reproduce the release. Run the following commands from the repository root after setup.
@@ -41,6 +112,8 @@ Linux and macOS share one build and validation suite. The full suite uses a C++1
 ```sh
 make
 ```
+
+Run `make` again after edits. It reuses unchanged fonts and runs the default regression suite on every invocation. The first run after installing the incremental build update creates a local cache. Use `make clean` only when you want to start from scratch. See [incremental builds](docs/Build.md#incremental-builds) for details.
 
 Each format contains five base fonts and 75 companions. Distribute `build/opentype/` and `build/woff/` with their notices. The five core fonts in `build/core/` are intermediate files for compilation and testing.
 

@@ -72,6 +72,19 @@ Keep the README, licences and attribution files with each distribution. The core
 
 The default distribution check verifies each pair against the staged OTF, compares decompressed tables except for the container checksum adjustment, and checks for 141,602 distinct assigned code points per style across all sixteen groups. Shared mappings count once. Use `make family-check` for deeper script checks and `make release-check` for the separate release gates.
 
+## Incremental builds
+
+Run `make` after changing a source. The first run with this version of the build tools establishes fingerprints in `build/.state/`. This can take as long as a full build. No cleanup is needed when applying an update.
+
+Each stage checks the contents of its inputs and output. Editing a file without changing its timestamp still invalidates the affected stage. Touching an unchanged file does not. A missing or damaged output is regenerated or copied from its verified staging file. A failed stage records no new success.
+
+- A change to a script SVG or layout TTX affects its group in that style. Editing Regular Tamil, for example, updates Extended South Regular.
+- An outline, spacing or metadata change in a core style can affect the expanded base. Companion groups also update when their shared subset changes. Changes to the compiler or toolchain can invalidate multiple stages.
+- A WOFF depends on the contents of its matching OTF. Changing documentation does not invalidate font outputs.
+- `make core` followed by `make` reuses the verified core files. The default regression suite still runs on a cache hit, including checks that recompile tables in memory. The separate `make family-check` and `make release-check` gates also run their checks whenever requested.
+
+Use `make all` to update only the distribution. Keep the cache with the build directory. The cache is local and should be excluded from release archives.
+
 ## Clean the build directory
 
 Run `make clean` from the repository root to remove `build/` and everything inside it. Move any files you want to keep outside that directory first. The command succeeds even if `build/` is already absent.
