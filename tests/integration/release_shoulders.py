@@ -1,3 +1,4 @@
+from release_metadata import check_release_names
 from height_rules import guides
 import sys
 from pathlib import Path
@@ -40,6 +41,8 @@ for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
  for tag in a.reader.keys():
   if tag=='GPOS':
    require_features(b)
+  elif tag=='name':
+   check_release_names(a['name'], b['name'], Path(filename).stem)
   elif tag not in ('CFF ','head'):assert a.reader[tag]==b.reader[tag],tag
  cm=b.getBestCmap();A,B=[t['CFF '].cff[0].CharStrings for t in (a,b)]
  allowed=set(changed)|set(json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s])|EDITABLE

@@ -39,6 +39,7 @@ banner: core
 
 test: all check-python review test-distribution
 	$(PYTHON) -B tests/unit/test_incremental.py
+	$(PYTHON) -B tests/unit/test_release_metadata.py
 	$(PYTHON) -B tests/unit/test_manifest.py
 	$(PYTHON) -B tests/integration/test_tables.py
 	$(PYTHON) -B tests/integration/svg_outlines.py
