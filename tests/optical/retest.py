@@ -35,19 +35,27 @@ if args.csv:
   shutil.copyfile(Path('tests/fixtures/widths')/(name+'.csv'),widths/(name+'.csv'))
 verify(widths)
 refs={'SemiBold':'ChironSemiBold NotoCJKBold UbuntuBold Noto','Bold':'ChironBold NotoCJKBold UbuntuBold Noto','Italic':'Chiron Noto NotoCJK UbuntuItalic','Monospace':'Chiron Noto NotoCJK UbuntuMono','Chiron':'Noto NotoCJK Ubuntu','NotoCJK':'Chiron Ubuntu','Ubuntu':'Chiron Noto NotoCJK'}
-with (p/'validation/statistics.txt').open('x') as out:
- for s in styles+['Chiron','NotoCJK','Ubuntu']:
-  run('compare',s,*refs.get(s,'Chiron Noto NotoCJK Ubuntu').split(),'NotoMath','NotoSymbols',output=out)
-with (p/'validation/independent/summary.txt').open('x') as out:
- for s in ('Regular','Chiron'):
-  run('independent',s,'Noto','NotoCJK','Ubuntu','NotoMath','NotoSymbols',output=out)
+# Each process owns its source-prefixed CSV and JSON files. Merge stdout
+# in the same order as a serial run before changing the cohort directory.
+sys.path.insert(0, str(root/'aux'))
+from nks_jobs import ordered
+
+def comparisons(script, jobs, destination):
+ def compare(args):
+  return subprocess.check_output([sys.executable,'-B','aux/'+script+'.py',*args],cwd=p)
+ with destination.open('xb') as output:
+  for block in ordered(compare,jobs,threads=True):
+   output.write(block)
+
+comparisons('compare',[(s,*refs.get(s,'Chiron Noto NotoCJK Ubuntu').split(),'NotoMath','NotoSymbols')
+                       for s in styles+['Chiron','NotoCJK','Ubuntu']],p/'validation/statistics.txt')
+comparisons('independent',[(s,'Noto','NotoCJK','Ubuntu','NotoMath','NotoSymbols')
+                           for s in ('Regular','Chiron')],p/'validation/independent/summary.txt')
 # Keep the Latin-only reference cohorts as an additional comparison.
 (p/'validation/balance').rename(p/'validation/multilingual')
 (p/'validation/balance').mkdir()
 latin={'Regular':'Chiron Ubuntu Noto','SemiBold':'ChironSemiBold UbuntuBold NotoBold','Bold':'ChironBold UbuntuBold NotoBold','Italic':'Chiron UbuntuItalic NotoItalic','Monospace':'Chiron Ubuntu Noto'}
-with (p/'validation/latin.txt').open('x') as out:
- for s,group in latin.items():
-  run('compare',s,*group.split(),output=out)
+comparisons('compare',[(s,*group.split()) for s,group in latin.items()],p/'validation/latin.txt')
 (p/'validation/balance').rename(p/'validation/latin')
 (p/'validation/multilingual').rename(p/'validation/balance')
 v=p/'validation'

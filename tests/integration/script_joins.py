@@ -1,35 +1,19 @@
-"""Flag new sites independently of the stricter zero-warning family check."""
-from collections import Counter
-import ast
-import csv
+"""Require an exact match for both the raw scan and the accepted queue."""
+import sys,json
 from pathlib import Path
-import sys
-import json
+sys.path.insert(0,'aux')
+from geometry_inventory import accepted
 
-def inventory(file):
-    result=Counter()
-    with Path(file).open() as stream:
-        for row in csv.DictReader(stream):
-            a,b=ast.literal_eval(row['Detail'])[:2]
-            kind=row['Indicator']
-            if kind=='dimple':
-                kind=b if isinstance(b,str) else 'turn'
-                site=str(a)
-            else:
-                site=f'{a or 0:.3f},{b or 0:.3f}'
-            result[(row['Face'],row['Glyph'],kind,site)]+=1
-    return result
+def main():
+    root=Path('build/expanded')
+    if len(sys.argv)>1 and Path(sys.argv[1]).resolve()!=(root/'unresolved.csv').resolve():
+        raise ValueError('Unexpected review file')
+    styles=('Regular','SemiBold','Bold','Italic','Monospace')
+    faces={f'NovaKingstonSans{suffix}-{style}' for suffix in json.loads(
+        Path('source/family.json').read_text()) for style in styles}
+    if len(faces)!=80 or any(not (root/(face+'.otf')).is_file() for face in faces):
+        raise ValueError('Incomplete family')
+    print(accepted(root,faces),'accepted observations, no changes')
 
 if __name__=='__main__':
-    root=Path('build/expanded')
-    styles=('Regular','SemiBold','Bold','Italic','Monospace')
-    for suffix in json.loads(Path('source/family.json').read_text()):
-        for style in styles:
-            assert (root/f'NovaKingstonSans{suffix}-{style}.otf').is_file()
-    with open('tests/fixtures/script-sites.csv') as stream:
-        expected=Counter(tuple(row) for row in csv.reader(stream))
-    actual=inventory(sys.argv[1] if len(sys.argv)>1 else root/'review.csv')
-    new=actual-expected
-    if new:
-        raise SystemExit(f'{sum(new.values())} new geometry sites, including {new.most_common(3)}')
-    print('No additional geometry sites. Outstanding indicators',sum(actual.values()))
+    main()

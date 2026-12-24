@@ -23,26 +23,43 @@ def verified(root):
                         if round_tip(p.value,a[-1],style):
                             yield face,f.getGlyphName(gid),str(a[-1])
 
-def classify(root):
+def merged(folder, header):
+    for file in sorted(folder.glob('*.classified'), key=lambda path:path.stem):
+        with file.open(newline='') as stream:
+            for row in csv.reader(stream):
+                if len(row)!=len(header)+1 or row[0]!=file.stem:
+                    raise ValueError(('Invalid face review',file))
+                yield dict(zip(header,row)),row[-1]
+
+
+def classify(root, classified=None):
+    from review_queue import review
     tips=set(verified(root))
     with (root/'review.csv').open() as f, (root/'unresolved.csv').open('w',newline='') as o, (root/'verified.csv').open('w',newline='') as v:
-        rows=csv.reader(f)
+        rows=csv.DictReader(f)
         pending=csv.writer(o)
         passed=csv.writer(v)
-        header=next(rows)
-        pending.writerow(header)
+        header=rows.fieldnames
+        if header != 'Face Glyph Indicator Detail Contour Edge Classification'.split():
+            raise ValueError('Regenerate review.csv with aux/check-script-geometry.py before classification')
+        pending.writerow(header+["Geometry"])
         passed.writerow(header+['Evidence'])
         unresolved=0
-        for row in rows:
-            face,glyph,kind,site=row
+        for record,geometry in (review(rows,root) if classified is None else merged(classified,header)):
+            row=[record[k] for k in header]
+            face,glyph,kind,site=row[:4]
             key=face,glyph,site
             if kind=='reverse' and key in tips:
                 tips.remove(key)
                 passed.writerow(row+['Tangent semicircular terminal meeting the approved inner K arc'])
+            elif kind=='reverse' and row[6]=='exact monotone S':
+                passed.writerow(row+['Exact tangent and monotone axes with one change of curvature'])
+            elif kind=='dimple' and geometry=='single monotone cubic inflection':
+                passed.writerow(row+['Single interior curvature root with monotone axes and positive forward derivative'])
             else:
-                pending.writerow(row)
+                pending.writerow(row+[geometry])
                 unresolved+=1
     return unresolved
 
 if __name__=='__main__':
-    print(classify(Path('build/expanded')),'observations still open')
+    print(classify(Path('build/expanded')),'observations for baseline comparison')

@@ -36,7 +36,7 @@ class Commands(list):
         self.append(4)
 
 
-def measure(exe, path, destination, ids=None):
+def _measure(exe, path, destination, ids=None):
     face = hb.Face(Path(path).read_bytes())
     font = hb.Font(face)
     font.scale = (face.upem, face.upem)
@@ -60,3 +60,32 @@ def measure(exe, path, destination, ids=None):
         process.stdin.close()
         if process.wait():
             raise subprocess.CalledProcessError(process.returncode, process.args)
+
+
+def measure(exe, path, destination, ids=None):
+    # Only cache raw measurements. Every caller still runs all comparisons.
+    import hashlib
+    import tempfile
+    import sys
+    root = os.environ.get('NKS_MEASUREMENTS')
+    if not root or os.getenv('NKS_CACHE') == '0':
+        return _measure(exe, path, destination, ids)
+    key = hashlib.sha256(repr((sys.version_info[:3], sys.byteorder, hb.__version__,
+                               hb.version_string(), ids is None)).encode())
+    for file in [__file__, exe, path] + ([] if ids is None else [ids]):
+        key.update(hashlib.sha256(Path(file).read_bytes()).digest())
+    cache = Path(root) / (key.hexdigest() + '.bin')
+    try:
+        data = cache.read_bytes()
+    except FileNotFoundError:
+        data = b''
+    if data and data[:32] == hashlib.sha256(key.digest() + data[32:]).digest():
+        with destination.open('xb') as output:
+            output.write(data[32:])
+        return
+    _measure(exe, path, destination, ids)
+    payload = destination.read_bytes()
+    cache.parent.mkdir(parents=True, exist_ok=True)
+    with tempfile.NamedTemporaryFile(dir=cache.parent, delete=False) as tmp:
+        tmp.write(hashlib.sha256(key.digest() + payload).digest()+payload)
+    os.replace(tmp.name, cache)

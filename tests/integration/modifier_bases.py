@@ -7,6 +7,9 @@ from fontTools.pens.recordingPen import RecordingPen
 from fontTools.pens.transformPen import TransformPen
 from script_sources import contour
 from design_rules import STYLES
+import sys
+sys.path.insert(0, str(Path('aux').resolve()))
+from nks_jobs import ordered
 import math
 
 def verify(style):
@@ -41,5 +44,4 @@ def verify(style):
     print(style,'modifier derivations verified')
 
 if __name__=='__main__':
-    for style in STYLES:
-        verify(style)
+    list(ordered(verify, STYLES))

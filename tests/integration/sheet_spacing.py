@@ -4,22 +4,25 @@ import re
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from fontTools.pens.boundsPen import BoundsPen
-from fontTools.svgLib.path import parse_path
+import sys
+sys.path.insert(0, str(Path('aux').resolve()))
+from nks_jobs import ordered
+from nks_vectors import vectors
+from fontTools.pens.recordingPen import replayRecording
 
 STYLES=('Regular','SemiBold','Bold','Italic','Monospace')
 GAP=200
 
 def boxes(sheet):
-    svg=ET.parse(sheet).getroot()
-    x,y,w,h=map(float,svg.get('viewBox').split())
-    assert x==y==0 and min(w,h)>0
-    for g in svg:
-        transform=re.fullmatch(r'translate\(([-.0-9]+) ([-.0-9]+)\) scale\(1 -1\)',g.get('transform'))
-        assert transform is not None,(sheet,g.get('id'))
+    for key, attr, view, commands in vectors(sheet):
+        x,y,w,h=map(float,view.split())
+        assert x==y==0 and min(w,h)>0
+        transform=re.fullmatch(r'translate\(([-.0-9]+) ([-.0-9]+)\) scale\(1 -1\)',attr)
+        assert transform is not None,(sheet,key)
         dx,dy=map(float,transform.groups())
         pen=BoundsPen(None)
-        parse_path(g[0].get('d'),pen)
-        yield g.get('id'),pen.bounds,dx,dy,w,h
+        replayRecording(commands,pen)
+        yield key,pen.bounds,dx,dy,w,h
 
 def check(sheet):
     occupied=[]
@@ -46,12 +49,13 @@ def check(sheet):
 if __name__=='__main__':
     total=0
     errors=[]
-    for scripts in json.loads(Path('source/family.json').read_text()).values():
-        for script in scripts:
-            for style in STYLES:
-                n,bad=check(Path('source',style,script.capitalize()+'.svg'))
-                assert n>0
-                total+=n
-                errors.extend((style,script,*pair) for pair in bad)
+    tasks=[(style,script,Path('source',style,script.capitalize()+'.svg'))
+           for scripts in json.loads(Path('source/family.json').read_text()).values()
+           for script in scripts for style in STYLES]
+    tasks.sort(key=lambda t:-t[2].stat().st_size)
+    for (style,script,_),(n,bad) in zip(tasks,ordered(check,[t[2] for t in tasks])):
+        assert n>0
+        total+=n
+        errors.extend((style,script,*pair) for pair in bad)
     assert not errors,(len(errors),errors[:8])
     print(total,'glyphs passed sheet spacing and clipping checks')

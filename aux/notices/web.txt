@@ -1,8 +1,8 @@
-Nova Kingston Sans 2.0.0 · Web
+Nova Kingston Sans 2.0.1 · Web
 ==============================
 
-Download Nova-Kingston-Sans-2.0.0-WOFF.zip for websites and web applications. For desktop installation, choose Nova-Kingston-Sans-2.0.0-OTF.zip instead. Both archives are available at
-https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0
+Download Nova-Kingston-Sans-2.0.1-WOFF.zip for websites and web applications. For desktop installation, choose Nova-Kingston-Sans-2.0.1-OTF.zip instead. Both archives are available at
+https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.1
 
 This folder contains 80 WOFF files. The base and each of the 15 companions come in Regular, SemiBold, Bold, Italic and Monospace.
 

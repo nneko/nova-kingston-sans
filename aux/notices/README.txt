@@ -1,8 +1,8 @@
-Nova Kingston Sans 2.0.0 · Desktop
+Nova Kingston Sans 2.0.1 · Desktop
 ==================================
 
-Download Nova-Kingston-Sans-2.0.0-OTF.zip for documents, presentations, design and print. For websites, choose Nova-Kingston-Sans-2.0.0-WOFF.zip instead. Both archives are available at
-https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0
+Download Nova-Kingston-Sans-2.0.1-OTF.zip for documents, presentations, design and print. For websites, choose Nova-Kingston-Sans-2.0.1-WOFF.zip instead. Both archives are available at
+https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.1
 
 This folder contains 80 OpenType fonts. The base and each of the 15 companions come in Regular, SemiBold, Bold, Italic and Monospace.
 

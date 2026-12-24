@@ -4,11 +4,15 @@ from pathlib import Path
 import json
 from xml.etree import ElementTree as ET
 
+import sys
+sys.path.insert(0,'aux')
+from nks_mappings import mappings
+
 def verify(sheet):
     mapping=defaultdict(set)
-    for m in ET.parse(sheet.with_suffix('.ttx')).iter('map'):
-        if m.get('code'):
-            mapping[m.get('name')].add(int(m.get('code'),0))
+    codes,_=mappings(sheet.with_suffix('.ttx'))
+    for name,cp in codes:
+        mapping[name].add(cp)
     root=ET.parse(sheet).getroot()
     _,_,width,height=map(float,root.get('viewBox').split())
     for g in root:

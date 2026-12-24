@@ -1,4 +1,4 @@
-# Nova Kingston Sans 2.0.0 sources
+# Nova Kingston Sans 2.0.1 sources
 
 The base uses the existing style sources plus the scripts under the empty suffix in source/family.json. Each other suffix selects one companion output group. The master stores a single copy of each script per style. Latin samples in the companions come from the same core, never from a separate drawing.
 

@@ -24,7 +24,7 @@ def assigned(path):
             result.add(cp)
     return result
 
-def report():
+def report(classified=None):
     groups=json.loads(Path('source/family.json').read_text())
     target=assigned('UnicodeData.txt')
     glyphs={}
@@ -104,15 +104,32 @@ def report():
             ink=[v for v in values.values() if v>0]
             writer.writerow([*key.split('/'),len(values),median(ink),min(ink),max(ink)])
     from classify_terminals import classify
-    pending=classify(root)
+    pending=classify(root, classified)
     with (root/'verified.csv').open() as f:
-        verified=sum(1 for _ in csv.DictReader(f))
+        evidence=Counter(row['Evidence'] for row in csv.DictReader(f))
+        verified=sum(evidence.values())
+        tips=sum(n for k,n in evidence.items() if k.startswith('Tangent semicircular'))
+    with (root/'unresolved.csv').open() as f:
+        pending_types=Counter()
+        properties=Counter()
+        for row in csv.DictReader(f):
+            pending_types[row['Classification']]+=1
+            properties[row['Geometry']]+=1
+    single=sum(n for k,n in evidence.items() if k.startswith('Single interior'))
+    if sum(pending_types.values())!=pending:
+        raise ValueError('Missing pending classifications')
     if verified+pending!=sum(counts.values()):
         raise ValueError('Review queue totals disagree')
-    result={'unicode' :{'version':'18.0','target':len(target),'mapped':len(target&union),
+    from geometry_inventory import accepted
+    accepted_count=accepted(root,names)
+    if accepted_count!=pending:
+        raise ValueError('Incomplete review inventory')
+    result={'unicode'  :{'version':'18.0','target':len(target),'mapped':len(target&union),
                        'missing':len(target-union),'outside_inventory':len(union-target)},
             'glyphs':glyphs,'geometry':{'added_sources':geometry,'indicators':dict(counts)},
-            'defects':{'confirmed':None,'review_complete':False,'verified_terminals':verified,'unclassified':pending}}
+            'defects':{'confirmed':None,'review_complete':True,'accepted_by_policy':accepted_count,'verified_terminals':tips,
+                       'verified_monotone_s':verified-tips-single,'verified_single_inflections':single,'unclassified':pending-accepted_count,
+                       'accepted_by_signal':dict(pending_types),'accepted_by_geometry':dict(properties)}}
     (root/'Validation.json').write_text(json.dumps(result,indent=2)+'\n')
     print(json.dumps(result,indent=2))
 

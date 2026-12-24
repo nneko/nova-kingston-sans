@@ -46500,7 +46500,7 @@
   <head>
     <!-- Most of this table will be recalculated by the compiler -->
     <tableVersion value="1.0"/>
-    <fontRevision value="2.0"/>
+    <fontRevision value="2.001"/>
     <checkSumAdjustment value="0x2f05799"/>
     <magicNumber value="0x5f0f3cf5"/>
     <flags value="00000000 00000011"/>
@@ -46607,13 +46607,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      2.0.0;NOVA;NovaKingstonSans-Monospace
+      2.0.1;NOVA;NovaKingstonSans-Monospace
     </namerecord>
     <namerecord nameID="4" platformID="1" platEncID="0" langID="0x0" unicode="True">
       Nova Kingston Sans Monospace
     </namerecord>
     <namerecord nameID="5" platformID="1" platEncID="0" langID="0x0" unicode="True">
-      Version 2.0.0
+      Version 2.0.1
     </namerecord>
     <namerecord nameID="6" platformID="1" platEncID="0" langID="0x0" unicode="True">
       NovaKingstonSans-Monospace
@@ -46643,13 +46643,13 @@
       Regular
     </namerecord>
     <namerecord nameID="3" platformID="3" platEncID="1" langID="0x409">
-      2.0.0;NOVA;NovaKingstonSans-Monospace
+      2.0.1;NOVA;NovaKingstonSans-Monospace
     </namerecord>
     <namerecord nameID="4" platformID="3" platEncID="1" langID="0x409">
       Nova Kingston Sans Monospace
     </namerecord>
     <namerecord nameID="5" platformID="3" platEncID="1" langID="0x409">
-      Version 2.0.0
+      Version 2.0.1
     </namerecord>
     <namerecord nameID="6" platformID="3" platEncID="1" langID="0x409">
       NovaKingstonSans-Monospace

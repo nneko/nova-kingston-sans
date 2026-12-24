@@ -135,5 +135,10 @@ if __name__=='__main__':
             p=RecordingPen()
             f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)
             extension_joins(p.value,c,style)
+        from latin_attachments import check as check_attachment
+        for c in 'ƀŢţȡȢȣȵȿɀɇɏ':
+            p=RecordingPen()
+            f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)
+            check_attachment(p.value,c,style)
         for c in 'Ęę':ogonek_envelope(f,c,style)
         print(style,'checked')

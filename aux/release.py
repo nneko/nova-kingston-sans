@@ -7,6 +7,7 @@ from tempfile import TemporaryDirectory
 from zipfile import ZIP_DEFLATED, ZIP_STORED, ZipFile, ZipInfo
 
 from notices import stems
+from nks_jobs import ordered
 
 
 def release_version():
@@ -63,10 +64,12 @@ def main():
     dist = Path("build/dist")
     dist.mkdir(parents=True, exist_ok=True)
     with TemporaryDirectory(dir=dist) as tmp:
-        archives = [
-            package(Path(tmp), version, Path("build/opentype"), ".otf"),
-            package(Path(tmp), version, Path("build/woff"), ".woff"),
-        ]
+        def archive_for(pair):
+            return package(Path(tmp), version, *pair)
+        archives = list(ordered(archive_for, [
+            (Path('build/opentype'), '.otf'),
+            (Path('build/woff'), '.woff'),
+        ], threads=True))
         for archive in archives:
             target = archive.replace(dist / archive.name)
             print("Created", target)

@@ -24,7 +24,7 @@ def table(version):
 class ReleaseMetadataTests(unittest.TestCase):
     def setUp(self):
         self.old = table('1.0')
-        self.new = table('2.0.0')
+        self.new = table('9.8.7')
 
     def check(self):
         check_release_names(self.old, self.new, STEM)
@@ -42,6 +42,48 @@ class ReleaseMetadataTests(unittest.TestCase):
                     with self.assertRaises(AssertionError):
                         self.check()
                     record.string = original
+
+    def test_release_rename(self):
+        self.old=table('4.5.6')
+        self.new=table('4.5.7')
+        self.check()
+
+    def test_source_versions_follow_the_dictionaries(self):
+        from release_metadata import STYLES,source_identity
+        from tempfile import TemporaryDirectory
+        import json
+        with TemporaryDirectory() as folder:
+            root=Path(folder)
+            for style in STYLES:
+                src=root/style
+                src.mkdir()
+                (src/'dictionary.json').write_text(json.dumps({'version':'4.5.7'}))
+                (src/'metadata.ttx').write_text('<ttFont><head><fontRevision value="4.507"/></head></ttFont>')
+            self.assertEqual(source_identity(root),('4.5.7',round(4.507*65536)/65536))
+            (src/'dictionary.json').write_text(json.dumps({'version':'4.5.6'}))
+            with self.assertRaises(ValueError):
+                source_identity(root)
+
+    def test_file_checksums(self):
+        from release_version import check_digest
+        from tempfile import TemporaryDirectory
+        import hashlib,json
+        with TemporaryDirectory() as folder:
+            root=Path(folder)
+            for key,origin in [('opentype/a.otf','expanded/a.otf'),('woff/a.woff','woff/a.woff'),
+                               ('core/opentype/a.otf','core/opentype/a.otf'),('core/woff/a.woff','core/woff/a.woff')]:
+                path=root/key
+                path.parent.mkdir(parents=True,exist_ok=True)
+                path.write_bytes(b'fixture')
+                stamp=root/'.state'/(origin+'.json')
+                stamp.parent.mkdir(parents=True,exist_ok=True)
+                with self.assertRaises(ValueError):
+                    check_digest(path,root)
+                stamp.write_text(json.dumps({'output':hashlib.sha256(b'fixture').hexdigest()}))
+                check_digest(path,root)
+                path.write_bytes(b'changed')
+                with self.assertRaises(ValueError):
+                    check_digest(path,root)
 
     def test_duplicate(self):
         self.new.names.append(self.new.names[0])

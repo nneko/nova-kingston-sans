@@ -2,9 +2,17 @@
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from fontTools.pens.recordingPen import RecordingPen
-from fontTools.svgLib.path import parse_path
+import sys
+sys.path.insert(0, str(Path('aux').resolve()))
+from nks_jobs import ordered
+from nks_vectors import vectors
+from nks_mappings import mappings
 from fontTools.ttLib import TTFont
 import json
+sys.path.insert(0,"aux")
+sys.path.insert(0,"tests/integration")
+from site_evidence import contours, segments, invalid
+from curve_review import loop
 import math
 import uharfbuzz as hb
 
@@ -47,14 +55,21 @@ def audit(style):
         with TTFont(file) as t:
             for script in scripts:
                 stem=Path('source',style,script.capitalize())
-                widths={m.get('name'):int(m.get('width')) for m in ET.parse(stem.with_suffix('.ttx')).iter('mtx') if m.get('width') is not None}
-                for g in ET.parse(stem.with_suffix('.svg')).getroot():
-                    name=g.get('id')
+                _,widths=mappings(stem.with_suffix('.ttx'))
+                for name, _, _, commands in vectors(stem.with_suffix('.svg')):
                     key=style,script,name
                     gid=t.getGlyphID(name)
                     assert font.get_glyph_h_advance(gid)==widths[name],key
                     a,b=RecordingPen(),RecordingPen()
-                    parse_path(g[0].get('d'),a)
+                    a.value=commands
+                    for index,part in enumerate(contours(a.value)):
+                        edges=list(segments(part))
+                        for j,edge in enumerate(edges):
+                            if len(edge)==4 and loop(edge):
+                                raise ValueError((key,index,j,'interior cubic crossing'))
+                        error=invalid(edges)
+                        if error:
+                            raise ValueError((key,index,error))
                     font.draw_glyph_with_pen(gid,b)
                     expected,actual=contour(a.value),contour(b.value)
                     assert len(expected)==len(actual),(key,len(expected),len(actual))
@@ -65,5 +80,4 @@ def audit(style):
     print(style,count,'script glyph programs checked')
 
 if __name__=='__main__':
-    for style in ['Regular','SemiBold','Bold','Italic','Monospace']:
-        audit(style)
+    list(ordered(audit, ['Regular','SemiBold','Bold','Italic','Monospace']))

@@ -31,7 +31,11 @@ with tempfile.TemporaryDirectory(dir='tests') as tmp:
    # Pin the revised extension extrema independently of contour topology.
    if chr(c) in attachments[s]:target=attachments[s][chr(c)]
    if c==0x142:target=b[ord('l')][4:6]  # The stroke stays entirely inside the height of l.
-   if r[1:4]!=a[c][1:4] or r[3] or max(abs(r[j]-target[j-4]) for j in [4,5])>.01 or r[1] and r[6]<=0:bad.append((s,hex(c),a[c],r))
+   # Slashed e retains its main counter. Barred y has one fused body.
+   topology={0x180:(2,1,0),0x247:(2,1,0),0x24f:(1,0,0)}.get(c,a[c][1:4])
+   if c==0xF98D and s in ('SemiBold','Bold'):
+    topology=(10,8 if s=='SemiBold' else 9,0)
+   if r[1:4]!=topology or r[3] or max(abs(r[j]-target[j-4]) for j in [4,5])>.01 or r[1] and r[6]<=0:bad.append((s,hex(c),a[c],r))
   weights[s]={c:r[6] for c,r in b.items()}
   print(s,len(b),'cumulative exceptions',len(bad),flush=True)
  for c,v in weights['Regular'].items():

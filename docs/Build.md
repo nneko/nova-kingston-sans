@@ -1,6 +1,8 @@
-# Building Nova Kingston Sans 2.0.0
+# Building Nova Kingston Sans 2.0.1
 
-The release tag is `v2.0.0`. The CFF version and OpenType name records carry `2.0.0`. The numeric `head.fontRevision` is `2.0`. Run `make test-version` to check the version fields in the five core OpenType and WOFF pairs and all 80 expanded OpenType and WOFF pairs.
+The release tag is `v2.0.1`. The CFF version and OpenType name records carry `2.0.1`. The numeric `head.fontRevision` is `2.001`.
+
+The Git tag is a publishing convention. `make test-version` compares the 170 core and distributed files with their SHA-256 records in `build/.state/`. Published OTFs use the corresponding expanded OTF records. The checks read version values from the five source dictionaries and metadata files. Changing the Git tag or renaming the ZIPs after packaging has no effect on validation. A missing stamp, a changed output or inconsistent font metadata fails the check.
 
 [Project overview](../README.md) · [Design specification](Specification.html)
 
@@ -46,7 +48,7 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make` | Build both distribution directories and run the core, distribution and optical checks. |
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
 | `make family` | Build the same expanded OTF set as `make otf`. |
-| `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
+| `make test-version` | Verify SHA-256 checksums and source metadata for all core and distributed files. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
@@ -71,22 +73,22 @@ Run `make` from the repository root. For each style, the empty group in `source/
 
 Keep the README, licences and attribution files with each distribution. The core fonts under `build/core/` share names with the expanded base but contain only the original 46,491 mappings. Leave those files and the staging copies in `build/expanded/` out of release archives.
 
-The default distribution check compares each OTF with its staged copy and each WOFF with its OTF, allowing the container checksum adjustment. For each style it combines the mappings from all sixteen groups and counts shared characters once. It compares the assigned code points with the 141,602 approved for 2.0.0 in [the repertoire inventory](../tests/fixtures/repertoire-2.0.0.txt). Each line gives an inclusive hexadecimal range. The test checks the inventory checksum and reports missing and unexpected characters separately. A character added in place of another fails even when the total stays unchanged.
+The default distribution check compares each OTF with its staged copy and each WOFF with its OTF, allowing the container checksum adjustment. For each style it combines the mappings from all sixteen groups and counts shared characters once. It compares the assigned code points with the 141,602 approved for 2.0.1 in [the repertoire inventory](../tests/fixtures/repertoire-2.0.0.txt). Each line gives an inclusive hexadecimal range. The test checks the inventory checksum and reports missing and unexpected characters separately. A character added in place of another fails even when the total stays unchanged.
 
 ## Create release archives
 
 Run `make release` from the repository root after setup. It reuses unchanged fonts and runs both the default suite and `make family-check` before packaging. The extended checks cover script shaping, spacing, geometry and character construction. A failure stops packaging. Existing ZIPs from earlier runs may still be present.
 
-For version 2.0.0 the two release assets are
+For version 2.0.1 the two release assets are
 
-- `build/dist/Nova-Kingston-Sans-2.0.0-OTF.zip` for desktop installation
-- `build/dist/Nova-Kingston-Sans-2.0.0-WOFF.zip` for web use
+- `build/dist/Nova-Kingston-Sans-2.0.1-OTF.zip` for desktop installation
+- `build/dist/Nova-Kingston-Sans-2.0.1-WOFF.zip` for web use
 
 Each ZIP extracts into its own versioned folder with 80 fonts, the format-specific `README.txt`, `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the third-party `licences/` tree. The packager reads the version from the style dictionaries and checks both archives for the expected files and ZIP integrity before moving them into place.
 
 A successful rerun replaces the two ZIPs for that version. If tests fail, older archives may still be present. Check the command result before uploading. `make clean` removes the entire build directory, including `build/dist/`.
 
-Packaging is local. The 2.0.0 release requires the approved repertoire. Use `make unicode-check` separately to check for gaps across the entire Unicode inventory.
+Packaging is local. The 2.0.1 release requires the approved repertoire. Use `make unicode-check` separately to check for gaps across the entire Unicode inventory.
 
 ## Incremental builds
 
@@ -100,6 +102,40 @@ Each stage checks the contents of its inputs and output. Editing a file without 
 - `make core` followed by `make` reuses the verified core files. The default regression suite still runs on a cache hit, including checks that recompile tables in memory. The separate `make family-check` and `make release-check` gates also run their checks whenever requested.
 
 Use `make all` to update only the distribution. Keep the cache with the build directory. The cache is local and should be excluded from release archives.
+
+## Build performance
+
+The default build and release targets choose a worker limit automatically. Start with the default. On a shared machine or when memory pressure is high, lower the limit. Use a positive integer for `JOBS`. Make runs the stages in dependency order and the Python scheduler runs independent work within each stage. Use `JOBS` to adjust parallelism. Make’s `-j` option does not increase this limit.
+
+| Command | Purpose |
+| --- | --- |
+| `make release` | Build incrementally, run the default and extended family suites, then package and verify both archives. |
+| `make release JOBS=4` | Allow up to four concurrent work items. |
+| `make release JOBS=1` | Run the build and validation stages serially for diagnosis. |
+| `make release PROFILE=1` | Include elapsed times for scheduled commands. |
+| `make release JOBS=1 NKS_CACHE=0` | Bypass the validation caches while retaining the incremental font checks. |
+
+The automatic limit reserves one logical processor when possible, allows one worker per 2 GiB of physical memory and caps the pool at eight. It always permits at least one worker. If memory information is unavailable, the estimate assumes 8 GiB. An explicit limit overrides the estimate. The largest sheets and font groups run early to reduce idle time at the end of a stage. Avoid simultaneous Make invocations in the same checkout because they share output paths.
+
+### What runs in parallel
+
+- Core outlines and OTF assembly run by style. The expanded families share the existing subset signatures. Each expanded OTF and WOFF has its own output and incremental checks.
+- Independent tests run in separate processes. The historical baseline is prepared before tests that consume it. A test that distributes work across styles or sheets runs in a separate stage with the same worker limit.
+- Source comparisons, stroke measurements, sheet spacing, modifier checks and optical cohorts use separate work items. The two optical reference modes retain their original comparisons and thresholds.
+- Each geometry worker scans a face and independently rechecks its flagged outlines. The reporting step combines the per-face results in stable order, verifies the raw and classified inventories and retains the CSV reports.
+- Both release archives are prepared in a temporary directory after validation. Publication starts only once both archives pass verification. A failed worker causes the stage to fail.
+
+### Validation caches
+
+The cache under `build/cache/` stores SVG pen commands in `geometry/`, TTX character mappings and advance widths in `mappings/`, and raw optical measurement streams in `measurements/`. Each entry is bound to its inputs with SHA-256 and checked for damage on read. Cache files are replaced atomically. A missing, damaged or outdated entry is recomputed. The drawing and layout sources remain authoritative.
+
+The vector and mapping caches account for source content, the parser implementation and relevant tool versions. Optical entries depend on the engine binary, measurement code, font data, glyph selection, Python and HarfBuzz. Changes in compiler output can cause a fresh measurement. All comparisons, coverage checks, thresholds and release decisions are evaluated on every invocation of their targets. `NKS_CACHE=0` bypasses these caches for one invocation. Existing output signatures under `build/.state/` still apply. `make clean` removes both caches, the reports and all generated outputs.
+
+### Timing a release
+
+Run `time make release PROFILE=1` for total elapsed time. The scheduler appends one JSON record per scheduled command to `build/profile/timings.jsonl`, including the arguments, elapsed seconds, exit status, worker limit, scheduler process ID and completion time. Durations for concurrent tasks overlap. Adding them together overstates the total. Each command includes the time spent in its own child workers.
+
+Compare serial and automatic runs on the same machine, source revision and toolchain. Compare two cold runs with the same clean starting state or two warm runs with unchanged inputs. Save any timing logs you need before running `make clean`. The first invocation after changing build scripts may invalidate earlier output signatures.
 
 ## Clean the build directory
 
@@ -194,13 +230,13 @@ The terminal test deliberately introduces defects in memory and verifies that ea
 
 ## Unicode 18 validation
 
-Use `make release-check` for the default suite, extended family checks and the stricter zero-gap Unicode check without packaging. Use `make -k release-check` to collect independent failures. The zero-gap check will fail while assignments outside the 2.0.0 repertoire remain unmapped.
+Use `make release-check` for the default suite, extended family checks and the stricter zero-gap Unicode check without packaging. Use `make -k release-check` to collect independent failures. The zero-gap check will fail while assignments outside the 2.0.1 repertoire remain unmapped.
 
 The expanded reports are written under `build/expanded/`.
 
 - `Coverage.csv` counts assigned characters once across outputs for a style. All styles must map the same repertoire. `Gaps.csv` lists every missing assignment.
 - `Validation.json` separates Unicode coverage, source glyph programs, compiled slots including shared copies, and geometry sites. The geometry section counts only the additional sheets scanned by the expanded audit. Core geometry has separate checks under `build/validation/`.
-- `review.csv` and `JoinEvidence.csv` identify geometry sites. An unclassified site has no verdict. Null confirmed-defect counts mean that classification is incomplete.
+- `review.csv` and `JoinEvidence.csv` identify geometry sites. An unclassified site has no verdict. A null confirmed-defect count means the inventory records acceptance without claiming an independent defect count.
 - `StrokeReview.csv` reports estimated ink thickness by style and script. The estimate is twice the filled area divided by the perimeter. It depends on shape complexity. Compare flat strokes directly and review ligatures separately before approving weights. A stable measurement alone does not establish that a design is correct.
 
 The Unicode 18.0 inventory uses [UnicodeData.txt](https://www.unicode.org/Public/18.0.0/ucd/UnicodeData.txt) and [Scripts.txt](https://www.unicode.org/Public/18.0.0/ucd/Scripts.txt). Controls, surrogates and private use are outside the 172,808-character target. Codes with special rendering behavior need separate tests for shaping, positioning or variation sequences. Never fill a gap with a duplicate placeholder.
@@ -212,3 +248,24 @@ The slot audit checks all five styles, including Monospace. It records every exp
 ## Geometry review by script
 
 After the extended scan, run `python3 -B aux/validation_report.py`. In `build/expanded/GeometryByScript.csv`, each row counts the glyph programs scanned for one face and source sheet, the programs flagged at least once and the individual observations by category. A glyph may have several observations. Review the sites in `JoinEvidence.csv` before deciding whether a feature is intentional.
+
+
+### Reading the geometry results
+
+The 2.0.1 release retains the 2.0.0 Unicode repertoire. The extended geometry scan compares raw observations against the archived inventory for all 80 faces, including contour and edge identifiers. A second check compares the classified rows with the accepted baseline. Added, missing, duplicated, moved or reclassified observations fail validation.
+
+The original scan recorded 1,071,295 observations. Six terminals and 36,325 smooth transitions have geometric evidence. The remaining 1,034,964 observations were accepted as the existing design baseline. Acceptance records a release decision and does not establish that every contour is defect-free. The historical filename `unresolved.csv` contains these rows for comparison. `Validation.json` reports them separately from new findings.
+
+Core Latin attachments and counters have independent checks. The extended baseline cannot approve changes to those forms.
+
+The revised modifier and compatibility outlines change the 2.0.1 source inventory to 1,071,258 observations, including 1,034,934 accepted observations. The release check compares the generated outlines against that inventory.
+
+### Modifier and derivative outlines
+
+Run `python3 -B tests/integration/derived_joins.py` directly from the project root to check the SVG and TTX sources without building fonts. This check also runs during `make family-check` and `make release`.
+
+The check covers mapped outlines with Unicode decompositions, modifier letters and symbols, and character names containing “MODIFIER” or “ WITH ”. It compares all five styles with their own contour and counter measurements, including changes after merging overlaps, shallow tangent breaks and short ledges. It also verifies the scale, advance and position of each Modifiers sheet outline against its base letter and checks the terminal joins of the Chinese tone marks. Existing differences between scripts and weights are recorded separately. An unchanged measurement alone does not establish that an outline is correct.
+
+The stroke test reads the SVG outlines directly and checks the Chinese tone terminals for smooth closure before comparing their weights with the reference measurements. Keep the SVGs and `tests/fixtures/script-weight.json` from the same source revision. Cleaning generated fonts cannot repair mismatched sources.
+
+The derivative check also verifies the enclosed areas at mathematical intersections and CJK compatibility joins, including the retained counter in mathematical bold script E.

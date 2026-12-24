@@ -113,16 +113,29 @@ def build(style,group,scripts):
         os.replace(tmp, target/tmp.name)
     base.close()
     print(ps,len(cmap),len(order),flush=True)
-if __name__=='__main__':
-    for style in sys.argv[1:] or ['Regular','SemiBold','Bold','Italic','Monospace']:
-        core = Path('build/core/opentype', 'NovaKingstonSans-'+style+'.otf')
-        core_key = signature([__file__, core])
-        subset_key = shared_key(style, core_key)
-        for group, scripts in GROUPS.items():
-            inputs = [Path('source', style, script.capitalize()+ext)
-                      for script in scripts for ext in ('.svg', '.ttx')]
-            key = signature([__file__, *inputs],
-                            [style, group, scripts, subset_key if group else core_key])
-            output = Path('build/expanded', 'NovaKingstonSans'+group+'-'+style+'.otf')
-            ensure(output, key, lambda: build(style, group, scripts))
 
+from nks_jobs import ordered
+
+def keys(style):
+    core = Path('build/core/opentype', 'NovaKingstonSans-'+style+'.otf')
+    primary = signature([__file__, core])
+    return style, primary, shared_key(style, primary)
+
+
+def expand(task):
+    _, style, group, scripts, dependency, inputs = task
+    key = signature([__file__, *inputs], [style, group, scripts, dependency])
+    output = Path('build/expanded', 'NovaKingstonSans'+group+'-'+style+'.otf')
+    return ensure(output, key, lambda: build(style, group, scripts))
+
+
+if __name__=='__main__':
+    styles = sys.argv[1:] or ['Regular','SemiBold','Bold','Italic','Monospace']
+    tasks = []
+    for style, primary, shared in ordered(keys, dict.fromkeys(styles)):
+        for group, scripts in GROUPS.items():
+            inputs = [Path('source',style,script.capitalize()+ext)
+                      for script in scripts for ext in ('.svg','.ttx')]
+            size = sum(p.stat().st_size for p in inputs)
+            tasks.append((size, style, group, scripts, shared if group else primary, inputs))
+    list(ordered(expand, sorted(tasks, reverse=True)))

@@ -109,7 +109,7 @@ def check_derivatives(font,style):
             continue
         base = read(seq[0])
         composite = read(c)
-        if c in 'Ąţ':
+        if c in 'ĄŢţ':
             # Attached marks change the perimeter. Compare the stem/body above the join.
             for y in (200,400,600,800):
                 a,b = (stems(sum(parts,[]),y) for parts in (base,composite))

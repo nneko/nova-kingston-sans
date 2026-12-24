@@ -1,6 +1,6 @@
 ![Nova Kingston Sans with extended Latin, Greek, Cyrillic, Arabic, Hebrew, Tamil, Thai, Japanese, Han and Korean samples](docs/banner.svg)
 
-# Nova Kingston Sans 2.0.0
+# Nova Kingston Sans 2.0.1
 
 **Nova Kingston Sans gives everyday lettering a new voice.**
 
@@ -62,14 +62,18 @@ The distinctive arches of the [**Panama Country Brand**](https://panama.pa/en/br
 
 ## Use the fonts
 
-### Download Nova Kingston Sans 2.0.0
+### Changes in 2.0.1
 
-Open [version 2.0.0 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
+This patch smooths the cedilla joins in Ţ and ţ, the tails of ȡ, ȵ, ȿ and ɀ, and the lower bowls of Ȣ and ȣ across all five styles. It also closes small gaps at the cross strokes of ƀ, ɇ and ɏ and synchronizes the modifier forms of ƀ, ȡ and ȵ with their bases. The upper terminals of the eight Chinese tone modifiers U+A700–U+A707 now close smoothly. The patch also closes residual gaps at mathematical stroke intersections and CJK compatibility joins while retaining the counter in mathematical bold script E. The release retains the same language coverage and adds checks for changes to the extended outlines.
+
+### Download Nova Kingston Sans 2.0.1
+
+Open [version 2.0.1 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.1) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
 
 | Download | Use it for |
 | --- | --- |
-| [`Nova-Kingston-Sans-2.0.0-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-OTF.zip) | Desktop apps, documents, presentations, design and print |
-| [`Nova-Kingston-Sans-2.0.0-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-WOFF.zip) | Websites and browser-based applications |
+| [`Nova-Kingston-Sans-2.0.1-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.1/Nova-Kingston-Sans-2.0.1-OTF.zip) | Desktop apps, documents, presentations, design and print |
+| [`Nova-Kingston-Sans-2.0.1-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.1/Nova-Kingston-Sans-2.0.1-WOFF.zip) | Websites and browser-based applications |
 
 Extract the ZIP and open its versioned folder. Each archive contains 80 fonts, a format-specific `README.txt` and licence notices. Keep `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the `licences/` directory with the fonts when redistributing them.
 
@@ -161,7 +165,7 @@ make
 
 Run `make` again after edits. It reuses unchanged fonts and runs the default regression suite on every invocation. The first run after installing the incremental build update creates a local cache. Use `make clean` only when you want to start from scratch. See [incremental builds](docs/Build.md#incremental-builds) for details.
 
-Each format contains five base fonts and 75 companions. Run `make release` to [package both formats](docs/Build.md#create-release-archives) with their notices in `build/dist/`. Each style must cover the exact 141,602 assigned code points approved for 2.0.0 across its sixteen groups. A substitution fails even if the count stays the same. Full Unicode coverage remains a separate goal checked by `make unicode-check`. The five core fonts in `build/core/` are intermediate files for compilation and testing.
+Each format contains five base fonts and 75 companions. Run `make release` to [package both formats](docs/Build.md#create-release-archives) with their notices in `build/dist/`. Each style must cover the exact 141,602 assigned code points approved for 2.0.1 across its sixteen groups. A substitution fails even if the count stays the same. Full Unicode coverage remains a separate goal checked by `make unicode-check`. The five core fonts in `build/core/` are intermediate files for compilation and testing.
 
 | Command | Result |
 | --- | --- |
@@ -170,7 +174,7 @@ Each format contains five base fonts and 75 companions. Run `make release` to [p
 | `make woff` | Build all 80 OTFs and package their 80 WOFF counterparts in `build/woff/`. |
 | `make` | Build both distribution directories and run the core, distribution and optical checks. |
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
-| `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
+| `make test-version` | Verify SHA-256 checksums and source metadata for all core and distributed files. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
@@ -182,9 +186,19 @@ Each format contains five base fonts and 75 companions. Run `make release` to [p
 | `make test-heights-csv` | Check the same guides using the saved reference measurements |
 | `make docs` | Generate a new documentation snapshot under `build/docs/` without replacing existing files. |
 | `make family` | Build the same expanded OTF set as `make otf`. |
-| `make family-check` | Check shaped text, coverage and open geometry findings. The script proofs remain under review. |
+| `make family-check` | Check shaped text, coverage and the exact accepted geometry inventory. New or changed observations require review. |
 | `make -k release-check` | Run the core and expanded tests and enforce full Unicode coverage. The review sources currently fail this gate. |
 | `make banner` | Draw the README specimen from compiled glyphs in `build/banner.svg` |
+
+### Build performance
+
+`make release` selects a worker count from the available processors and physical memory. It runs the default and extended family checks before packaging the desktop and web archives. Every test still runs on an incremental release.
+
+```sh
+make release JOBS=4 PROFILE=1
+```
+
+Use `JOBS=1` for serial execution. Use `PROFILE=1` to print elapsed times and append command timings to `build/profile/timings.jsonl`. The validation cache stores parsed sources and raw measurements under `build/cache/`. It never stores test pass decisions. See [Build performance](docs/Build.md#build-performance) for cache controls and repeatable timing comparisons.
 
 ## Project files
 
