@@ -3,6 +3,28 @@ import json
 from functools import lru_cache
 
 from fontTools.ttLib import TTFont
+from design_rules import shape
+import uharfbuzz as hb
+
+def horn_cases(path):
+    """Exercise every side class, both word boundaries and all derivatives."""
+    font=hb.Font(hb.Face(path.read_bytes()))
+    contexts=('', 'I','l','T','J','O','M','A','a',' ')
+    pairs=set()
+    for u in 'ƯỨỪỬỮỰ':
+        for t in 'TŢŤȚṬṮ':
+            for left in contexts:
+                for right in contexts:
+                    text=left+u+t+right
+                    run=shape(font,text)
+                    assert len(run)==len(text) and all(w==1600 for _,w,_ in run),(text,run)
+                    start=len(left)
+                    a,b=run[start:start+2]
+                    gap=a[1]-a[2]+b[2]
+                    assert gap>=1504, (text,gap)
+                    pairs.add((u+t,gap))
+    return pairs
+
 for s in json.load(open('tests/fixtures/outlines.json')):
  path='build/core/opentype/NovaKingstonSans-'+s+'.otf'
  f=TTFont(path);cm=f.getBestCmap();chars={v:chr(k) for k,v in cm.items()}
@@ -15,8 +37,13 @@ for s in json.load(open('tests/fixtures/outlines.json')):
  cases={a+b for a in changed for b in latin|changed}
  cases.update(w[::-1] for w in list(cases))
  old=Path(sys.argv[1])/Path(path).name
+ if s=='Monospace':
+  extra=horn_cases(path)
+  cases.update(pair for pair,_ in extra)
  prior=distances(old,s,cases)
  current=distances(path,s,cases)
+ if s=='Monospace':
+  current.update(extra)
  def minima(p,positions,size):
   result={}
   for gap,pair in (vector_gaps if size==2000 else gaps)(p,positions,size):
@@ -25,6 +52,9 @@ for s in json.load(open('tests/fixtures/outlines.json')):
  for size in (2000,16,24,32,48,64,96,160,400):
   before=minima(old,prior,size)
   after=minima(path,current,size)
-  new=[(d,k) for k,d in after.items() if d<min(0,before[k])]
-  print(s,size,len(after),'new or worsened overlaps',len(new),new[:5],flush=True)
+  new=sorted((d,k) for k,d in after.items() if d<min(0,before[k]))
+  if s=='Monospace':
+   for pair in {pair for pair,_ in extra}:
+    assert after[pair]>=0 and (size!=2000 or after[pair]>0),(s,size,pair,after[pair])
+  print(s,size,len(after),'new or worsened overlaps',len(new),new[:10],flush=True)
   assert not new
