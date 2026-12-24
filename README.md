@@ -176,6 +176,7 @@ Each format contains five base fonts and 75 companions. Run `make release` to [p
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
 | `make test-version` | Verify SHA-256 checksums and source metadata for all core and distributed files. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
+| `make diagnose` | Update the local fonts and collect all release check results without packaging ZIPs. |
 | `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make review` | Generate manual inspection SVGs and the interactive checklist from local CSV references |
@@ -189,6 +190,10 @@ Each format contains five base fonts and 75 companions. Run `make release` to [p
 | `make family-check` | Check shaped text, coverage and the exact accepted geometry inventory. New or changed observations require review. |
 | `make -k release-check` | Run the core and expanded tests and enforce full Unicode coverage. The review sources currently fail this gate. |
 | `make banner` | Draw the README specimen from compiled glyphs in `build/banner.svg` |
+
+### Diagnosing failures
+
+Both `make diagnose` and `make release` report failed and blocked checks together in `build/validation/summary.json`. Each completed check has a separate log. A failed check prevents publication. Build failures stop immediately.
 
 ### Build performance
 

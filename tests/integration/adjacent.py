@@ -1,6 +1,6 @@
 """Check vector intersection area in all adjusted pairs and adjacent mono contexts."""
 import json
-from functools import lru_cache
+from pathlib import Path
 
 from fontTools.ttLib import TTFont
 from design_rules import shape
@@ -8,7 +8,7 @@ import uharfbuzz as hb
 
 def horn_cases(path):
     """Exercise every side class, both word boundaries and all derivatives."""
-    font=hb.Font(hb.Face(path.read_bytes()))
+    font=hb.Font(hb.Face(Path(path).read_bytes()))
     contexts=('', 'I','l','T','J','O','M','A','a',' ')
     pairs=set()
     for u in 'ƯỨỪỬỮỰ':
@@ -21,17 +21,17 @@ def horn_cases(path):
                     start=len(left)
                     a,b=run[start:start+2]
                     gap=a[1]-a[2]+b[2]
-                    assert gap>=1504, (text,gap)
+                    if gap<1504: failures.append(('placement',text,gap))
                     pairs.add((u+t,gap))
     return pairs
 
+failures=[]
 for s in json.load(open('tests/fixtures/outlines.json')):
  path='build/core/opentype/NovaKingstonSans-'+s+'.otf'
  f=TTFont(path);cm=f.getBestCmap();chars={v:chr(k) for k,v in cm.items()}
  from clearance import distances,gaps,vector_gaps
  from design_rules import EDITABLE
  import string,sys,unicodedata
- from pathlib import Path
  changed=set("ĘęÇçƠơƞƟƢƣŖŗĢĶķĻļŅņ")|set(json.load(open('tests/fixtures/shoulders.json'))[s])|EDITABLE
  latin={chr(cp) for cp in cm if unicodedata.normalize('NFD',chr(cp))[0] in string.ascii_letters}
  cases={a+b for a in changed for b in latin|changed}
@@ -55,6 +55,12 @@ for s in json.load(open('tests/fixtures/outlines.json')):
   new=sorted((d,k) for k,d in after.items() if d<min(0,before[k]))
   if s=='Monospace':
    for pair in {pair for pair,_ in extra}:
-    assert after[pair]>=0 and (size!=2000 or after[pair]>0),(s,size,pair,after[pair])
+    if after[pair]<0 or (size==2000 and after[pair]==0):
+     failures.append((s,size,pair,after[pair]))
   print(s,size,len(after),'new or worsened overlaps',len(new),new[:10],flush=True)
-  assert not new
+  failures.extend((s,size,pair,gap) for gap,pair in new)
+
+if failures:
+ for issue in sorted(set(failures),key=repr):
+  print('Clearance failure',issue)
+ raise AssertionError(f'{len(set(failures))} distinct placement or overlap failures')

@@ -103,6 +103,14 @@ Each stage checks the contents of its inputs and output. Editing a file without 
 
 Use `make all` to update only the distribution. Keep the cache with the build directory. The cache is local and should be excluded from release archives.
 
+## Diagnosing a release
+
+Run `make diagnose PROFILE=1` to update local outputs incrementally and run the same checks as `make release` without creating release archives. Run `make release PROFILE=1` when you also want the archives after a successful check. Either command runs the full release suite once. The separate `release-check` target retains its additional full Unicode coverage requirement.
+
+The scheduler reports each check as passed, failed or blocked. Independent checks continue after failures. If historical baseline preparation fails, comparisons against those files are blocked. Compilation, setup and scheduler errors stop the command immediately. A nonzero check result or a blocked check prevents packaging. Existing archives from earlier runs may still be present.
+
+See `build/validation/summary.json` for the current run status, commands, exit codes, timings, log paths and blocked prerequisites. A status of `running` following an interruption indicates an incomplete run. Logs are grouped by invocation under `build/validation/checks-*/`. Save any needed reports before `make clean`. Individual test targets retain their usual failure handling.
+
 ## Build performance
 
 The default build and release targets choose a worker limit automatically. Start with the default. On a shared machine or when memory pressure is high, lower the limit. Use a positive integer for `JOBS`. Make runs the stages in dependency order and the Python scheduler runs independent work within each stage. Use `JOBS` to adjust parallelism. Make’s `-j` option does not increase this limit.
