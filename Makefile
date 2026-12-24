@@ -32,7 +32,7 @@ FORCE:
 build/outlines/%.cff: FORCE source/%/dictionary.json source/%/extra/notdef.svg source/%/metadata.ttx aux/%.index aux/compile-outlines.py
 	$(PYTHON) -B aux/compile-outlines.py $*
 
-build/core/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py
+build/core/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py FORCE
 	$(PYTHON) -B aux/build.py $*
 
 banner: core

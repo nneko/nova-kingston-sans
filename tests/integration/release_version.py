@@ -14,8 +14,10 @@ for style in ("Regular", "SemiBold", "Bold", "Italic", "Monospace"):
         paths.extend([Path("build/opentype", stem + ".otf"), Path("build/woff", stem + ".woff")])
     for path in paths:
         with TTFont(path, lazy=True) as font:
-            assert font["head"].fontRevision == 2.0, path
-            assert font["CFF "].cff[0].version == VERSION, path
+            revision = font["head"].fontRevision
+            assert revision == 2.0, (path, "head.fontRevision", "expected 2.0", revision)
+            cff_version = font["CFF "].cff[0].version
+            assert cff_version == VERSION, (path, "CFF version", VERSION, cff_version)
             for key, value in [(3, VERSION + ";NOVA;" + path.stem),
                                (5, "Version " + VERSION), (6, path.stem)]:
                 records = [r.toUnicode() for r in font["name"].names if r.nameID == key]
