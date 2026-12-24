@@ -48,7 +48,7 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make family` | Build the same expanded OTF set as `make otf`. |
 | `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
-| `make release` | Run the default regression suite and package separate versioned OTF and WOFF ZIPs in `build/dist/`. |
+| `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make test` | Run the complete build and the standard regression checks. |
 | `make test-render` | Render every mapped character except NUL at 16, 32 and 64 pixels and shape multilingual samples. |
@@ -71,11 +71,11 @@ Run `make` from the repository root. For each style, the empty group in `source/
 
 Keep the README, licences and attribution files with each distribution. The core fonts under `build/core/` share names with the expanded base but contain only the original 46,491 mappings. Leave those files and the staging copies in `build/expanded/` out of release archives.
 
-The default distribution check verifies each pair against the staged OTF, compares decompressed tables except for the container checksum adjustment, and checks for 141,602 distinct assigned code points per style across all sixteen groups. Shared mappings count once. Use `make family-check` for deeper script checks and `make release-check` for the separate release gates.
+The default distribution check compares each OTF with its staged copy and each WOFF with its OTF, allowing the container checksum adjustment. For each style it combines the mappings from all sixteen groups and counts shared characters once. It compares the assigned code points with the 141,602 approved for 2.0.0 in [the repertoire inventory](../tests/fixtures/repertoire-2.0.0.txt). Each line gives an inclusive hexadecimal range. The test checks the inventory checksum and reports missing and unexpected characters separately. A character added in place of another fails even when the total stays unchanged.
 
 ## Create release archives
 
-Run `make release` from the repository root. It reuses the incremental build, runs the same checks as `make` and starts packaging only after they pass. You can run it directly after `make core` or from a fresh checkout.
+Run `make release` from the repository root after setup. It reuses unchanged fonts and runs both the default suite and `make family-check` before packaging. The extended checks cover script shaping, spacing, geometry and character construction. A failure stops packaging. Existing ZIPs from earlier runs may still be present.
 
 For version 2.0.0 the two release assets are
 
@@ -86,7 +86,7 @@ Each ZIP extracts into its own versioned folder with 80 fonts, the format-specif
 
 A successful rerun replaces the two ZIPs for that version. If tests fail, older archives may still be present. Check the command result before uploading. `make clean` removes the entire build directory, including `build/dist/`.
 
-Packaging is local. The separate `make release-check` target also enforces the extended geometry and full Unicode coverage gates. A successful `make release` does not certify those additional checks.
+Packaging is local. The 2.0.0 release requires the approved repertoire. Use `make unicode-check` separately to check for gaps across the entire Unicode inventory.
 
 ## Incremental builds
 
@@ -194,7 +194,7 @@ The terminal test deliberately introduces defects in memory and verifies that ea
 
 ## Unicode 18 validation
 
-Use `make release-check` to run core and extended checks. Use `make -k release-check` to collect independent failures after an earlier gate fails. A nonzero exit blocks release. The current review sources have known coverage and geometry failures.
+Use `make release-check` for the default suite, extended family checks and the stricter zero-gap Unicode check without packaging. Use `make -k release-check` to collect independent failures. The zero-gap check will fail while assignments outside the 2.0.0 repertoire remain unmapped.
 
 The expanded reports are written under `build/expanded/`.
 

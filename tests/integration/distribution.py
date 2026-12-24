@@ -1,5 +1,6 @@
 """Verify both release directories against the family plan and Unicode inventory."""
 import filecmp
+from hashlib import sha256
 import json
 from pathlib import Path
 from fontTools.ttLib import TTFont
@@ -37,6 +38,36 @@ for row in Path("UnicodeData.txt").read_text().splitlines():
     else:
         assigned.add(cp)
 
+
+def approved_repertoire():
+    path = Path("tests/fixtures/repertoire-2.0.0.txt")
+    text = path.read_text(encoding="ascii")
+    if sha256(text.encode("ascii")).hexdigest() != "654f5e2b931d71c48f625defed32c4273a5f2905533ae81e5da6d4455673dd3d":
+        raise AssertionError("Unexpected change to approved 2.0.0 Unicode ranges")
+    approved = set()
+    for line in text.splitlines():
+        first, last = (int(value, 16) for value in line.split(".."))
+        approved.update(range(first, last + 1))
+    if len(approved) != 141602:
+        raise AssertionError("Invalid 2.0.0 repertoire size")
+    return approved
+
+
+def check_repertoire(style, actual, approved):
+    if actual == approved:
+        return
+
+    def describe(points):
+        sample = ", ".join(f"U+{cp:04X}" for cp in sorted(points)[:12])
+        return f"{len(points)} [{sample}]"
+
+    raise AssertionError(
+        f"{style} Unicode repertoire mismatch. Missing {describe(approved - actual)}, "
+        f"unexpected {describe(actual - approved)}"
+    )
+
+
+approved = approved_repertoire()
 reference = {}
 for style in styles:
     union = set()
@@ -58,5 +89,5 @@ for style in styles:
             if not group:
                 assert {0x05D0, 0x0627} <= codes, (stem, "missing Hebrew or Arabic")
             union.update(codes)
-    assert len(union & assigned) == 141602, (style, len(union & assigned))
+    check_repertoire(style, union & assigned, approved)
     print(style, len(groups), "matching pairs,", len(union & assigned), "assigned code points")

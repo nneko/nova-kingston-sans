@@ -147,5 +147,5 @@ test-version: all check-python
 	$(PYTHON) -B tests/integration/release_version.py
 
 .PHONY: release
-release: verify
+release: verify family-check
 	$(PYTHON) -B aux/release.py
