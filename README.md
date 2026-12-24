@@ -14,13 +14,15 @@ Designed for n-os, Nova Kingston Sans takes its distinctive lowercase **n** from
 
 Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** swings below the baseline and the **s** curls back on itself. Broad capitals give a dance poster presence across the street. At reading size, rounded terminals and open counters bring warmth and clarity to a line of text.
 
-## Three influences in the lettering
+## Four influences in the lettering
 
 [**Chiron GoRound TC**](resources/chiron/) supplied the starting outlines. Its rounded stroke endings informed the soft caps of the **H** and the way curves flow into straight strokes. That shared construction connects the Latin and East Asian forms.
 
 [**Proxima Nova**](https://www.marksimonson.com/fonts/view/proxima-nova/) inspired the balance between simple geometry and comfortable reading proportions. Compare the round **o** with the narrower **n** and the open mouth of the **e**.
 
 [**Gotham**](https://www.typography.com/fonts/gotham) inspired the directness of the capitals. The wide stance of the **H** and the clear horizontal arms of the **E** give short labels the confidence of street lettering.
+
+The distinctive arches of the [**Panama Country Brand**](https://panama.pa/en/brand-toolkit/) inspired the crossbar of the capital **A**. It rises gently between the two legs and curves into each, a nod to Panama’s role in bringing the world together by connecting the Atlantic and Pacific oceans.
 
 ## Family and coverage
 
