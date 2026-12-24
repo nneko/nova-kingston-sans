@@ -75,7 +75,7 @@ def banners():
 
 if __name__=='__main__':
     for style in ['Bold','SemiBold']:
-        font=TTFont('build/opentype/NovaKingstonSans-'+style+'.otf')
+        font=TTFont('build/core/opentype/NovaKingstonSans-'+style+'.otf')
         for code,sheet in [(118,'Latin'),(0xff56,'Latin-Extended')]:
             g=ET.parse(Path('source')/style/(sheet+'.svg')).find(f'.//*[@id="glyph-{code:04X}"]')
             a,b=RecordingPen(),RecordingPen()

@@ -9,7 +9,7 @@ fonts=re.findall('data:font/woff;base64,([A-Za-z0-9+/=]+)',s)
 assert len(fonts)==5
 for v,style in zip(fonts,['Regular','Bold','SemiBold','Italic','Monospace']):
  f=TTFont(io.BytesIO(base64.b64decode(v)),checkChecksums=2)
- o=TTFont('build/opentype/NovaKingstonSans-'+style+'.otf')
+ o=TTFont('build/core/opentype/NovaKingstonSans-'+style+'.otf')
  assert f['name'].getDebugName(6)==o['name'].getDebugName(6)
  def draw(t,c):
   p=RecordingPen();t.getGlyphSet()[t.getBestCmap()[ord(c)]].draw(p);return p.value
@@ -66,7 +66,7 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
     plates=[v for v in re.findall('<svg .*?</svg>',s,re.S) if 'aria-label="'+label+'"' in v]
     assert len(plates)==1,label
     paths=re.findall(' d="([^"]*)"',plates[0])
-    font=face(Path('build/opentype/NovaKingstonSans-'+style+'.otf'))
+    font=face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf'))
     letters=label.split(' ',1)[1].replace(' ','')
     assert len(paths)==len(letters)
     for c,d in zip(letters,paths):
@@ -87,7 +87,7 @@ for style,word in [('Regular','HANNAH'),('SemiBold','ANnÑŃŇ'),('Regular','NHR
     buf = hb.Buffer()
     buf.add_str(word)
     buf.guess_segment_properties()
-    hb.shape(face(Path('build/opentype/NovaKingstonSans-'+style+'.otf')),buf)
+    hb.shape(face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf')),buf)
     assert len(origins)==len(buf.glyph_positions)==len(word)
     advance=0
     for (x,z),pos in zip(origins,buf.glyph_positions):

@@ -4,11 +4,12 @@ verify: test-all test-csv
 
 STYLES := Regular SemiBold Bold Italic Monospace
 PYTHON ?= python3
-OTF := $(STYLES:%=build/opentype/NovaKingstonSans-%.otf)
+OTF := $(STYLES:%=build/core/opentype/NovaKingstonSans-%.otf)
 CFF := $(STYLES:%=build/outlines/%.cff)
 .PHONY: all outlines otf woff test banner FORCE
 .SECONDARY: $(CFF)
-all: otf woff
+.PHONY: core test-distribution
+all: woff
 
 .PHONY: clean
 clean:
@@ -16,7 +17,10 @@ clean:
 
 outlines: $(CFF)
 
-otf: $(OTF)
+core: $(OTF)
+
+otf: core
+	$(PYTHON) -B aux/build-family.py
 	$(PYTHON) -B aux/notices.py
 
 woff: otf
@@ -28,13 +32,13 @@ FORCE:
 build/outlines/%.cff: FORCE source/%/dictionary.json source/%/extra/notdef.svg source/%/metadata.ttx aux/%.index aux/compile-outlines.py
 	$(PYTHON) -B aux/compile-outlines.py $*
 
-build/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py
+build/core/opentype/NovaKingstonSans-%.otf: build/outlines/%.cff source/%/spacing.fea source/%/metadata.ttx aux/build.py
 	$(PYTHON) -B aux/build.py $*
 
-banner: otf
+banner: core
 	$(PYTHON) -B aux/banner.py build/banner.svg
 
-test: all check-python review
+test: all check-python review test-distribution
 	$(PYTHON) -B tests/unit/test_manifest.py
 	$(PYTHON) -B tests/integration/test_tables.py
 	$(PYTHON) -B tests/integration/svg_outlines.py
@@ -52,10 +56,10 @@ test: all check-python review
 export CXX
 test-all: test test-render test-geometry test-optical
 
-test-render: otf check-python
+test-render: core check-python
 	$(PYTHON) -B tests/integration/render.py
 
-test-geometry: otf check-python
+test-geometry: core check-python
 	$(PYTHON) -B tests/integration/capital_proportions.py
 	$(PYTHON) -B tests/integration/latin_joins.py
 	$(PYTHON) -B tests/integration/diagonal_quality.py
@@ -74,7 +78,7 @@ test-geometry: otf check-python
 	$(PYTHON) -B tests/integration/release_shoulders.py build/validation/previous
 	$(PYTHON) -B tests/integration/adjacent.py build/validation/previous
 
-test-optical: otf check-python test-heights
+test-optical: core check-python test-heights
 	$(PYTHON) -B tests/optical/suite.py
 
 .PHONY: check-python
@@ -104,7 +108,6 @@ test-heights-csv: $(OTF) check-python
 
 .PHONY: family family-check family-inventory
 family: otf
-	$(PYTHON) -B aux/build-family.py
 
 family-inventory: family check-python
 	$(PYTHON) -B aux/coverage.py
@@ -136,5 +139,8 @@ unicode-check: family-inventory
 release-check: verify review family-check unicode-check test-version
 
 .PHONY: test-version
-test-version: all family check-python
+test-distribution: test-version
+	$(PYTHON) -B tests/integration/distribution.py
+
+test-version: all check-python
 	$(PYTHON) -B tests/integration/release_version.py

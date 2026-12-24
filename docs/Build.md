@@ -1,6 +1,6 @@
 # Building Nova Kingston Sans 2.0.0
 
-The release tag is `v2.0.0`. The CFF version and OpenType name records carry `2.0.0`. The numeric `head.fontRevision` is `2.0`. Run `make test-version` to check the version fields in the five core OpenType and WOFF pairs and all expanded OpenType outputs.
+The release tag is `v2.0.0`. The CFF version and OpenType name records carry `2.0.0`. The numeric `head.fontRevision` is `2.0`. Run `make test-version` to check the version fields in the five core OpenType and WOFF pairs and all 80 expanded OpenType and WOFF pairs.
 
 [Project overview](../README.md) · [Design specification](Specification.html)
 
@@ -41,10 +41,13 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | Target | What it does |
 | --- | --- |
 | `make outlines` | Scan 495 SVG sheets and write one CFF per style to `build/outlines/`. |
-| `make otf` | Compile the outlines and assemble five OTFs, a README and LICENSE in `build/opentype/`. |
-| `make woff` | Build the required OTFs and generate five WOFFs with their README and LICENSE in `build/woff/`. |
-| `make` | Build both formats and run the complete suite with both bundled and CSV reference checks. |
-| `make all` | Build both formats only. |
+| `make otf` | Build all 80 desktop fonts in `build/opentype/` with their licence notices. |
+| `make woff` | Build all 80 OTFs and package their 80 WOFF counterparts in `build/woff/`. |
+| `make` | Build both distribution directories and run the core, distribution and optical checks. |
+| `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
+| `make family` | Build the same expanded OTF set as `make otf`. |
+| `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
+| `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make test` | Run the complete build and the standard regression checks. |
 | `make test-render` | Render every mapped character except NUL at 16, 32 and 64 pixels and shape multilingual samples. |
@@ -57,6 +60,17 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make banner` | Render the plain README banner. The specification banner from `make docs` adds cap height, x-height, baseline and descender guides to Kingston. |
 
 Each target builds its prerequisites. For a complete build and validation, run `make`. The first build takes longer because every OTF must be compressed. Later runs scan all sheets and preserve identical CFF outputs. Use `make -j 2 all` to process two styles concurrently if memory permits. Publish only the two format directories.
+
+## Package the family
+
+Run `make` from the repository root. For each style, the empty group in `source/family.json` selects the expanded base, including Arabic and Hebrew. The other fifteen groups select companion fonts. The five styles together yield 80 files per format.
+
+- `build/opentype/` contains the desktop distribution.
+- `build/woff/` contains the web distribution with matching filenames apart from the extension.
+
+Keep the README, licences and attribution files with each distribution. The core fonts under `build/core/` share names with the expanded base but contain only the original 46,491 mappings. Leave those files and the staging copies in `build/expanded/` out of release archives.
+
+The default distribution check verifies each pair against the staged OTF, compares decompressed tables except for the container checksum adjustment, and checks for 141,602 distinct assigned code points per style across all sixteen groups. Shared mappings count once. Use `make family-check` for deeper script checks and `make release-check` for the separate release gates.
 
 ## Clean the build directory
 

@@ -99,7 +99,7 @@ def inspect(v,base,heavy,label):
 
 for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
     root=Path('source')/style
-    font=TTFont(Path('build/opentype')/f'NovaKingstonSans-{style}.otf')
+    font=TTFont(Path('build/core/opentype')/f'NovaKingstonSans-{style}.otf')
     gs=font.getGlyphSet()
     rows={}
     seen=set()
@@ -143,7 +143,7 @@ def check_weight(two,six,nine,style,digits):
 
 
 for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-    font=TTFont(Path(f'build/opentype/NovaKingstonSans-{style}.otf'))
+    font=TTFont(Path(f'build/core/opentype/NovaKingstonSans-{style}.otf'))
     gs=font.getGlyphSet()
     for digits in ('269','２６９'):
         two,six,nine=[equivalent_width(gs[font.getBestCmap()[ord(c)]]) for c in digits]
@@ -165,7 +165,7 @@ def shift(commands,i,dx=0,dy=0):
 
 
 for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-    font=TTFont(Path(f'build/opentype/NovaKingstonSans-{style}.otf'))
+    font=TTFont(Path(f'build/core/opentype/NovaKingstonSans-{style}.otf'))
     gs=font.getGlyphSet()
     heavy=style in ('SemiBold','Bold')
     def sample(c):

@@ -66,7 +66,7 @@ if __name__ == '__main__':
     with out.open('w',newline='') as file:
         writer = csv.writer(file)
         writer.writerow(['Style','Sheet','Code','Indicator','X','Y'])
-        writer.writerows(audit(Path(sys.argv[1]) if len(sys.argv)>1 else Path('build/opentype')))
+        writer.writerows(audit(Path(sys.argv[1]) if len(sys.argv)>1 else Path('build/core/opentype')))
     if len(sys.argv)==1:
         from indicator_limits import compare_inventory
         compare_inventory(out)

@@ -6,7 +6,7 @@ sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
 from outline import prepare, compile_engine, measure
 from fontTools.ttLib import TTFont
 styles=['Regular','SemiBold','Bold','Italic','Monospace']
-old=Path(sys.argv[1]);new=Path('build/opentype')
+old=Path(sys.argv[1]);new=Path('build/core/opentype')
 attachments=json.loads(Path("tests/fixtures/attachment-heights.json").read_text())
 bad=[];weights={}
 with tempfile.TemporaryDirectory(dir='tests') as tmp:

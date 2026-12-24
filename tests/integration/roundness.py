@@ -39,7 +39,7 @@ def check_circle(commands, center, inner):
 
 
 def run(style, inner):
-    font = hb.Font(hb.Face(Path('build/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
+    font = hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
     for c,variants in [('o','òóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộｏ'),
                        ('g','ĝğġģǧǵḡｇ'),('h','ĥȟḥḫｈ'),('z','źżžẓｚ')]:
         v,x = outline(font,c)
@@ -77,7 +77,7 @@ if __name__=='__main__':
     run('SemiBold',292)
     run('Bold',266)
     for style in ('Regular','Italic','Monospace'):
-        font = hb.Font(hb.Face(Path('build/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
+        font = hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
         for c in 'oòóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộｏ':
             v,x = outline(font,c)
             ends=[i for i,(op,_) in enumerate(v) if op=='closePath']

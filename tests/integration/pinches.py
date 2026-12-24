@@ -68,7 +68,7 @@ if __name__ == '__main__':
     with out.open('w') as report:
         report.write('Style,Code,X,Y,NearDegrees,FarDegrees\n')
         for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-            font = hb.Font(hb.Face(Path(f'build/opentype/NovaKingstonSans-{style}.otf').read_bytes()))
+            font = hb.Font(hb.Face(Path(f'build/core/opentype/NovaKingstonSans-{style}.otf').read_bytes()))
             codes = sorted(font.face.unicodes)
             assert len(codes) == 46491
             for cp in codes:

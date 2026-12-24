@@ -14,7 +14,7 @@ f.importXML(str(src/'metadata.ttx'))
 f['CFF '] = DefaultTable('CFF ')
 f['CFF '].data = Path('build/outlines', style + '.cff').read_bytes()
 addOpenTypeFeatures(f, str(src/'spacing.fea'), tables=['GPOS'])
-p = Path('build/opentype', 'NovaKingstonSans-' + style + '.otf')
+p = Path('build/core/opentype', 'NovaKingstonSans-' + style + '.otf')
 p.parent.mkdir(parents=True, exist_ok=True)
 with tempfile.NamedTemporaryFile(dir=p.parent, delete=False) as out:
     f.save(out)

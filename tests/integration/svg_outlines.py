@@ -35,7 +35,7 @@ for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()
     from design_rules import EDITABLE
     permitted = set(edits) | EDITABLE
     src = Path('source')/style
-    f = TTFont(Path('build/opentype')/f'NovaKingstonSans-{style}.otf')
+    f = TTFont(Path('build/core/opentype')/f'NovaKingstonSans-{style}.otf')
     cm = f.getBestCmap()
     old = {}
     for row in Path('tests/fixtures', style+'.sha256').read_text().splitlines():

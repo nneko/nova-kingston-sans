@@ -8,11 +8,11 @@ phrase='The quick brown fox jumps over the lazy dog.'
 proof=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1490 1570"><rect width="100%" height="100%" fill="#faf9f5"/>']
 def label(x,y,t,size=20):
  proof.append(f'<text x="{x}" y="{y}" font-family="Helvetica,Arial,sans-serif" font-size="{size}" fill="#006d66">{t}</text>')
-label(46,55,'Nova Kingston Sans   /   1.0     •     Latin spacing',32)
+label(46,55,'Nova Kingston Sans   /   2.0.0     •     Latin spacing',32)
 label(46,107,'01    Base spacing (kerning disabled)')
 label(760,107,'02    Optical spacing (kerning enabled)')
 for i,(s,h) in enumerate(json.load(open('tests/fixtures/outlines.json')).items()):
- p=Path('build/opentype')/('NovaKingstonSans-'+s+'.otf')
+ p=Path('build/core/opentype')/('NovaKingstonSans-'+s+'.otf')
  f=TTFont(p)
  from design_rules import shape,require_features
  import uharfbuzz as hb

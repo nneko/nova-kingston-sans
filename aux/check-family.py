@@ -14,7 +14,7 @@ def shape(f,t):
 s=['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 2100 6750"><rect width="100%" height="100%" fill="#fbfaf6"/>']
 for row,st in enumerate(styles):
  s.append(f'<text x="35" y="{50+row*1350}" font-family="sans-serif" font-size="30" fill="#006c60">{st}</text>')
- core=hb.Font(hb.Face(Path('build/opentype',f'NovaKingstonSans-{st}.otf').read_bytes()))
+ core=hb.Font(hb.Face(Path('build/core/opentype',f'NovaKingstonSans-{st}.otf').read_bytes()))
  def drawing(font,c):
   gid=font.get_nominal_glyph(ord(c))
   assert gid is not None,(st,c)
@@ -29,7 +29,7 @@ for row,st in enumerate(styles):
   for c in ('N' if group else 'NÑŃŅŇǊǋǸṄṆṈＮƝȠ№Ⓝ🄝🄽🅝🅽'):
    assert drawing(f,c)==drawing(core,c),(st,group,c,'derived N differs from core')
   if not group:
-   old=TTFont(Path('build/opentype',path.name))
+   old=TTFont(Path('build/core/opentype',path.name))
    assert old.getBestCmap().items()<=cm.items()
    assert all(tt['hmtx'][k]==v for k,v in old['hmtx'].metrics.items())
   for lang,text in texts:

@@ -49,7 +49,7 @@ def report():
             union=mapped
         if mapped!=union:
             raise ValueError('Different style coverage')
-        with TTFont('build/opentype/NovaKingstonSans-'+style+'.otf',lazy=True) as font:
+        with TTFont('build/core/opentype/NovaKingstonSans-'+style+'.otf',lazy=True) as font:
             core=font['maxp'].numGlyphs
         extra=0
         for suffix,scripts in groups.items():

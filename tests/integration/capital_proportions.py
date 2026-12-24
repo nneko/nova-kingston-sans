@@ -23,7 +23,7 @@ def section(commands, y):
     return sorted(hits)
 
 def check(st):
-    with TTFont(Path('build/opentype',f'NovaKingstonSans-{st}.otf')) as font:
+    with TTFont(Path('build/core/opentype',f'NovaKingstonSans-{st}.otf')) as font:
         gs=font.getGlyphSet()
         cm=font.getBestCmap()
         def outline(c):

@@ -4,7 +4,7 @@ from fontTools.ttLib import TTFont
 out={}
 for s,h in json.load(open('tests/fixtures/outlines.json')).items():
  name='NovaKingstonSans-'+s+'.otf'
- p=Path('build/opentype')/name
+ p=Path('build/core/opentype')/name
  f=TTFont(p)
  assert f.reader['CFF ']==Path('build/outlines',s+'.cff').read_bytes()
  if len(sys.argv)>1:

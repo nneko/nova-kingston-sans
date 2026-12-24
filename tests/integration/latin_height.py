@@ -76,5 +76,5 @@ def verify(font, style):
 
 if __name__ == '__main__':
     for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-        with TTFont(Path('build/opentype')/f'NovaKingstonSans-{style}.otf') as font:
+        with TTFont(Path('build/core/opentype')/f'NovaKingstonSans-{style}.otf') as font:
             verify(font, style)

@@ -1,24 +1,26 @@
-"""Publish web fonts and the repository licence in both format directories."""
+"""Package every expanded OTF as WOFF and keep core test pairs private."""
 import os
-from notices import notice as notice_path
 from pathlib import Path
-import shutil
-import tempfile
+from tempfile import TemporaryDirectory
 from fontTools.ttLib import TTFont
+from notices import notices, stems
 
-base = Path('build')
-web = base/'woff'
-for folder, notice in [(base/'opentype','README.txt'), (web,'web.txt')]:
-    folder.mkdir(exist_ok=True, parents=True)
-    shutil.copyfile('LICENSE', folder/'LICENSE')
-    shutil.copyfile(notice_path(notice), folder/'README.txt')
-for style in ('Regular', 'SemiBold', 'Bold', 'Italic', 'Monospace'):
-    src = base/'opentype'/('NovaKingstonSans-'+style+'.otf')
-    dst = web/(src.stem+'.woff')
-    if dst.exists() and dst.stat().st_mtime_ns > max(src.stat().st_mtime_ns, Path(__file__).stat().st_mtime_ns):
-        continue
-    with TTFont(src, lazy=True, recalcTimestamp=False, recalcBBoxes=False) as f:
-        f.flavor = 'woff'
-        with tempfile.NamedTemporaryFile(dir=web, delete=False) as out:
-            f.save(out, reorderTables=False)
-    os.replace(out.name, dst)
+
+def package(root, names):
+    web = root / "woff"
+    web.mkdir(parents=True, exist_ok=True)
+    with TemporaryDirectory(dir=web) as staging:
+        for name in names:
+            src = root / "opentype" / (name + ".otf")
+            tmp = Path(staging) / (name + ".woff")
+            with TTFont(src, lazy=True, recalcTimestamp=False, recalcBBoxes=False) as font:
+                font.flavor = "woff"
+                font.save(tmp, reorderTables=False)
+            os.replace(tmp, web / tmp.name)
+
+
+if __name__ == "__main__":
+    names = stems()
+    package(Path("build"), names)
+    notices(Path("build/woff"), "web.txt")
+    package(Path("build/core"), [n for n in names if n.startswith("NovaKingstonSans-")])

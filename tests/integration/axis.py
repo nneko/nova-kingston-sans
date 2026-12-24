@@ -118,7 +118,7 @@ def main():
     if len(codes)!=46491 or len(set(codes.values()))!=99:
         raise ValueError('Unexpected coverage')
     styles=('Regular','SemiBold','Bold')
-    fonts=[hb.Font(hb.Face(Path('build/opentype/NovaKingstonSans-'+s+'.otf').read_bytes())) for s in styles]
+    fonts=[hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+s+'.otf').read_bytes())) for s in styles]
     with open('tests/fixtures/curve-joins.csv') as f:
         limits={(r['Style'],int(r['Codepoint'])):int(r['PriorBroadJoins']) for r in csv.DictReader(f)}
     seen=set()

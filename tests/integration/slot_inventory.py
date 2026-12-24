@@ -14,7 +14,7 @@ inventory={}
 rows=[]
 for style in styles:
     total=0
-    with TTFont(f'build/opentype/NovaKingstonSans-{style}.otf') as core:
+    with TTFont(f'build/core/opentype/NovaKingstonSans-{style}.otf') as core:
         for suffix,scripts in groups.items():
             name=f'NovaKingstonSans{suffix}-{style}'
             with TTFont(root/(name+'.otf')) as f:

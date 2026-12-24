@@ -71,7 +71,7 @@ def main():
                 raise ValueError(f"Expected {expected}, measured {current}")
     rows = []
     for style in STYLES:
-        for row in measure(Path("build/opentype")/f"NovaKingstonSans-{style}.otf"):
+        for row in measure(Path("build/core/opentype")/f"NovaKingstonSans-{style}.otf"):
             check_grid(row)
             rows.append(row)
     with tempfile.NamedTemporaryFile(mode="w", newline="", encoding="utf-8", delete=False,

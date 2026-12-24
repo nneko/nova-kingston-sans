@@ -22,7 +22,7 @@ def sample(match):
     options.name_IDs = ['*']
     options.layout_features = ['*']
     options.recalc_timestamp = False
-    font = TTFont(f'build/opentype/NovaKingstonSans-{face}.otf', recalcTimestamp=False)
+    font = TTFont(f'build/core/opentype/NovaKingstonSans-{face}.otf', recalcTimestamp=False)
     part = subset.Subsetter(options=options)
     part.populate(unicodes=list(range(32,592))+list(range(8192,8304))+[0x2212,0x2192,0x394])
     part.subset(font)

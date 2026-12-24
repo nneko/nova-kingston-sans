@@ -126,7 +126,7 @@ def ogonek_envelope(font,letter,style):
 
 if __name__=='__main__':
     for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-        f=hb.Font(hb.Face(Path('build/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
+        f=hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
         for c in 'KĶǨƘＫƑƤƬŁł':
             p=RecordingPen()
             f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)

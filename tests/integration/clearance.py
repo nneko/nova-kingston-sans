@@ -84,7 +84,7 @@ def check_vectors(path,cases,style):
 
 if __name__=='__main__':
     for style in STYLES:
-        path=Path('build/opentype')/('NovaKingstonSans-'+style+'.otf')
+        path=Path('build/core/opentype')/('NovaKingstonSans-'+style+'.otf')
         # Include the legacy first lookup pairs as well as new letter pairs.
         f=TTFont(path)
         chars={v:chr(k) for k,v in f.getBestCmap().items()}

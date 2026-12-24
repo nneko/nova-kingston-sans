@@ -7,7 +7,7 @@ class FamilyTest(unittest.TestCase):
   self.assertEqual(len(codes),46491)
   for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
    with self.subTest(style=style):
-    src=Path('build/opentype')/('NovaKingstonSans-'+style+'.otf')
+    src=Path('build/core/opentype')/('NovaKingstonSans-'+style+'.otf')
     with TTFont(src,lazy=True,checkChecksums=2) as t:
      cm=t.getBestCmap()
      self.assertEqual(set(cm),codes);self.assertEqual(len(set(cm.values())),len(cm))

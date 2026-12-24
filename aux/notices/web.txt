@@ -1,3 +1,5 @@
-Nova Kingston Sans · Expanded source review · Web fonts
+Nova Kingston Sans 2.0.0 · Web fonts
 
 Serve the WOFF files as font/woff. Use CSS @font-face with format("woff"). Regular and Italic have weight 400. SemiBold uses 600 and Bold uses 700. Give Monospace a separate CSS family. Retain LICENSE with the files. Script coverage varies by output group. Load only the styles you use.
+
+Each style includes one base font and fifteen companion fonts. Keep the licence notices, SOURCES.md and UNICODE-LICENSE.txt with the distribution.

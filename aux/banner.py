@@ -63,5 +63,5 @@ def banner(regular, guided):
     return specimen_row(font, "".join(svg))+"</g></svg>"
 
 if __name__ == "__main__":
-    result = banner(Path("build/opentype/NovaKingstonSans-Regular.otf"), False)
+    result = banner(Path("build/core/opentype/NovaKingstonSans-Regular.otf"), False)
     Path(sys.argv[1]).write_text(result.replace("<svg ", '<svg width="1400" height="560" ', 1)+"\n", encoding="utf-8")

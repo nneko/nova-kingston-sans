@@ -14,7 +14,7 @@ report=dict(harfbuzz=hb.version_string(),host=host,arch=arch,freetype=features.v
 for style,sha in json.loads((root/'family.json').read_text()).items():
  name='NovaKingstonSans-'+style+'.otf'
  p=root/name
- if not p.exists():p=root.parents[1]/'build/opentype'/name
+ if not p.exists():p=root.parents[1]/'build/core/opentype'/name
  from fontTools.ttLib.sfnt import calcChecksum
  assert calcChecksum(p.read_bytes())==0xB1B0AFBA, p
  with TTFont(p) as t:cm=t.getBestCmap()
@@ -55,6 +55,6 @@ for style,sha in json.loads((root/'family.json').read_text()).items():
    assert any(has_ink(g.codepoint) for g in buf.glyph_infos),text
    assert f.getmask(text,mode='L').getbbox() and f.getlength(text)>0
  print(style,len(failures),failures[:6],flush=True)
- report['fonts'][style]=dict(sha256=sha['sha256'],failures=failures)
+ report['fonts'][style]=dict(sha256=hashlib.sha256(p.read_bytes()).hexdigest(),failures=failures)
 print(json.dumps(report))
 if any(r['failures'] for r in report['fonts'].values()):sys.exit(1)

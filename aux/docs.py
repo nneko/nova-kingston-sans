@@ -56,7 +56,7 @@ def main():
         run('aux/refresh-samples.py', root / 'docs/Specification.html', 'samples.html')
         page = refresh_diagrams((work / 'samples.html').read_text(encoding='utf-8'),
                                 spacing.read_text(encoding='utf-8'),
-                                work / 'build/opentype/NovaKingstonSans-Regular.otf')
+                                work / 'build/core/opentype/NovaKingstonSans-Regular.otf')
         with (site / 'Specification.html').open('x', encoding='utf-8') as output:
             output.write(page)
         run('tests/integration/specimen.py')

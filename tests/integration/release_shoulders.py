@@ -35,7 +35,7 @@ def stems(d,s):
    p=q
 for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
  filename='NovaKingstonSans-'+s+'.otf'
- a=TTFont(Path(sys.argv[1])/filename);b=TTFont(Path('build/opentype')/filename)
+ a=TTFont(Path(sys.argv[1])/filename);b=TTFont(Path('build/core/opentype')/filename)
  assert a.getBestCmap()==b.getBestCmap() and a.getGlyphOrder()==b.getGlyphOrder()
  for tag in a.reader.keys():
   if tag=='GPOS':

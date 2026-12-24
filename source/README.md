@@ -1,6 +1,6 @@
-# Nova Kingston Sans script proofs
+# Nova Kingston Sans 2.0.0 sources
 
-These are source proofs under review. The expanded sources build on 1.0. The accompanying incremental update applies over the 141,602-code-point source review. The original and revised sources share a repository. The base uses the existing style sources plus the scripts under the empty suffix in source/family.json. Each other suffix selects one companion output group. The master stores a single copy of each script per style. Latin samples in the companions come from the same core, never from a separate drawing.
+The base uses the existing style sources plus the scripts under the empty suffix in source/family.json. Each other suffix selects one companion output group. The master stores a single copy of each script per style. Latin samples in the companions come from the same core, never from a separate drawing.
 
 ## Reading the specimens
 
@@ -12,11 +12,10 @@ Use the project's Python environment with requirements.txt installed. Run from t
 
 ```sh
 make
-make family
 make family-check
 ```
 
-The first command builds and tests the corrected 46,491-code-point repertoire. The second creates the expanded base and companion OTF proofs in build/expanded without replacing the original build. Use only the expanded base in a family installation. The core build is an intermediate with the same family name. The final command and its dependencies produce Script-Review.svg, Gaps.csv and review.csv in build/expanded. The last command exits unsuccessfully while geometry indicators remain. No new WOFF target is included for these proofs.
+The default build publishes 80 OTFs in `build/opentype/` and 80 WOFFs in `build/woff/`. Each format includes the expanded base and fifteen companions in all five styles. The core fonts under `build/core/` are private intermediates. Use `make family` for the desktop set alone. The additional script checks write reports under `build/expanded/` and flag unresolved geometry findings.
 
 ## Source structure
 
@@ -38,7 +37,7 @@ Keep the licences in source/licences and the root licence with derived fonts. Un
 
 ## Geometry review
 
-Run `make` for the core family, diagonal and banner checks and script weight regression tests. Run `make family-check` to compare every compiled script program with the SVG geometry and TTX advances, verify shaping and check the geometry inventory. A new warning site causes an independent failure. The original zero-warning check also remains active, so the current script proofs fail that final gate.
+Run `make` for the full distribution, diagonal and banner checks and script weight regression tests. Run `make family-check` to compare every compiled script program with the SVG geometry and TTX advances, verify shaping and check the geometry inventory. A new warning site causes an independent failure. The original zero-warning check also remains active, so the current script proofs fail that final gate.
 
 The script weight fixture records twice the absolute ink area divided by perimeter. It detects changes in stroke mass. It cannot certify that the optical weight of every glyph is right. Compare marks and joins in shaped words at a shared em size. Check the geometry of a reversal before editing it. A smooth S-shaped transition can change curvature sign without a dimple. Check pinches against the script's intended joins and counters before changing their openings.
 

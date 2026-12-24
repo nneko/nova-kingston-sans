@@ -42,13 +42,17 @@ Linux and macOS share one build and validation suite. The full suite uses a C++1
 make
 ```
 
+Each format contains five base fonts and 75 companions. Distribute `build/opentype/` and `build/woff/` with their notices. The five core fonts in `build/core/` are intermediate files for compilation and testing.
+
 | Command | Result |
 | --- | --- |
 | `make outlines` | Compile all SVG outlines into five generated CFF files in `build/outlines/` |
-| `make otf` | Build desktop fonts in `build/opentype/` |
-| `make woff` | Build the required OpenType files and package web fonts in `build/woff/` |
-| `make` | Build both formats, run the full suite and verify both optical modes |
-| `make all` | Build both formats |
+| `make otf` | Build all 80 desktop fonts in `build/opentype/` with their licence notices. |
+| `make woff` | Build all 80 OTFs and package their 80 WOFF counterparts in `build/woff/`. |
+| `make` | Build both distribution directories and run the core, distribution and optical checks. |
+| `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
+| `make test-version` | Check the 2.0.0 metadata in both formats for the core and expanded family. |
+| `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
 | `make review` | Generate manual inspection SVGs and the interactive checklist from local CSV references |
 | `make test` | Build both formats and run the regression suite |
@@ -57,7 +61,7 @@ make
 | `make test-heights` | Check the Latin guides and measure the bundled reference fonts |
 | `make test-heights-csv` | Check the same guides using the saved reference measurements |
 | `make docs` | Generate a new documentation snapshot under `build/docs/` without replacing existing files. |
-| `make family` | Build the expanded base and fifteen [companion groups](source/README.md) from this repository. |
+| `make family` | Build the same expanded OTF set as `make otf`. |
 | `make family-check` | Check shaped text, coverage and open geometry findings. The script proofs remain under review. |
 | `make -k release-check` | Run the core and expanded tests and enforce full Unicode coverage. The review sources currently fail this gate. |
 | `make banner` | Draw the README specimen from compiled glyphs in `build/banner.svg` |

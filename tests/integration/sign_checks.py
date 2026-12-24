@@ -10,7 +10,7 @@ import pathops
 
 areas={}
 for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
-    f=TTFont(Path('build/opentype')/('NovaKingstonSans-'+style+'.otf'))
+    f=TTFont(Path('build/core/opentype')/('NovaKingstonSans-'+style+'.otf'))
     cmap=f.getBestCmap()
     glyphs=f.getGlyphSet()
     slope=math.tan(math.radians(10)) if style=='Italic' else 0

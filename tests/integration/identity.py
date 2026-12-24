@@ -2,7 +2,7 @@ import hashlib,json,sys
 from pathlib import Path
 from fontTools.ttLib import TTFont
 for s,target in json.load(open('tests/fixtures/charstrings.json')).items():
- f=TTFont('build/opentype/NovaKingstonSans-'+s+'.otf')
+ f=TTFont('build/core/opentype/NovaKingstonSans-'+s+'.otf')
  c=f['CFF '].cff
  assert c.fontNames==['NovaKingstonSans-'+s] and c[0].FamilyName=='Nova Kingston Sans' and c[0].FullName=='Nova Kingston Sans '+s
  assert f['name'].getDebugName(16)==c[0].FamilyName and f['name'].getDebugName(6)==c.fontNames[0]

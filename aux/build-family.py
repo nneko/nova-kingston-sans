@@ -12,7 +12,7 @@ from fontTools.fontBuilder import FontBuilder
 import json
 GROUPS=json.loads(Path('source/family.json').read_text())
 def build(style,group,scripts):
-    base=TTFont(f'build/opentype/NovaKingstonSans-{style}.otf',recalcTimestamp=False,recalcBBoxes=False,cfg={'fontTools.ttLib.tables.otBase:USE_HARFBUZZ_REPACKER':False})
+    base=TTFont(f'build/core/opentype/NovaKingstonSans-{style}.otf',recalcTimestamp=False,recalcBBoxes=False,cfg={'fontTools.ttLib.tables.otBase:USE_HARFBUZZ_REPACKER':False})
     root=Path('source',style)
     if group:
         options=subset.Options()
@@ -74,7 +74,7 @@ def build(style,group,scripts):
     base['OS/2'].recalcUnicodeRanges(base)
     ps='NovaKingstonSans'+group+'-'+style
     family='Nova Kingston Sans'+(' '+group.replace('Extended','Extended ') if group else '')
-    names={1:family if style in ('Regular','Bold','Italic') else family+' '+style,2:style if style in ('Bold','Italic') else 'Regular',3:'Script proof '+ps,4:family+' '+style,6:ps,16:family,17:style}
+    names={1:family if style in ('Regular','Bold','Italic') else family+' '+style,2:style if style in ('Bold','Italic') else 'Regular',3:top.version+';NOVA;'+ps,4:family+' '+style,6:ps,16:family,17:style}
     for record in base['name'].names:
         if record.nameID in names:
             record.string=names[record.nameID].encode(record.getEncoding())

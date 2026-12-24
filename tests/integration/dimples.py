@@ -175,7 +175,7 @@ def audit(root,report):
 if __name__=='__main__':
     output=Path('build/validation')
     output.mkdir(parents=True,exist_ok=True)
-    summary,failures=audit(Path('build/opentype'),output/'dimples.csv')
+    summary,failures=audit(Path('build/core/opentype'),output/'dimples.csv')
     (output/'dimples.sha256').write_text(summary)
     assert not failures,(len(failures),failures[:10])
     # Some inflections and abrupt turns are designed features. Report any

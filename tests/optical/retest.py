@@ -22,7 +22,7 @@ assets={} if args.csv else checked_inputs()
 (p/'validation/widths').mkdir()
 shutil.copyfile('tests/manifest.csv',p/'tests/manifest.csv')
 for s in ['compare.py','independent.py','analyze.py']:shutil.copyfile('tests/optical/'+s,p/'aux'/s)
-(p/'builds').symlink_to(base/'opentype',target_is_directory=True)
+(p/'builds').symlink_to(base/'core/opentype',target_is_directory=True)
 prepare(p/'aux')
 def run(script, *args, output=None):
  subprocess.run([sys.executable, '-B', 'aux/'+script+'.py', *args], cwd=p, check=True, stdout=output)

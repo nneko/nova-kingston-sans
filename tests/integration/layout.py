@@ -8,7 +8,7 @@ words = ('The quick brown fox jumps over the lazy dog. Kingston AVATAR Warsaw To
          'Build multiple filter ultra half love always style text edge cold brick crowd '
          'grown brow morning NIN OT MOTOR Type little 47? ŔÉ Áŕ').split()
 for style in STYLES:
-    path = 'build/opentype/NovaKingstonSans-'+style+'.otf'
+    path = 'build/core/opentype/NovaKingstonSans-'+style+'.otf'
     f = TTFont(path)
     require_features(f)
     font = hb.Font(hb.Face(open(path,'rb').read()))

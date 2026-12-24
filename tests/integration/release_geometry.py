@@ -21,7 +21,7 @@ def measure(p):
 weights=[]
 for s in ['Regular','SemiBold','Bold','Italic','Monospace']:
  name='NovaKingstonSans-'+s+'.otf'
- f=TTFont(Path('build/opentype')/name);old=TTFont(Path(sys.argv[1])/name)
+ f=TTFont(Path('build/core/opentype')/name);old=TTFont(Path(sys.argv[1])/name)
  cm=f.getBestCmap()
  assert cm==old.getBestCmap() and f.getGlyphOrder()==old.getGlyphOrder()
  for k in old.reader.keys():

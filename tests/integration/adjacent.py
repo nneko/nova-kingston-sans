@@ -4,7 +4,7 @@ from functools import lru_cache
 
 from fontTools.ttLib import TTFont
 for s in json.load(open('tests/fixtures/outlines.json')):
- path='build/opentype/NovaKingstonSans-'+s+'.otf'
+ path='build/core/opentype/NovaKingstonSans-'+s+'.otf'
  f=TTFont(path);cm=f.getBestCmap();chars={v:chr(k) for k,v in cm.items()}
  from clearance import distances,gaps,vector_gaps
  from design_rules import EDITABLE
