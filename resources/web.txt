@@ -1,5 +1,71 @@
-Nova Kingston Sans 2.0.0 · Web fonts
+Nova Kingston Sans 2.0.0 · Web
+==============================
 
-Serve the WOFF files as font/woff. Use CSS @font-face with format("woff"). Regular and Italic have weight 400. SemiBold uses 600 and Bold uses 700. Give Monospace a separate CSS family. Retain LICENSE with the files. Script coverage varies by output group. Load only the styles you use.
+Download Nova-Kingston-Sans-2.0.0-WOFF.zip for websites and web applications. For desktop installation, choose Nova-Kingston-Sans-2.0.0-OTF.zip instead. Both archives are available at
+https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0
 
-Each style includes one base font and fifteen companion fonts. Keep the licence notices, SOURCES.md and UNICODE-LICENSE.txt with the distribution.
+This folder contains 80 WOFF files. The base and each of the 15 companions come in Regular, SemiBold, Bold, Italic and Monospace.
+
+Serving web fonts
+-----------------
+
+Extract the WOFF archive and copy only the files you need to your web server. Serve them as font/woff. The example uses /fonts/ as the public path. Adjust the URLs to match your site. It pairs the base family with Extended South for English and Tamil.
+
+CSS
+@font-face {
+  font-family: "Nova Kingston Sans";
+  src: url("/fonts/NovaKingstonSans-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+@font-face {
+  font-family: "Nova Kingston Sans Extended South";
+  src: url("/fonts/NovaKingstonSansExtendedSouth-Regular.woff") format("woff");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+
+body {
+  font-family: "Nova Kingston Sans", "Nova Kingston Sans Extended South", sans-serif;
+}
+
+:lang(ta) {
+  font-family: "Nova Kingston Sans Extended South", "Nova Kingston Sans", sans-serif;
+}
+
+Mark the language of each passage so the browser can apply the Tamil rule and the appropriate text shaping.
+
+HTML
+<p lang="en">Good morning</p>
+<p lang="ta">காலை வணக்கம்</p>
+
+For each additional style, add an @font-face rule for the corresponding file in each family you use. Set SemiBold to weight 600, Bold to 700 and Italic to weight 400 with font-style: italic. Give Monospace a separate family name so it can be selected independently of Regular.
+
+Choosing additional families
+----------------------------
+
+Start with Nova Kingston Sans for Latin, extended Latin, Greek, Cyrillic, Arabic, Hebrew, Japanese kana, Korean Hangul and a core set of Han ideographs. Add companions for the other scripts in your text. Each name below follows “Nova Kingston Sans”. The examples describe selected coverage within each group.
+
+Extended Indic         Devanagari, Bengali, Gujarati, Gurmukhi and Odia
+Extended South         Tamil, Telugu, Kannada, Malayalam and Sinhala
+Extended Southeast     Thai, Lao, Khmer, Myanmar, Balinese, Javanese and Tai Tham
+Extended Caucasus      Armenian, Georgian and Syriac
+Extended Ethiopic      Ethiopic
+Extended Asian         Yi, Tangut, Mongolian and Tibetan
+Extended African       Vai, Bamum and Adlam
+Extended American      Canadian Aboriginal syllabics and Cherokee
+Extended HanOne        Additional Han ideographs, including the first part of CJK Extension B
+Extended HanTwo        Additional Han ideographs from U+2A0E3 onward, including later extensions
+Extended Historic      Egyptian hieroglyphs, cuneiform and selected seal script characters
+Extended Letters       Additional letters, modifiers, Runic, Ogham and historical numerals
+Extended Mathematics   Mathematical symbols and operators
+Extended Symbols       Braille patterns, phonetic marks, geometric forms and outlined characters
+Extended Signs         Additional signs, pictographs and legacy computing symbols
+
+Licences and attribution
+------------------------
+
+The font software is distributed under the SIL Open Font License 1.1. Keep LICENSE, UNICODE-LICENSE.txt, SOURCES.md and the licences/ directory with the fonts when redistributing them.

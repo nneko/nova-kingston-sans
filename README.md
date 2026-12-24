@@ -32,13 +32,22 @@ The expanded source review maps 141,602 distinct Unicode code points across the 
 
 ## Use the fonts
 
-For published versions, download the [release files](https://github.com/nneko/nova-Kingston-sans/releases). Install the OpenType files for desktop use or serve the WOFF files on the web. Keep the accompanying LICENSE with the fonts.
+### Download Nova Kingston Sans 2.0.0
+
+Open [version 2.0.0 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.0) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
+
+| Download | Use it for |
+| --- | --- |
+| [`Nova-Kingston-Sans-2.0.0-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-OTF.zip) | Desktop apps, documents, presentations, design and print |
+| [`Nova-Kingston-Sans-2.0.0-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.0/Nova-Kingston-Sans-2.0.0-WOFF.zip) | Websites and browser-based applications |
+
+Extract the ZIP and open its versioned folder. Each archive contains 80 fonts, a format-specific `README.txt` and licence notices. Keep `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the `licences/` directory with the fonts when redistributing them.
 
 ### Choose the fonts you need
 
 Start with **Nova Kingston Sans**. The base family includes Latin and extended Latin, Greek, Cyrillic, Arabic, Hebrew, Japanese kana, Korean Hangul and a core set of Han ideographs. Add companion families for the other scripts in your text. For example, a document in English, Arabic and Tamil needs the base family and **Nova Kingston Sans Extended South**.
 
-Each format includes five base files and 75 companion files across all five styles. That gives you **80 OTFs for desktop use and 80 WOFFs for the web**. Choose the format, families and styles your project uses.
+Both formats include Regular, SemiBold, Bold, Italic and Monospace. Each archive has five base fonts and 75 companions. Choose just the families and styles you use.
 
 ### Extended family coverage
 
@@ -64,11 +73,14 @@ Each name below follows **Nova Kingston Sans** in the font menu. The table lists
 
 ### Desktop use
 
-Install the base OTFs and the matching styles of any companions you need. Select **Nova Kingston Sans** in your application. If it supports a custom fallback list, put the base family first and the companions after it. Otherwise, select the companion directly for the relevant passage. For example, use **Nova Kingston Sans Extended Asian** for a Tibetan paragraph.
+1. Extract the OTF archive. The five base filenames start with `NovaKingstonSans-`, for example `NovaKingstonSans-Regular.otf`. Companion filenames start with `NovaKingstonSansExtended`.
+2. Select the base styles you need. On Windows, right-click and choose **Install**. On macOS, add the files in **Font Book**. On Linux, use your font manager or copy the files to `~/.local/share/fonts/` and run `fc-cache -f`.
+3. Add matching companion styles for your text. For example, install `NovaKingstonSansExtendedSouth-Regular.otf` for Tamil alongside the Regular base font.
+4. Reopen your application and select **Nova Kingston Sans**. If the application lets you choose fallback fonts, list the base family first and the companions after it. Otherwise, select the companion directly for the relevant passage.
 
 ### Web use
 
-Copy the WOFF files you need into a directory served at `/fonts/`, or adjust the URLs below. This example pairs the base family with Extended South for English and Tamil.
+Extract the WOFF archive and copy only the files you need to your web server. Serve them as `font/woff`. The example uses `/fonts/` as the public path. Adjust the URLs to match your site. It pairs the base family with Extended South for English and Tamil.
 
 ```css
 @font-face {
