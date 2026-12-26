@@ -33,7 +33,7 @@ def inspect(v,base,heavy,label):
         assert any(abs(y-top)<.1 for y in flats),(label,flats)
     if base in 'Ww':
         feet={round(p[-1][0]) for op,p in v if p and abs(p[-1][1])<.02}
-        assert len(feet)>=2,(label,feet)
+        assert len(feet)>=2 and max(feet)-min(feet)>100,(label,feet)
     if heavy and base in 'bd':
         joins=[(a,b) for _,a,b in lines if min(a[1],b[1])<80 and 95<max(a[1],b[1])<180]
         assert joins and all(abs(a[0]-b[0])<.01 for a,b in joins),(label,joins)
@@ -120,7 +120,12 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
                 else:gs[font.getBestCmap()[cp]].draw(pen)
                 if style=='Regular' and char=='Q':
                     regular_axis=sub(pen.value[2][1][-1],pen.value[19][1][-1])
-                inspect(pen.value,base,style in ('Bold','SemiBold'),(style,char,kind))
+                from design_rules import mono_masters,check_master
+                if style=='Monospace' and char in mono_masters():
+                    check_master(char,pen.value)
+                    continue
+                from design_rules import design_units
+                inspect(design_units(pen.value,style,cp),base,style in ('Bold','SemiBold'),(style,char,kind))
     assert rows['U']==rows['V'] and set('UVabdhKmMkNrpqgWwQ12689')<=seen
     print(style,len(seen),'terminal and join checks on SVG and CFF')
 from fontTools.ttLib import TTFont
@@ -171,7 +176,8 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
     def sample(c):
         pen=RecordingPen()
         gs[font.getBestCmap()[ord(c)]].draw(pen)
-        return pen.value
+        from design_rules import design_units
+        return design_units(pen.value,style,ord(c))
 
     for c in 'abdh':
         v=sample(c)
@@ -181,10 +187,13 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
         must_reject(lambda:inspect(v,c,heavy,style+c),style+c+' raised foot')
     for c in 'Ww':
         v=sample(c)
-        x=v[0][1][0][0]
+        feet=[pts[-1][0] for op,pts in v if pts and abs(pts[-1][1])<.02]
+        assert max(feet)-min(feet)>100, (style,c,feet)
+        x=(max(feet)+min(feet))/2
         for j,(_,pts) in enumerate(v):
-            if pts and abs(pts[-1][0]-x)<.1 and abs(pts[-1][1])<.02:
+            if pts and pts[-1][0]<x and abs(pts[-1][1])<.02:
                 shift(v,j,dy=16)
+        inspect(sample(c),c,heavy,style+c)
         must_reject(lambda:inspect(v,c,heavy,style+c),style+c+' uneven feet')
     for digits in ('269','２６９'):
         a,b,c=[equivalent_width(gs[font.getBestCmap()[ord(ch)]]) for ch in digits]

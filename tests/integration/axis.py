@@ -137,7 +137,8 @@ def main():
                     font.draw_glyph_with_pen(gid,pen)
                 elif d:
                     parse_path(d,pen)
-                commands.append(pen.value)
+                from design_rules import design_units
+                commands.append(design_units(pen.value,styles[len(commands)],cp))
             for style,v in zip(styles[1:],commands[1:]):
                 for issue in curve_checks(chr(cp),v):
                     failures.append((style,sheet,f'U+{cp:04X}','CFF' if compiled else 'SVG',issue))

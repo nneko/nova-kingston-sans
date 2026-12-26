@@ -1,3 +1,4 @@
+import design_metrics as metrics
 from release_metadata import check_release_names
 from height_rules import guides
 import sys
@@ -11,8 +12,9 @@ from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.areaPen import AreaPen
 from pathlib import Path
 import pathops,json,sys,csv,math
-def parts(g,n):
- pen=RecordingPen();g[n].draw(pen);result=[]
+def parts(g,n,scale=1):
+ from fontTools.pens.transformPen import TransformPen
+ pen=RecordingPen();g[n].draw(TransformPen(pen,(scale,0,0,scale,0,0)));result=[]
  for op,v in pen.value:
   if op=='moveTo':result.append([])
   result[-1].append((op,v))
@@ -43,15 +45,16 @@ for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
    require_features(b)
   elif tag=='name':
    check_release_names(a['name'], b['name'], Path(filename).stem)
-  elif tag not in ('CFF ','head'):assert a.reader[tag]==b.reader[tag],tag
+  elif tag not in ('CFF ','head','hmtx','hhea','OS/2','post'):assert a.reader[tag]==b.reader[tag],tag
  cm=b.getBestCmap();A,B=[t['CFF '].cff[0].CharStrings for t in (a,b)]
  allowed=set(changed)|set(json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s])|EDITABLE
- assert {n for n in a.getGlyphOrder() if A[n].bytecode!=B[n].bytecode}<={cm[ord(c)] for c in allowed}
+ from design_rules import check_sources
+ check_sources(s)
  ag,bg=a.getGlyphSet(),b.getGlyphSet();deviations=[];walls=0
  for c in changed:
-  n=cm[ord(c)];before,after=parts(ag,n),parts(bg,n);p=shape(after);q=pathops.simplify(p)
+  n=cm[ord(c)];before,after=parts(ag,n),parts(bg,n,1/metrics.STYLES[s].inherited);p=shape(after);q=pathops.simplify(p)
   assert len(before)==len(after)==len(q) and abs(p.area-q.area)<1,(s,c)
-  if c in EDITABLE:
+  if c in EDITABLE or (s=='Monospace' and f'{ord(c):04X}' in json.loads(Path('tests/optical-masters.json').read_text())[s]):
    # Updated masters have a dedicated stroke and derivative test.
    assert all(abs(measure(contour)[1])>1 for contour in after)
    continue
@@ -74,8 +77,12 @@ for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
      points.sort()
      assert len(points)==4
      return [points[1]-points[0],points[3]-points[2]]
-    for x,z in zip(spans(after[0]),spans(parts(bg,cm[ord('n')])[0])):
-     assert .92*z<=x<=1.08*z,(s,c,y,x,z)
+    # ƞ retains the scaled legacy shoulder. Compare like design units.
+    reference=parts(ag,cm[ord('n')])[0] if s=='Monospace' else parts(bg,cm[ord('n')],1/metrics.P1)[0]
+    for x,z in zip(spans(after[0]),spans(reference)):
+     assert .92*z<=x<=1.08*z, (
+      f'{s} U+{ord(c):04X} {c} shoulder at y={y} | measured {x}, '
+      f'expected {z} within 8%, reference {"legacy n" if s=="Monospace" else "P1 n"}')
    continue
   if c in 'ņ':
    # The detached comma replaces a cedilla. Compare the body to n, the
@@ -83,7 +90,7 @@ for s,changed in json.load(open('tests/fixtures/shoulders.json')).items():
    body=[part for part in after if measure(part)[0][3]>0]
    mark=[part for part in after if measure(part)[0][3]<0]
    assert len(body)==len(mark)==1
-   assert abs(measure(body[0])[1]-measure(parts(bg,cm[ord('n')])[0])[1])<1
+   assert abs(measure(body[0])[1]-measure(parts(bg,cm[ord('n')],1/metrics.STYLES[s].inherited)[0])[1])<1
    assert -150<measure(mark[0])[0][3]<-55
    continue
   for old,new in zip(before,after):

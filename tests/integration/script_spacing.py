@@ -52,7 +52,7 @@ for st in ('Regular','SemiBold','Bold','Italic','Monospace'):
 # Bound pre-existing contact across clusters. Connected letters and headlines
 # can intersect. Matching a prior measurement alone does not certify intent.
 from collections import defaultdict
-expected=json.loads(Path('tests/fixtures/cluster-contacts.json').read_text())
+expected=json.loads(Path('tests/fixtures/cluster-contacts-2.1.0.json').read_text())
 contacts=defaultdict(list)
 for key,(i,j,area) in errors:
     contacts[key,i,j].append(area)

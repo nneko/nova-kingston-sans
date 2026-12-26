@@ -1,4 +1,5 @@
 """Check actual CFF programs, transformed fullwidth geometry and SVG edits."""
+import design_metrics as metrics
 import hashlib, json
 from pathlib import Path
 from string import ascii_letters
@@ -24,11 +25,13 @@ def canonical(commands):
 
 def compare(a, b, dx, label):
     a, b = canonical(a), canonical(b)
-    assert len(a) == len(b), label
-    for (op, u), (other, v) in zip(a, b):
-        assert op == other and len(u) == len(v), label
+    assert len(a) == len(b), (label, "command count", len(a), len(b))
+    for index, ((op, u), (other, v)) in enumerate(zip(a, b)):
+        assert op == other and len(u) == len(v), (label,index,op,other,len(u),len(v))
         for (x, y), (xx, yy) in zip(u, v):
-            assert max(abs(xx-x-dx), abs(yy-y)) < .01, label
+            if not max(abs(xx-x-dx), abs(yy-y)) < metrics.COORDINATE_ERROR:
+                raise AssertionError(f'{label} command {index} {op} | measured {(xx,yy)}, expected {(x+dx,y)}, '
+                                     f'error must be < {metrics.COORDINATE_ERROR} units')
 
 
 for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()).items():
@@ -44,9 +47,10 @@ for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()
     assert set(old) == set(f.getGlyphOrder())
     new = f['CFF '].cff[0].CharStrings
     assert f.reader['CFF '] == Path('build/outlines',style+'.cff').read_bytes()
-    changed = {n for n in f.getGlyphOrder() if old[n] != hashlib.sha256(new[n].bytecode).hexdigest()}
-    unexpected = changed - {cm[ord(c)] for c in permitted}
-    assert not unexpected, (style, "unexpected CFF changes", sorted(unexpected))
+    # Every glyph now has new coordinates. Compare every compiled outline
+    # against its pinned source, including glyphs outside the Latin edits.
+    permitted = set(map(chr,cm))
+    from outline_compare import comparable
     gs = f.getGlyphSet()
 
     def draw(c):
@@ -62,18 +66,20 @@ for style, edits in json.loads(Path('tests/fixtures/svg-edits.json').read_text()
             c = chr(int(g.get('id')[6:],16))
             if c in permitted:
                 p = RecordingPen()
-                parse_path(g[0].attrib['d'], p)
-                compare(p.value, draw(c), 0, (style,c))
+                if len(g): parse_path(g[0].attrib['d'], p)
+                compare(*comparable(p.value,draw(c)), 0, (style,c))
                 checked.add(c)
     assert checked == permitted
     for c in ascii_letters:
         full = chr(ord(c)+65248)
         offset = (gs[cm[ord(full)]].width-gs[cm[ord(c)]].width)/2
+        if c not in EDITABLE:
+            offset=metrics.fullwidth_offset(style,gs[cm[ord(c)]].width,gs[cm[ord(full)]].width)
         if c in EDITABLE:
             from design_rules import bounds
             orig = bounds(draw(c))
             wide = bounds(draw(full))
             offset = (wide[0]+wide[2]-orig[0]-orig[2])/2
             assert abs(offset-(gs[cm[ord(full)]].width-gs[cm[ord(c)]].width)/2)<85
-        compare(draw(c), draw(full), offset, (style,c,full))
+        compare(*comparable(draw(c),draw(full)), offset, (style,c,full))
     print(style, len(edits), 'edits verified, all 52 fullwidth pairs matched')

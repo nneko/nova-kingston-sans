@@ -1,4 +1,5 @@
 """Check the transition into attached marks and both sides of the Ou bowl."""
+import design_metrics as dm
 import math
 import sys
 from pathlib import Path
@@ -93,9 +94,10 @@ def modifier_checks(folder,sheet,style):
     for cp,c in [(0x1DFD2,'ƀ'),(0x1DFEF,'ȡ'),(0x1DFF1,'ȵ')]:
         name=names[cp]
         base,=[g for g in sheet if g.get('id')==f'glyph-{ord(c):04X}']
-        dx=(widths[name]-.605*float(base.get('data-advance')))/2
+        factor=dm.STYLES[style].inherited
+        dx=factor*(round(widths[name]/factor)-.605*round(float(base.get('data-advance'))/factor))/2
         expected,actual=RecordingPen(),RecordingPen()
-        parse_path(base[0].get('d'),TransformPen(expected,(.605,0,0,.605,dx,575)))
+        parse_path(base[0].get('d'),TransformPen(expected,(.605,0,0,.605,dx,575*factor)))
         parse_path(forms[name][0].get('d'),actual)
         label=style,hex(cp)
         assert len(expected.value)==len(actual.value),label
@@ -115,7 +117,10 @@ def audit(source):
             g,=[g for g in sheet if g.get('id')==f'glyph-{ord(c):04X}']
             pen=RecordingPen()
             parse_path(g[0].get('d'),pen)
-            check(pen.value,c,style)
+            factor=dm.STYLES[style].inherited
+            if style=='Monospace' and c in 'Ţţ':
+                factor=dm.STYLES['Monospace'].cap/1460 if c=='Ţ' else 1
+            check([(op,tuple((x/factor,y/factor) for x,y in pts)) for op,pts in pen.value],c,style)
 
 if __name__=='__main__':
     audit('source')

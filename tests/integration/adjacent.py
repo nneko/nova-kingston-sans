@@ -1,4 +1,5 @@
 """Check vector intersection area in all adjusted pairs and adjacent mono contexts."""
+import design_metrics as dm
 import json
 from pathlib import Path
 
@@ -17,11 +18,11 @@ def horn_cases(path):
                 for right in contexts:
                     text=left+u+t+right
                     run=shape(font,text)
-                    assert len(run)==len(text) and all(w==1600 for _,w,_ in run),(text,run)
+                    assert len(run)==len(text) and all(w==dm.MONO_ADVANCE for _,w,_ in run),(text,run)
                     start=len(left)
                     a,b=run[start:start+2]
                     gap=a[1]-a[2]+b[2]
-                    if gap<1504: failures.append(('placement',text,gap))
+                    if gap!=dm.MONO_ADVANCE: failures.append(('placement',text,gap))
                     pairs.add((u+t,gap))
     return pairs
 
@@ -35,6 +36,9 @@ for s in json.load(open('tests/fixtures/outlines.json')):
  changed=set("ĘęÇçƠơƞƟƢƣŖŗĢĶķĻļŅņ")|set(json.load(open('tests/fixtures/shoulders.json'))[s])|EDITABLE
  latin={chr(cp) for cp in cm if unicodedata.normalize('NFD',chr(cp))[0] in string.ascii_letters}
  cases={a+b for a in changed for b in latin|changed}
+ if s=='Bold':
+  enclosed=[chr(cp) for cp in [0x1f10c,*range(0x1f150,0x1f16a)]]
+  cases.update(a+b for a in enclosed for b in enclosed)
  cases.update(w[::-1] for w in list(cases))
  old=Path(sys.argv[1])/Path(path).name
  if s=='Monospace':

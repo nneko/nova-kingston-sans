@@ -1,4 +1,5 @@
 """Check all defined dot and cell patterns against the pinned Unicode names."""
+import design_metrics as dm
 from pathlib import Path
 from fontTools.pens.pointInsidePen import PointInsidePen
 from fontTools.ttLib import TTFont
@@ -26,7 +27,7 @@ def audit(style):
             advance=tt['hmtx'][cmap[cp]][0]
             assert advance>0 and gid
             assert [(g.codepoint,p.x_advance) for g,p in zip(buf.glyph_infos,buf.glyph_positions)]==[(gid,advance)]*2,(style,cp)
-            if style=='Monospace' or cp in labels:assert advance==1600
+            if style=='Monospace' or cp in labels:assert advance==(dm.MONO_ADVANCE if style=='Monospace' else 1728)
             if cp not in labels:continue
             label=labels[cp]
             wanted=set(label.split('-')[-1]) if '-' in label else set()
@@ -38,9 +39,13 @@ def audit(style):
                 positions=[(x,1600-(r+.5)*2000/rows) for r in range(rows) for x in (400,1200)]
                 order='12345678'[:2*rows]
             for digit,point in zip(order,positions):
-                pen=PointInsidePen(gs,point)
-                gs[cmap[cp]].draw(pen)
-                assert bool(pen.getResult())==(digit in wanted),(style,hex(cp),digit)
+                # Probe both sides of the centre. A ray through a cubic
+                # endpoint is ambiguous after conversion to fixed point.
+                scale=dm.STYLES[style].inherited
+                for dy in (-1,1):
+                    pen=PointInsidePen(gs,(point[0]*scale,(point[1]+dy)*scale))
+                    gs[cmap[cp]].draw(pen)
+                    assert bool(pen.getResult())==(digit in wanted),(style,hex(cp),digit,dy)
     print(style,len(labels),'cell patterns and',len(phonetics),'phonetic mappings checked')
 
 if __name__=='__main__':

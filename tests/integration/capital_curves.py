@@ -1,4 +1,5 @@
 """Geometric invariants for the curved K, the two B counters and fused Æ."""
+import design_metrics as dm
 import math
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.misc.bezierTools import cubicPointAtT
@@ -28,7 +29,7 @@ def check(font,style):
     def get(c):
         p=RecordingPen()
         gs[font.getBestCmap()[ord(c)]].draw(p)
-        return p.value
+        return [(op,tuple((x/dm.P1,y/dm.P1) for x,y in pts)) for op,pts in p.value]
     for c in 'ÆǢǼ':
         flats=[]
         for op,pts in get(c):

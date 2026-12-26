@@ -70,7 +70,7 @@ class ReleaseMetadataTests(unittest.TestCase):
         import hashlib,json
         with TemporaryDirectory() as folder:
             root=Path(folder)
-            for key,origin in [('opentype/a.otf','expanded/a.otf'),('woff/a.woff','woff/a.woff'),
+            for key,origin in [('opentype/a.otf','opentype/a.otf'),('woff/a.woff','woff/a.woff'),
                                ('core/opentype/a.otf','core/opentype/a.otf'),('core/woff/a.woff','core/woff/a.woff')]:
                 path=root/key
                 path.parent.mkdir(parents=True,exist_ok=True)

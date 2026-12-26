@@ -65,4 +65,4 @@ for sc,total in {'adlam':88,'balinese':127,'javanese':90,'mongolian':168,
             for cp in own:
                 assert cmap.get(cp)==maps[cp],(style,sc,cp)
                 if style=='Monospace':
-                    assert t['hmtx'][cmap[cp]][0] in (0,1600)
+                    assert t['hmtx'][cmap[cp]][0] in (0,1240)

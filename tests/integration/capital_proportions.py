@@ -1,4 +1,5 @@
 """Measure the E/F arms, K flanks and shared P/R bowl in all five outputs."""
+import design_metrics as dm
 import math
 import json
 from pathlib import Path
@@ -30,7 +31,18 @@ def check(st):
             p=RecordingPen()
             slant=math.tan(math.radians(10)) if st=='Italic' else 0
             gs[cm[ord(c)]].draw(TransformPen(p,Transform(1,0,-slant,1,0,0)))
-            return p.value
+            factor = dm.STYLES[st].inherited
+            return [(op,tuple((x/factor,y/factor) for x,y in pts)) for op,pts in p.value]
+        if st=='Monospace':
+            from design_rules import check_mono,mono_masters
+            checked=[c for c in mono_masters() if c.isupper()]
+            check_mono(font,checked)
+            for c in 'ABCDEFGHIJKLMNOPQRSTUVWXYZ':
+                from design_rules import bounds
+                assert abs(bounds(outline(c))[3]*dm.LEGACY_MONO-dm.STYLES['Monospace'].cap)<1,c
+            assert len(checked)>=52
+            print(st,len(checked),'capital outlines verified against the fixed grid')
+            return
         # Five compact, tangent turns: two beneath the bar, two above and the apex.
         for letter in 'AÀÁÂÃÄÅĀĂĄǍǞǠǺȀȂȦẠẢẤẦẨẪẬẮẰẲẴẶÅＡ':
             edges=[]

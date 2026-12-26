@@ -25,7 +25,7 @@ These are modified outlines with script-specific OpenType data from Noto. The so
 - [NotoSansThai[wdth,wght].ttf](https://github.com/google/fonts/tree/main/ofl/notosansthai) — 5a1c559bb539583c8a1fd99d1c5b9491e5e14478c9cd2bd0970d5c3096cc9ef8
 ## Further sources used for review
 
-The new sheets contain modified outlines. Their layout, stroke adjustments, spacing and contour conversions were made locally. The inputs are identified below by SHA-256. Source licences are under `licences/`.
+The new sheets contain modified outlines. Their layout, stroke adjustments, spacing and contour conversions were made locally. The inputs are identified below by SHA-256. Source licences are under `../resources/licences/`.
 
 The Han sheets use the two Regular parts of [Plangothic V2.9.5795](https://github.com/Fitzgerald-Porthmouth-Koenigsegg/Plangothic_Project/releases/tag/V2.9.5795). The publication maps were checked against the [Unicode 17 Unihan IRG sources](https://www.unicode.org/Public/17.0.0/ucd/Unihan.zip). The file tests/fixtures/han-sources.csv contains the associated source identifiers, radical information and stroke counts from Unihan_IRGSources.txt. The Unicode data licence is at the repository root. This tests character identity, not regional glyph conventions. The copyright and OFL declaration come from the name tables of both files. The included licence uses the standard OFL 1.1 text.
 

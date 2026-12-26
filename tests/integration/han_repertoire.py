@@ -1,4 +1,5 @@
 """Cross-check source identities and nominal advances against Unicode 17."""
+import design_metrics as dm
 from pathlib import Path
 import csv
 from fontTools.ttLib import TTFont
@@ -23,7 +24,7 @@ def check():
                     assert set(names.values())==drawn
                     for cp,name in names.items():
                         assert cp in official and name==cmap[cp] and name==f'han{n:02}{cp}'
-                        assert t['hmtx'][name][0]==(1600 if style=='Monospace' else 2000)
+                        assert t['hmtx'][name][0]==(dm.MONO_ADVANCE if style=='Monospace' else 2160)
         assert seen==set(official)
         print(style,len(seen),'Han IRG assignments and advances verified')
 if __name__=='__main__':

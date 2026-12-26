@@ -15,7 +15,7 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
         assert gid, (style,hex(cp))
         width = font.get_glyph_h_advance(gid)
         if style == 'Monospace':
-            assert width == 1600
+            assert width == 1240
         pen = RecordingPen()
         font.draw_glyph_with_pen(gid,pen)
         bounds = BoundsPen(None)

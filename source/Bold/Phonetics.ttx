@@ -48,18 +48,18 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1600" lsb="0"/>
-    <mtx name="phonetics592" width="1088" lsb="89"/>
-    <mtx name="phonetics596" width="1050" lsb="88"/>
-    <mtx name="phonetics600" width="1166" lsb="89"/>
-    <mtx name="phonetics613" width="1093" lsb="88"/>
-    <mtx name="phonetics623" width="1578" lsb="89"/>
-    <mtx name="phonetics633" width="865" lsb="92"/>
-    <mtx name="phonetics647" width="973" lsb="88"/>
-    <mtx name="phonetics652" width="1186" lsb="87"/>
-    <mtx name="phonetics653" width="1817" lsb="88"/>
-    <mtx name="phonetics654" width="1188" lsb="88"/>
-    <mtx name="phonetics670" width="1055" lsb="88"/>
+    <mtx name=".notdef" width="1728" lsb="0"/>
+    <mtx name="phonetics592" width="1175" lsb="96"/>
+    <mtx name="phonetics596" width="1134" lsb="95"/>
+    <mtx name="phonetics600" width="1259" lsb="96"/>
+    <mtx name="phonetics613" width="1180" lsb="95"/>
+    <mtx name="phonetics623" width="1704" lsb="96"/>
+    <mtx name="phonetics633" width="934" lsb="99"/>
+    <mtx name="phonetics647" width="1051" lsb="95"/>
+    <mtx name="phonetics652" width="1281" lsb="94"/>
+    <mtx name="phonetics653" width="1962" lsb="95"/>
+    <mtx name="phonetics654" width="1283" lsb="95"/>
+    <mtx name="phonetics670" width="1139" lsb="95"/>
   </hmtx>
 
 </ttFont>

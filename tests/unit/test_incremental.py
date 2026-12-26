@@ -1,5 +1,7 @@
 """Exercise cache decisions with text fixtures only."""
 import os
+import json
+import subprocess
 from pathlib import Path
 import sys
 import tempfile
@@ -25,6 +27,38 @@ class IncrementalTest(unittest.TestCase):
 
     def update(self):
         return ensure(self.dst, signature([self.src]), self.action)
+
+    def test_notice_workers_spawn(self):
+        # Use the actual script entry point and force the macOS process model.
+        aux = Path(__file__).resolve().parents[2] / 'aux'
+        Path('source').mkdir()
+        groups = [''] + ['Group%d' % i for i in range(15)]
+        Path('source/family.json').write_text(json.dumps(dict.fromkeys(groups, [])))
+        Path('resources/licences').mkdir(parents=True)
+        files = {'LICENSE': 'LICENSE', 'UNICODE-LICENSE.txt': 'UNICODE-LICENSE.txt',
+                 'source/SOURCES.md': 'SOURCES.md', 'resources/README.txt': 'README.txt',
+                 'resources/licences/sample.txt': 'licences/sample.txt'}
+        for name in files:
+            Path(name).write_text(name)
+        expanded = Path('build/expanded')
+        expanded.mkdir()
+        for group in groups:
+            for style in ('Regular', 'SemiBold', 'Bold', 'Italic', 'Monospace'):
+                name = f'NovaKingstonSans{group}-{style}.otf'
+                (expanded / name).write_text(name)
+        # sitecustomize sets the start method before the script creates its pool.
+        Path('sitecustomize.py').write_text(
+            'import multiprocessing as mp\nmp.set_start_method("spawn", force=True)\n')
+        env = dict(os.environ, JOBS='2', NKS_CHILD='0')
+        env['PYTHONPATH'] = os.pathsep.join(filter(None, [str(Path.cwd()), env.get('PYTHONPATH')]))
+        subprocess.run([sys.executable, '-B', str(aux / 'notices.py')],
+                       env=env, check=True, timeout=60)
+        dest = Path('build/opentype')
+        self.assertEqual(len(list(dest.glob('*.otf'))), 80)
+        for item in expanded.iterdir():
+            self.assertEqual((dest / item.name).read_text(), item.name)
+        for name, target in files.items():
+            self.assertEqual((dest / target).read_text(), name)
 
     def test_content_not_timestamp(self):
         self.assertTrue(self.update())

@@ -121,12 +121,13 @@ def report(classified=None):
     if verified+pending!=sum(counts.values()):
         raise ValueError('Review queue totals disagree')
     from geometry_inventory import accepted
-    accepted_count=accepted(root,names)
+    evidence_report={}
+    accepted_count=accepted(root,names,evidence_report)
     if accepted_count!=pending:
         raise ValueError('Incomplete review inventory')
     result={'unicode'  :{'version':'18.0','target':len(target),'mapped':len(target&union),
                        'missing':len(target-union),'outside_inventory':len(union-target)},
-            'glyphs':glyphs,'geometry':{'added_sources':geometry,'indicators':dict(counts)},
+            'glyphs':glyphs,'geometry':{'observation_evidence':evidence_report,'added_sources':geometry,'indicators':dict(counts)},
             'defects':{'confirmed':None,'review_complete':True,'accepted_by_policy':accepted_count,'verified_terminals':tips,
                        'verified_monotone_s':verified-tips-single,'verified_single_inflections':single,'unclassified':pending-accepted_count,
                        'accepted_by_signal':dict(pending_types),'accepted_by_geometry':dict(properties)}}

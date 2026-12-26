@@ -64,8 +64,8 @@ def refresh(page, regular):
     a = plate('The same bowl with an ascender, a descender and an accented neighbour')
     for x,c in zip((45,302,560),'bpá'):
         a += glyph(font,c,x,242,.144)
-    for y,x,w,t in [(1397,34,207,'Ascender'), (1020,28,770,'Body · 1,020'), (0,28,770,'Baseline · 0'), (-390,283,494,'Descender')]:
-        v=242-.144*y
+    for y,x,w,t in [(1397,34,207,'Ascender'), (1020,28,770,'Body · 1,102'), (0,28,770,'Baseline · 0'), (-390,283,494,'Descender')]:
+        v=242-.144*y*1.08
         a += line(x,v,w,v)+label(w+14,round(v+5),t)
     a += '</svg>'
     b = plate('The counter of a and the flat bar and curved bowl of 5')
@@ -145,7 +145,7 @@ def refresh(page, regular):
     return page[:start]+details+page[end:]
 
 
-def specimen_row(font, header):
+def specimen_row(font, header, folder):
     """Draw the same outlined script samples in both banners."""
     from pathlib import Path
     from xml.etree import ElementTree as ET
@@ -161,12 +161,22 @@ def specimen_row(font, header):
     centers=(76,202,318,419,520,621,722,823,924)
     groups=[(centers[i%9],*item) for i,item in enumerate(samples)]
     description = 'Nova Kingston Sans. '+'. '.join(f'{letters}, {script} {meaning}' for _,letters,script,meaning in groups)
-    folder=Path(__file__).resolve().parents[1]/'source'/'Regular'
     def source_sample(script,letter,center):
-        stem=folder/script.capitalize()
-        code=hex(ord(letter))
-        name=next(m.attrib['name'] for m in ET.parse(stem.with_suffix('.ttx')).iter('map') if m.get('code')==code)
-        d=next(g[0].attrib['d'] for g in ET.parse(stem.with_suffix('.svg')).getroot() if g.get('id')==name)
+        from fontTools.pens.svgPathPen import SVGPathPen
+        # A script may be in a companion rather than the base family.
+        selected = font
+        gid = font.get_nominal_glyph(ord(letter))
+        if not gid:
+            for file in sorted(folder.glob('NovaKingstonSans*-Regular.otf')):
+                selected = face(file)
+                gid = selected.get_nominal_glyph(ord(letter))
+                if gid:
+                    break
+        if not gid:
+            raise ValueError((script,letter))
+        outline = SVGPathPen(None)
+        selected.draw_glyph_with_pen(gid,outline)
+        d = outline.getCommands()
         pen=BoundsPen(None)
         parse_path(d,pen)
         l,b,r,t=pen.bounds
@@ -181,7 +191,7 @@ def specimen_row(font, header):
     for index,(center,letters,script,meaning) in enumerate(groups):
         header+=f'<g transform="translate(0 {122*(index//9)})" aria-label="{script} {meaning}">' 
         for text, baseline, scale, gap, colour in (
-                (letters,205,.027,1 if script=='Numerals' else 5,'#123841'), (script,231,.0081,0,'#00665f'),
+                (letters,205,.027,1 if script=='Numerals' else 5,'#123841'), (script,234,.0081,0,'#00665f'),
                 (meaning,251,.0075,0,'#365957')):
             if baseline==205 and script not in ('Latin','Numerals','Greek','Cyrillic','Japanese','Han','Korean'):
                 header+=source_sample(script,letters,center)

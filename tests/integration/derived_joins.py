@@ -1,4 +1,5 @@
 """Audit mapped Unicode derivatives and modifier letters directly in the SVG sources."""
+import design_metrics as dm
 from pathlib import Path
 from xml.etree import ElementTree as ET
 import math,sys,json
@@ -27,6 +28,7 @@ def join_counts(commands):
     return [subtle,ledges]
 
 def audit(root,style,overlay=None):
+    factor=dm.STYLES[style].inherited
     source=root/'source'/style
     def resolve(p):
         q=overlay/'source'/style/p.name if overlay else p
@@ -69,9 +71,11 @@ def audit(root,style,overlay=None):
             pos,key=data[cp]
             assert pos in ('<sub>','<super>')
             adv,base=catalog[int(key,16)]
-            assert width==(1600 if style=='Monospace' else round(.605*adv)),(style,cp,width)
+            assert width==(dm.MONO_ADVANCE if style=='Monospace' else round(dm.P1*round(.605*round(adv/dm.P1)))),(style,cp,width)
             b=RecordingPen()
-            parse_path(base,TransformPen(b,(.605,0,0,.605,(width-.605*adv)/2,575 if pos=='<super>' else 0)))
+            parse_path(base,TransformPen(b,(.605,0,0,.605,(width-.605*adv)/2 if style=='Monospace' else
+                dm.P1*(round(width/dm.P1)-.605*round(adv/dm.P1))/2,
+                (575 if style=='Monospace' and f'{cp:04X}' in json.loads(Path('tests/optical-masters.json').read_text())[style] else 575*(dm.STYLES[style].inherited)) if pos=='<super>' else 0)))
             l,r=contour(a.value),contour(b.value)
             if len(l)!=len(r) or any(op!=oq or len(p)!=len(q) or any(math.dist(x,y)>.01 for x,y in zip(p,q)) for (op,p),(oq,q) in zip(l,r)):
                 raise ValueError((style,'modifier mismatch',hex(cp),key))
@@ -84,12 +88,12 @@ def audit(root,style,overlay=None):
         if cp in (0x2279,0x2280,0x2281,0x22E0,0x2ADC,0xF98D,0xFA93,
                   0xFAB6,0x2F8D9,0x2F916,0x2F927,0x2F969,0x2F9B1,0x2F9D6,0x2F9F1):
             assert len(shape)==len(clean),(style,hex(cp),'intersecting contours')
-            assert not holes or min(holes)>1300,(style,hex(cp),'residual gap',min(holes))
+            assert not holes or min(holes)>1300*factor**2,(style,hex(cp),'residual gap',min(holes))
         if cp==0x1D4D4:
-            assert len(holes)==1 and min(holes)>720,(style,hex(cp),'script E counter')
+            assert len(holes)==1 and min(holes)>720*factor**2,(style,hex(cp),'script E counter')
         if cp in mods or 0xA700<=cp<=0xA707:
             assert len(shape)==len(clean) and abs(abs(clean.area)-(abs(shape.area) if holes else sum(abs(c.area) for c in shape.contours)))<1,(style,hex(cp),'overlap or crossing')
-            assert min(holes,default=1000)>=900,(style,hex(cp),'small enclosed gap')
+            assert min(holes,default=2000)>=900*factor**2,(style,hex(cp),'small enclosed gap')
         if 0xA700<=cp<=0xA707:
             assert len(clean)==1+cp%2 and not holes,(style,hex(cp),'tone mark')
             start=a.value[0][1][0]

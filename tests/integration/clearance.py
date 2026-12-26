@@ -23,9 +23,9 @@ def distances(path, style, cases):
                 for a in string.ascii_letters:
                     text=' '.join(l+a+b+r for b in string.ascii_letters)
                     run=shape(font,text)
-                    assert len(text)==len(run) and all(w==1600 for _,w,_ in run)
+                    assert len(text)==len(run) and all(w==font.get_glyph_h_advance(gid) for gid,w,_ in run)
                     for j,b in enumerate(string.ascii_letters):
-                        result.add((a+b,1600-run[5*j+1][2]+run[5*j+2][2]))
+                        result.add((a+b,run[5*j+1][1]-run[5*j+1][2]+run[5*j+2][2]))
     return result
 
 

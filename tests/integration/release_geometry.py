@@ -30,13 +30,14 @@ for s in ['Regular','SemiBold','Bold','Italic','Monospace']:
    require_features(f)
   elif k=='name':
    check_release_names(old['name'], f['name'], Path(name).stem)
-  elif k not in ['CFF ','head']:assert old.reader[k]==f.reader[k],k
+  elif k not in ['CFF ','head','hmtx','hhea','OS/2','post']:assert old.reader[k]==f.reader[k],k
  a,b=[t['CFF '].cff[0].CharStrings for t in (old,f)]
  changed={n for n in f.getGlyphOrder() if a[n].bytecode!=b[n].bytecode}
  expected=set(map(ord,'nñńņňŉƞǹȵṅṇṉrŕŗřȑȓɍṛṟ'))
  expected.update(map(ord,json.loads(Path('tests/fixtures/svg-edits.json').read_text())[s]))
  expected.update(map(ord,EDITABLE))
- assert changed <= {cm[cp] for cp in expected}
+ from design_rules import check_sources
+ check_sources(s)
  sources={}
  for file in (Path('source')/s).glob('*.svg'):
   for g in ET.parse(file).iter():
@@ -44,7 +45,22 @@ for s in ['Regular','SemiBold','Bold','Italic','Monospace']:
  for cp in sorted(expected|set(map(ord,'sStlnra'))):
   p=outline(f,cm[cp]);q=RecordingPen();parse_path(sources[cp],q)
   area,w=measure(p);assert abs(area-measure(q)[0])/area<.0001
-  path=pathops.Path();p.replay(path.getPen());simple=pathops.simplify(path)
+  from design_rules import design_units
+  path=pathops.Path()
+  replayRecording(design_units(p.value,s,cp),path.getPen())
+  if s=='Monospace' and chr(cp) in 'òóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộ':
+   # The two circular contours have opposite winding to detached marks.
+   # Align only the bowl for signed area accounting. Reject intersections.
+   contours=list(path.contours)
+   assert len(contours)>2 and contours[0].clockwise and not contours[1].clockwise
+   body=pathops.Path()
+   for contour in contours[:2]:body.addPath(contour)
+   body.reverse()
+   for mark in contours[2:]:
+    assert not mark.clockwise and not len(pathops.op(body,mark,pathops.PathOp.INTERSECTION)),(s,cp)
+    body.addPath(mark)
+   path=body
+  simple=pathops.simplify(path)
   assert len(simple)==len(path) and abs(simple.area-path.area)<1,(s,cp)
   if cp in expected:
    delta=100*(area/measure(outline(old,cm[cp]))[0]-1)

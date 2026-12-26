@@ -43,20 +43,20 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1000" lsb="0"/>
-    <mtx name="seal249856" width="1800" lsb="179"/>
-    <mtx name="seal249857" width="1800" lsb="230"/>
-    <mtx name="seal249858" width="1800" lsb="210"/>
-    <mtx name="seal249859" width="1800" lsb="300"/>
-    <mtx name="seal249860" width="1800" lsb="320"/>
-    <mtx name="seal249862" width="1800" lsb="209"/>
-    <mtx name="seal249863" width="1800" lsb="199"/>
-    <mtx name="seal249864" width="1800" lsb="270"/>
-    <mtx name="seal249871" width="1800" lsb="264"/>
-    <mtx name="seal249872" width="1800" lsb="179"/>
-    <mtx name="seal249873" width="1800" lsb="230"/>
-    <mtx name="seal249874" width="1800" lsb="250"/>
-    <mtx name="seal249875" width="1800" lsb="321"/>
+    <mtx name=".notdef" width="1080" lsb="0"/>
+    <mtx name="seal249856" width="1944" lsb="193"/>
+    <mtx name="seal249857" width="1944" lsb="248"/>
+    <mtx name="seal249858" width="1944" lsb="227"/>
+    <mtx name="seal249859" width="1944" lsb="324"/>
+    <mtx name="seal249860" width="1944" lsb="346"/>
+    <mtx name="seal249862" width="1944" lsb="226"/>
+    <mtx name="seal249863" width="1944" lsb="215"/>
+    <mtx name="seal249864" width="1944" lsb="292"/>
+    <mtx name="seal249871" width="1944" lsb="285"/>
+    <mtx name="seal249872" width="1944" lsb="193"/>
+    <mtx name="seal249873" width="1944" lsb="248"/>
+    <mtx name="seal249874" width="1944" lsb="270"/>
+    <mtx name="seal249875" width="1944" lsb="347"/>
   </hmtx>
 
 </ttFont>

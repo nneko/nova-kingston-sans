@@ -2,10 +2,12 @@ Nova Kingston Sans gallery artwork licence
 
 Scope
 
-These terms cover the five sample designs in docs/samples/ and the illustrations and portraits embedded in them, including copies extracted from the SVGs. They apply only to rights the rights holders can license.
+These terms cover the seven sample designs in docs/samples/ and the illustrations and portraits embedded in them, including copies extracted from the SVGs. They apply only to rights the rights holders can license.
 
     player.svg          n-os music player
     radio.svg           Island Radio website
+    editor.svg          Swift code editor
+    terminal.svg        Island Radio terminal
     poster.svg          Kingston After Dark
     growing-light.svg   Growing in Colour, daylight
     growing-dark.svg    Growing in Colour, blacklight

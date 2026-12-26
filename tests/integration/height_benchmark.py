@@ -1,4 +1,5 @@
 """Compare unhinted extrema with the Latin design grid and frozen reference data."""
+import design_metrics as metrics
 import argparse
 import csv
 import hashlib
@@ -46,9 +47,8 @@ def references():
 
 def check_grid(row):
     name, units, char, low, high = row
-    target = 1460 if char.isupper() else 1020
-    if units != "2000" or not (abs(float(low)) < .01 and abs(float(high)-target) < .01):
-        raise ValueError(f"{name} {char} spans {low} to {high}, expected 0 to {target}")
+    style = Path(name).stem.rsplit('-',1)[-1]
+    metrics.check_height(style, char, units, float(low), float(high))
 
 
 def main():

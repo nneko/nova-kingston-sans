@@ -1,4 +1,5 @@
-"""Shape through all GPOS lookups, including contextual mono placement."""
+"""Shape through all GPOS lookups, including fixed mono placement."""
+import design_metrics as dm
 from design_rules import STYLES, shape, require_features
 from fontTools.ttLib import TTFont
 import string
@@ -20,13 +21,13 @@ for style in STYLES:
         assert [g for g,w,x in on] == [f.getGlyphID(cm[ord(c)]) for c in text], (style,text)
         assert all(w>0 for g,w,x in on)
         if mono:
-            assert all(w==1600 and abs(x)<=255 for g,w,x in on+off),(style,text,on)
+            assert all(w==dm.MONO_ADVANCE and x==0 for g,w,x in on+off),(style,text,on)
         else:
             assert all(abs(a-b)<b/2 for (_,a,_),(_,b,_) in zip(on,off)),(style,text)
     for text in ('brown','NIN','OT','morning') if mono else ('Ty','to','tt','ld','lt'):
         a,b=shape(font,text),shape(font,text,False)
         if mono:
-            assert a!=b,(style,text)
+            assert a==b,(style,text)
         else:
             assert sum(v for _,v,_ in a)<sum(v for _,v,_ in b),(style,text)
     print(style,'layout and fixed cell checks passed')

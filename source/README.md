@@ -1,6 +1,12 @@
-# Nova Kingston Sans 2.0.1 sources
+# Nova Kingston Sans 2.1.0 sources
 
 The base uses the existing style sources plus the scripts under the empty suffix in source/family.json. Each other suffix selects one companion output group. The master stores a single copy of each script per style. Latin samples in the companions come from the same core, never from a separate drawing.
+
+## Source geometry and distribution checks
+
+Edit each glyph in its style SVG. The advance is recorded in the corresponding TTX. The four proportional masters already include the 8% enlargement. Monospace uses 1,240 units per spacing glyph and zero for combining marks. Its I, i and l live in `source/Monospace/Latin.svg`. The release step copies each expanded OTF byte for byte.
+
+Run `python3 -B tests/unit/test_optical_sources.py` to check the approved geometry before compiling. The optical benchmarks remain in `tests/optical`. External notices are under `resources/licences` and ship in the licences directory of each distribution.
 
 ## Reading the specimens
 
@@ -33,7 +39,7 @@ The UTF-8 input is decoded before mapping. The inventory uses Unicode 18.0 and e
 
 The five masters have identical mapped repertoires per group. The proof checks verify coverage of sample strings and fixed advances in sampled Monospace runs. These checks do not certify script fidelity. Review every geometry indicator against the language skeleton, including joins at the writing line and stacked marks. Test cursive transitions and clusters at text sizes. Monospace Arabic applies variable horizontal fitting, which can change stem weights. The italic transformation is mechanical. Further optical work and native-language review are required. A two-unit grid was used to resolve the SemiBold ethiopic443 contour.
 
-Keep the licences in source/licences and the root licence with derived fonts. Unicode data terms are in UNICODE-LICENSE.txt.
+Keep the licences in resources/licences and the root licence with derived fonts. Unicode data terms are in UNICODE-LICENSE.txt.
 
 ## Geometry review
 

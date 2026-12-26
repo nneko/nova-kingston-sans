@@ -10,6 +10,7 @@ from fontTools.pens.recordingPen import RecordingPen
 STYLES = ('Regular','SemiBold','Bold','Italic','Monospace')
 
 
+from design_rules import design_units
 def cross(a,b):
     return a.real*b.imag-a.imag*b.real
 
@@ -153,7 +154,7 @@ def audit(root,report):
                     probe(pen.value)
                     probes[group]=cp
                 counts[group]+=1
-                for edge,kind in scan(pen.value):
+                for edge,kind in scan(design_units(pen.value,style,cp)):
                     line=f'{style},U+{cp:04X},{edge},{kind}\n'
                     out.write(line)
                     hashes[groups[cp]].update(line.encode())

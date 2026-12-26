@@ -1,4 +1,5 @@
 """Detect closed hook apertures, full-height strokes and warped K flanks."""
+import design_metrics as dm
 from pathlib import Path
 import math
 from fontTools.pens.recordingPen import RecordingPen
@@ -101,7 +102,7 @@ def ogonek_envelope(font,letter,style):
     def ink(c):
         result=pathops.Path()
         font.draw_glyph_with_pen(font.get_nominal_glyph(ord(c)),result.getPen())
-        return result
+        return result.transform(1/dm.P1,0,0,1/dm.P1,0,0)
     base=ink('E' if letter=='Ę' else 'e')
     composed=ink(letter)
     assert composed.bounds[1]<-300
@@ -124,21 +125,39 @@ def ogonek_envelope(font,letter,style):
     error=pathops.op(a,b,pathops.PathOp.XOR)
     assert sum(abs(contour.area) for contour in error.contours)<1,(style,letter,error.area)
 
+def design_commands(p,c,style):
+    from design_rules import mono_masters,check_master
+    if style=='Monospace' and c in mono_masters():
+        check_master(c,p.value)
+        return None
+    f=dm.STYLES[style].inherited
+    return [(op,tuple((x/f,y/f) for x,y in pts)) for op,pts in p.value]
+
 if __name__=='__main__':
     for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
         f=hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
         for c in 'KĶǨƘＫƑƤƬŁł':
             p=RecordingPen()
             f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)
-            check(p.value,c,style)
+            commands=design_commands(p,c,style)
+            if commands is not None:check(commands,c,style)
         for c in 'ƞƟƠơƢƣŖŗĢĶķĻļŅņÇçĘę':
             p=RecordingPen()
             f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)
-            extension_joins(p.value,c,style)
+            commands=design_commands(p,c,style)
+            if commands is not None:extension_joins(commands,c,style)
         from latin_attachments import check as check_attachment
         for c in 'ƀŢţȡȢȣȵȿɀɇɏ':
             p=RecordingPen()
             f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),p)
-            check_attachment(p.value,c,style)
-        for c in 'Ęę':ogonek_envelope(f,c,style)
+            commands=design_commands(p,c,style)
+            if commands is not None:check_attachment(commands,c,style)
+        for c in 'Ęę':
+            if style=='Monospace':
+                from design_rules import check_master
+                pen=RecordingPen()
+                f.draw_glyph_with_pen(f.get_nominal_glyph(ord(c)),pen)
+                check_master(c,pen.value)
+            else:
+                ogonek_envelope(f,c,style)
         print(style,'checked')

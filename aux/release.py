@@ -26,8 +26,8 @@ def members(folder, extension):
     if len(fonts) != 80 or actual != fonts:
         raise ValueError(f"{folder}: unexpected font inventory {sorted(actual ^ fonts)}")
     licences = {
-        p.relative_to("source").as_posix()
-        for p in Path("source/licences").rglob("*")
+        p.relative_to("resources").as_posix()
+        for p in Path("resources/licences").rglob("*")
         if p.is_file() and not any(part.startswith(".") for part in p.parts)
     }
     if not licences:

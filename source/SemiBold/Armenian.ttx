@@ -308,106 +308,106 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1200" lsb="188"/>
-    <mtx name="armenian1" width="1686" lsb="176"/>
-    <mtx name="armenian10" width="1538" lsb="122"/>
-    <mtx name="armenian11" width="1436" lsb="186"/>
-    <mtx name="armenian12" width="866" lsb="186"/>
-    <mtx name="armenian13" width="1752" lsb="186"/>
-    <mtx name="armenian14" width="1454" lsb="106"/>
-    <mtx name="armenian15" width="1458" lsb="154"/>
-    <mtx name="armenian16" width="1222" lsb="88"/>
-    <mtx name="armenian17" width="1322" lsb="98"/>
-    <mtx name="armenian18" width="1548" lsb="106"/>
-    <mtx name="armenian19" width="1418" lsb="108"/>
-    <mtx name="armenian2" width="1418" lsb="176"/>
-    <mtx name="armenian20" width="1620" lsb="176"/>
-    <mtx name="armenian21" width="1264" lsb="86"/>
-    <mtx name="armenian22" width="1310" lsb="106"/>
-    <mtx name="armenian23" width="1342" lsb="132"/>
-    <mtx name="armenian24" width="1462" lsb="174"/>
-    <mtx name="armenian25" width="2674" lsb="174"/>
-    <mtx name="armenian26" width="1284" lsb="98"/>
-    <mtx name="armenian27" width="1666" lsb="152"/>
-    <mtx name="armenian28" width="1318" lsb="104"/>
-    <mtx name="armenian29" width="1626" lsb="176"/>
-    <mtx name="armenian3" width="1534" lsb="122"/>
-    <mtx name="armenian30" width="1462" lsb="176"/>
-    <mtx name="armenian31" width="1610" lsb="122"/>
-    <mtx name="armenian32" width="1170" lsb="98"/>
-    <mtx name="armenian33" width="1348" lsb="176"/>
-    <mtx name="armenian34" width="1318" lsb="112"/>
-    <mtx name="armenian35" width="1238" lsb="186"/>
-    <mtx name="armenian36" width="1662" lsb="96"/>
-    <mtx name="armenian37" width="1278" lsb="22"/>
-    <mtx name="armenian38" width="1574" lsb="118"/>
-    <mtx name="armenian39" width="1494" lsb="100"/>
-    <mtx name="armenian4" width="1548" lsb="106"/>
-    <mtx name="armenian40" width="450" lsb="34"/>
-    <mtx name="armenian41" width="450" lsb="68"/>
-    <mtx name="armenian42" width="506" lsb="86"/>
-    <mtx name="armenian43" width="596" lsb="66"/>
-    <mtx name="armenian44" width="506" lsb="106"/>
-    <mtx name="armenian45" width="882" lsb="110"/>
-    <mtx name="armenian46" width="814" lsb="84"/>
-    <mtx name="armenian47" width="1906" lsb="172"/>
-    <mtx name="armenian48" width="1906" lsb="162"/>
-    <mtx name="armenian49" width="1248" lsb="172"/>
-    <mtx name="armenian5" width="1418" lsb="176"/>
-    <mtx name="armenian50" width="1366" lsb="116"/>
-    <mtx name="armenian51" width="1380" lsb="172"/>
-    <mtx name="armenian52" width="1248" lsb="162"/>
-    <mtx name="armenian53" width="1254" lsb="116"/>
-    <mtx name="armenian54" width="998" lsb="172"/>
-    <mtx name="armenian55" width="1248" lsb="172"/>
-    <mtx name="armenian56" width="1438" lsb="172"/>
-    <mtx name="armenian57" width="1296" lsb="116"/>
-    <mtx name="armenian58" width="1248" lsb="172"/>
-    <mtx name="armenian59" width="598" lsb="172"/>
-    <mtx name="armenian6" width="1368" lsb="128"/>
-    <mtx name="armenian60" width="1910" lsb="172"/>
-    <mtx name="armenian61" width="1232" lsb="116"/>
-    <mtx name="armenian62" width="1248" lsb="162"/>
-    <mtx name="armenian63" width="1174" lsb="122"/>
-    <mtx name="armenian64" width="1282" lsb="96"/>
-    <mtx name="armenian65" width="1266" lsb="172"/>
-    <mtx name="armenian66" width="1206" lsb="44"/>
-    <mtx name="armenian67" width="1264" lsb="162"/>
-    <mtx name="armenian68" width="590" lsb="80"/>
-    <mtx name="armenian69" width="1246" lsb="118"/>
-    <mtx name="armenian7" width="1262" lsb="186"/>
-    <mtx name="armenian70" width="862" lsb="20"/>
-    <mtx name="armenian71" width="1248" lsb="172"/>
-    <mtx name="armenian72" width="1944" lsb="172"/>
-    <mtx name="armenian73" width="734" lsb="-42"/>
-    <mtx name="armenian74" width="1906" lsb="162"/>
-    <mtx name="armenian75" width="1052" lsb="92"/>
-    <mtx name="armenian76" width="1306" lsb="172"/>
-    <mtx name="armenian77" width="1248" lsb="162"/>
-    <mtx name="armenian78" width="1260" lsb="162"/>
-    <mtx name="armenian79" width="1912" lsb="162"/>
-    <mtx name="armenian8" width="1418" lsb="176"/>
-    <mtx name="armenian80" width="1248" lsb="172"/>
-    <mtx name="armenian81" width="1242" lsb="116"/>
-    <mtx name="armenian82" width="736" lsb="172"/>
-    <mtx name="armenian83" width="1912" lsb="162"/>
-    <mtx name="armenian84" width="1242" lsb="32"/>
-    <mtx name="armenian85" width="1206" lsb="116"/>
-    <mtx name="armenian86" width="1414" lsb="88"/>
-    <mtx name="armenian87" width="1344" lsb="162"/>
-    <mtx name="armenian88" width="646" lsb="10"/>
-    <mtx name="armenian89" width="540" lsb="128"/>
-    <mtx name="armenian9" width="1762" lsb="176"/>
-    <mtx name="armenian90" width="870" lsb="90"/>
-    <mtx name="armenian91" width="1634" lsb="74"/>
-    <mtx name="armenian92" width="1636" lsb="74"/>
-    <mtx name="armenian93" width="1494" lsb="106"/>
-    <mtx name="armenian94" width="1188" lsb="96"/>
-    <mtx name="armenian95" width="2478" lsb="162"/>
-    <mtx name="armenian96" width="2504" lsb="162"/>
-    <mtx name="armenian97" width="2502" lsb="162"/>
-    <mtx name="armenian98" width="2464" lsb="162"/>
-    <mtx name="armenian99" width="3160" lsb="162"/>
+    <mtx name=".notdef" width="1296" lsb="203"/>
+    <mtx name="armenian1" width="1821" lsb="190"/>
+    <mtx name="armenian10" width="1661" lsb="132"/>
+    <mtx name="armenian11" width="1551" lsb="201"/>
+    <mtx name="armenian12" width="935" lsb="201"/>
+    <mtx name="armenian13" width="1892" lsb="201"/>
+    <mtx name="armenian14" width="1570" lsb="114"/>
+    <mtx name="armenian15" width="1575" lsb="166"/>
+    <mtx name="armenian16" width="1320" lsb="95"/>
+    <mtx name="armenian17" width="1428" lsb="106"/>
+    <mtx name="armenian18" width="1672" lsb="114"/>
+    <mtx name="armenian19" width="1531" lsb="117"/>
+    <mtx name="armenian2" width="1531" lsb="190"/>
+    <mtx name="armenian20" width="1750" lsb="190"/>
+    <mtx name="armenian21" width="1365" lsb="93"/>
+    <mtx name="armenian22" width="1415" lsb="114"/>
+    <mtx name="armenian23" width="1449" lsb="143"/>
+    <mtx name="armenian24" width="1579" lsb="188"/>
+    <mtx name="armenian25" width="2888" lsb="188"/>
+    <mtx name="armenian26" width="1387" lsb="106"/>
+    <mtx name="armenian27" width="1799" lsb="164"/>
+    <mtx name="armenian28" width="1423" lsb="112"/>
+    <mtx name="armenian29" width="1756" lsb="190"/>
+    <mtx name="armenian3" width="1657" lsb="132"/>
+    <mtx name="armenian30" width="1579" lsb="190"/>
+    <mtx name="armenian31" width="1739" lsb="132"/>
+    <mtx name="armenian32" width="1264" lsb="106"/>
+    <mtx name="armenian33" width="1456" lsb="190"/>
+    <mtx name="armenian34" width="1423" lsb="121"/>
+    <mtx name="armenian35" width="1337" lsb="201"/>
+    <mtx name="armenian36" width="1795" lsb="104"/>
+    <mtx name="armenian37" width="1380" lsb="24"/>
+    <mtx name="armenian38" width="1700" lsb="127"/>
+    <mtx name="armenian39" width="1614" lsb="108"/>
+    <mtx name="armenian4" width="1672" lsb="114"/>
+    <mtx name="armenian40" width="486" lsb="37"/>
+    <mtx name="armenian41" width="486" lsb="73"/>
+    <mtx name="armenian42" width="546" lsb="93"/>
+    <mtx name="armenian43" width="644" lsb="71"/>
+    <mtx name="armenian44" width="546" lsb="114"/>
+    <mtx name="armenian45" width="953" lsb="119"/>
+    <mtx name="armenian46" width="879" lsb="91"/>
+    <mtx name="armenian47" width="2058" lsb="186"/>
+    <mtx name="armenian48" width="2058" lsb="175"/>
+    <mtx name="armenian49" width="1348" lsb="186"/>
+    <mtx name="armenian5" width="1531" lsb="190"/>
+    <mtx name="armenian50" width="1475" lsb="125"/>
+    <mtx name="armenian51" width="1490" lsb="186"/>
+    <mtx name="armenian52" width="1348" lsb="175"/>
+    <mtx name="armenian53" width="1354" lsb="125"/>
+    <mtx name="armenian54" width="1078" lsb="186"/>
+    <mtx name="armenian55" width="1348" lsb="186"/>
+    <mtx name="armenian56" width="1553" lsb="186"/>
+    <mtx name="armenian57" width="1400" lsb="125"/>
+    <mtx name="armenian58" width="1348" lsb="186"/>
+    <mtx name="armenian59" width="646" lsb="186"/>
+    <mtx name="armenian6" width="1477" lsb="138"/>
+    <mtx name="armenian60" width="2063" lsb="186"/>
+    <mtx name="armenian61" width="1331" lsb="125"/>
+    <mtx name="armenian62" width="1348" lsb="175"/>
+    <mtx name="armenian63" width="1268" lsb="132"/>
+    <mtx name="armenian64" width="1385" lsb="104"/>
+    <mtx name="armenian65" width="1367" lsb="186"/>
+    <mtx name="armenian66" width="1302" lsb="48"/>
+    <mtx name="armenian67" width="1365" lsb="175"/>
+    <mtx name="armenian68" width="637" lsb="86"/>
+    <mtx name="armenian69" width="1346" lsb="127"/>
+    <mtx name="armenian7" width="1363" lsb="201"/>
+    <mtx name="armenian70" width="931" lsb="22"/>
+    <mtx name="armenian71" width="1348" lsb="186"/>
+    <mtx name="armenian72" width="2100" lsb="186"/>
+    <mtx name="armenian73" width="793" lsb="-45"/>
+    <mtx name="armenian74" width="2058" lsb="175"/>
+    <mtx name="armenian75" width="1136" lsb="99"/>
+    <mtx name="armenian76" width="1410" lsb="186"/>
+    <mtx name="armenian77" width="1348" lsb="175"/>
+    <mtx name="armenian78" width="1361" lsb="175"/>
+    <mtx name="armenian79" width="2065" lsb="175"/>
+    <mtx name="armenian8" width="1531" lsb="190"/>
+    <mtx name="armenian80" width="1348" lsb="186"/>
+    <mtx name="armenian81" width="1341" lsb="125"/>
+    <mtx name="armenian82" width="795" lsb="186"/>
+    <mtx name="armenian83" width="2065" lsb="175"/>
+    <mtx name="armenian84" width="1341" lsb="35"/>
+    <mtx name="armenian85" width="1302" lsb="125"/>
+    <mtx name="armenian86" width="1527" lsb="95"/>
+    <mtx name="armenian87" width="1452" lsb="175"/>
+    <mtx name="armenian88" width="698" lsb="11"/>
+    <mtx name="armenian89" width="583" lsb="138"/>
+    <mtx name="armenian9" width="1903" lsb="190"/>
+    <mtx name="armenian90" width="940" lsb="97"/>
+    <mtx name="armenian91" width="1765" lsb="80"/>
+    <mtx name="armenian92" width="1767" lsb="80"/>
+    <mtx name="armenian93" width="1614" lsb="114"/>
+    <mtx name="armenian94" width="1283" lsb="104"/>
+    <mtx name="armenian95" width="2676" lsb="175"/>
+    <mtx name="armenian96" width="2704" lsb="175"/>
+    <mtx name="armenian97" width="2702" lsb="175"/>
+    <mtx name="armenian98" width="2661" lsb="175"/>
+    <mtx name="armenian99" width="3413" lsb="175"/>
   </hmtx>
 
   <GDEF>
@@ -646,93 +646,93 @@
             <!-- PairValueCount=18 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian1"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian3"/>
-              <Value1 XAdvance="-132"/>
+              <Value1 XAdvance="-143"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian4"/>
-              <Value1 XAdvance="-170"/>
+              <Value1 XAdvance="-184"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian5"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian14"/>
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-142"/>
+              <Value1 XAdvance="-153"/>
             </PairValueRecord>
             <PairValueRecord index="6">
               <SecondGlyph value="armenian18"/>
-              <Value1 XAdvance="-170"/>
+              <Value1 XAdvance="-184"/>
             </PairValueRecord>
             <PairValueRecord index="7">
               <SecondGlyph value="armenian20"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="8">
               <SecondGlyph value="armenian22"/>
-              <Value1 XAdvance="-32"/>
+              <Value1 XAdvance="-35"/>
             </PairValueRecord>
             <PairValueRecord index="9">
               <SecondGlyph value="armenian23"/>
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </PairValueRecord>
             <PairValueRecord index="10">
               <SecondGlyph value="armenian26"/>
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </PairValueRecord>
             <PairValueRecord index="11">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-144"/>
+              <Value1 XAdvance="-156"/>
             </PairValueRecord>
             <PairValueRecord index="12">
               <SecondGlyph value="armenian30"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="13">
               <SecondGlyph value="armenian31"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-86"/>
             </PairValueRecord>
             <PairValueRecord index="14">
               <SecondGlyph value="armenian36"/>
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </PairValueRecord>
             <PairValueRecord index="15">
               <SecondGlyph value="armenian38"/>
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </PairValueRecord>
             <PairValueRecord index="16">
               <SecondGlyph value="armenian70"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="17">
               <SecondGlyph value="armenian93"/>
-              <Value1 XAdvance="-170"/>
+              <Value1 XAdvance="-184"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="1">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian18"/>
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="2">
             <!-- PairValueCount=6 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian4"/>
-              <Value1 XAdvance="-50"/>
+              <Value1 XAdvance="-54"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian18"/>
-              <Value1 XAdvance="-50"/>
+              <Value1 XAdvance="-54"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian41"/>
@@ -744,32 +744,32 @@
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian73"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian93"/>
-              <Value1 XAdvance="-50"/>
+              <Value1 XAdvance="-54"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="3">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="4">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="5">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian14"/>
-              <Value1 XAdvance="-22"/>
+              <Value1 XAdvance="-24"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian22"/>
@@ -777,67 +777,67 @@
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian69"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian75"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="6">
             <!-- PairValueCount=3 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian61"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian81"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian85"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="7">
             <!-- PairValueCount=3 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian61"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian81"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian85"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="8">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="9">
             <!-- PairValueCount=9 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian3"/>
-              <Value1 XAdvance="-108"/>
+              <Value1 XAdvance="-117"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian14"/>
-              <Value1 XAdvance="-46"/>
+              <Value1 XAdvance="-50"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-132"/>
+              <Value1 XAdvance="-143"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian22"/>
@@ -845,30 +845,30 @@
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian26"/>
-              <Value1 XAdvance="-56"/>
+              <Value1 XAdvance="-60"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-38"/>
+              <Value1 XAdvance="-41"/>
             </PairValueRecord>
             <PairValueRecord index="6">
               <SecondGlyph value="armenian31"/>
-              <Value1 XAdvance="-132"/>
+              <Value1 XAdvance="-143"/>
             </PairValueRecord>
             <PairValueRecord index="7">
               <SecondGlyph value="armenian36"/>
-              <Value1 XAdvance="-86"/>
+              <Value1 XAdvance="-93"/>
             </PairValueRecord>
             <PairValueRecord index="8">
               <SecondGlyph value="armenian38"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-65"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="10">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian16"/>
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="11">
@@ -886,65 +886,65 @@
             <!-- PairValueCount=2 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian16"/>
-              <Value1 XAdvance="-102"/>
+              <Value1 XAdvance="-110"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="13">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian3"/>
-              <Value1 XAdvance="-122"/>
+              <Value1 XAdvance="-132"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-126"/>
+              <Value1 XAdvance="-136"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian31"/>
-              <Value1 XAdvance="-126"/>
+              <Value1 XAdvance="-136"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian70"/>
-              <Value1 XAdvance="-12"/>
+              <Value1 XAdvance="-13"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian75"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="14">
             <!-- PairValueCount=15 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian11"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian13"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian16"/>
-              <Value1 XAdvance="-84"/>
+              <Value1 XAdvance="-91"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian27"/>
-              <Value1 XAdvance="-82"/>
+              <Value1 XAdvance="-89"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian35"/>
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian49"/>
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </PairValueRecord>
             <PairValueRecord index="6">
               <SecondGlyph value="armenian51"/>
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </PairValueRecord>
             <PairValueRecord index="7">
               <SecondGlyph value="armenian52"/>
@@ -956,7 +956,7 @@
             </PairValueRecord>
             <PairValueRecord index="9">
               <SecondGlyph value="armenian55"/>
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </PairValueRecord>
             <PairValueRecord index="10">
               <SecondGlyph value="armenian58"/>
@@ -964,7 +964,7 @@
             </PairValueRecord>
             <PairValueRecord index="11">
               <SecondGlyph value="armenian59"/>
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </PairValueRecord>
             <PairValueRecord index="12">
               <SecondGlyph value="armenian60"/>
@@ -972,7 +972,7 @@
             </PairValueRecord>
             <PairValueRecord index="13">
               <SecondGlyph value="armenian65"/>
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </PairValueRecord>
             <PairValueRecord index="14">
               <SecondGlyph value="armenian87"/>
@@ -1005,15 +1005,15 @@
             <!-- PairValueCount=3 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-46"/>
+              <Value1 XAdvance="-50"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian64"/>
-              <Value1 XAdvance="-46"/>
+              <Value1 XAdvance="-50"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian69"/>
-              <Value1 XAdvance="-16"/>
+              <Value1 XAdvance="-17"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="18">
@@ -1031,26 +1031,26 @@
             <!-- PairValueCount=3 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian3"/>
-              <Value1 XAdvance="-118"/>
+              <Value1 XAdvance="-127"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-126"/>
+              <Value1 XAdvance="-136"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian31"/>
-              <Value1 XAdvance="-126"/>
+              <Value1 XAdvance="-136"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="20">
             <!-- PairValueCount=50 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian10"/>
-              <Value1 XAdvance="-126"/>
+              <Value1 XAdvance="-136"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian22"/>
@@ -1058,191 +1058,191 @@
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian23"/>
-              <Value1 XAdvance="-42"/>
+              <Value1 XAdvance="-45"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian34"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian47"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="6">
               <SecondGlyph value="armenian48"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="7">
               <SecondGlyph value="armenian49"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="8">
               <SecondGlyph value="armenian50"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="9">
               <SecondGlyph value="armenian51"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="10">
               <SecondGlyph value="armenian52"/>
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </PairValueRecord>
             <PairValueRecord index="11">
               <SecondGlyph value="armenian53"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="12">
               <SecondGlyph value="armenian54"/>
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </PairValueRecord>
             <PairValueRecord index="13">
               <SecondGlyph value="armenian55"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="14">
               <SecondGlyph value="armenian56"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="15">
               <SecondGlyph value="armenian57"/>
-              <Value1 XAdvance="-116"/>
+              <Value1 XAdvance="-125"/>
             </PairValueRecord>
             <PairValueRecord index="16">
               <SecondGlyph value="armenian58"/>
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </PairValueRecord>
             <PairValueRecord index="17">
               <SecondGlyph value="armenian59"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="18">
               <SecondGlyph value="armenian60"/>
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </PairValueRecord>
             <PairValueRecord index="19">
               <SecondGlyph value="armenian61"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="20">
               <SecondGlyph value="armenian62"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="21">
               <SecondGlyph value="armenian63"/>
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </PairValueRecord>
             <PairValueRecord index="22">
               <SecondGlyph value="armenian64"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="23">
               <SecondGlyph value="armenian65"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="24">
               <SecondGlyph value="armenian67"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="25">
               <SecondGlyph value="armenian68"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="26">
               <SecondGlyph value="armenian69"/>
-              <Value1 XAdvance="-102"/>
+              <Value1 XAdvance="-110"/>
             </PairValueRecord>
             <PairValueRecord index="27">
               <SecondGlyph value="armenian70"/>
-              <Value1 XAdvance="-22"/>
+              <Value1 XAdvance="-24"/>
             </PairValueRecord>
             <PairValueRecord index="28">
               <SecondGlyph value="armenian71"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="29">
               <SecondGlyph value="armenian72"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="30">
               <SecondGlyph value="armenian73"/>
-              <Value1 XAdvance="-96"/>
+              <Value1 XAdvance="-104"/>
             </PairValueRecord>
             <PairValueRecord index="31">
               <SecondGlyph value="armenian74"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="32">
               <SecondGlyph value="armenian75"/>
-              <Value1 XAdvance="-90"/>
+              <Value1 XAdvance="-97"/>
             </PairValueRecord>
             <PairValueRecord index="33">
               <SecondGlyph value="armenian76"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="34">
               <SecondGlyph value="armenian77"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="35">
               <SecondGlyph value="armenian78"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="36">
               <SecondGlyph value="armenian79"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="37">
               <SecondGlyph value="armenian80"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="38">
               <SecondGlyph value="armenian81"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="39">
               <SecondGlyph value="armenian82"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="40">
               <SecondGlyph value="armenian83"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="41">
               <SecondGlyph value="armenian84"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="42">
               <SecondGlyph value="armenian85"/>
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </PairValueRecord>
             <PairValueRecord index="43">
               <SecondGlyph value="armenian87"/>
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </PairValueRecord>
             <PairValueRecord index="44">
               <SecondGlyph value="armenian88"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="45">
               <SecondGlyph value="armenian95"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="46">
               <SecondGlyph value="armenian96"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="47">
               <SecondGlyph value="armenian97"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="48">
               <SecondGlyph value="armenian98"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
             <PairValueRecord index="49">
               <SecondGlyph value="armenian99"/>
-              <Value1 XAdvance="-100"/>
+              <Value1 XAdvance="-108"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="21">
@@ -1260,23 +1260,23 @@
             <!-- PairValueCount=9 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian3"/>
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian4"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian15"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian18"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian22"/>
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="armenian41"/>
@@ -1288,11 +1288,11 @@
             </PairValueRecord>
             <PairValueRecord index="7">
               <SecondGlyph value="armenian64"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
             <PairValueRecord index="8">
               <SecondGlyph value="armenian93"/>
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="23">
@@ -1413,15 +1413,15 @@
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian42"/>
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian43"/>
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian45"/>
-              <Value1 XAdvance="-882"/>
+              <Value1 XAdvance="-953"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian46"/>
@@ -1443,15 +1443,15 @@
             <!-- PairValueCount=3 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian42"/>
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian43"/>
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian45"/>
-              <Value1 XAdvance="-882"/>
+              <Value1 XAdvance="-953"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="36">
@@ -1513,23 +1513,23 @@
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="armenian68"/>
-              <Value1 XAdvance="124"/>
+              <Value1 XAdvance="134"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian70"/>
-              <Value1 XAdvance="170"/>
+              <Value1 XAdvance="184"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian73"/>
-              <Value1 XAdvance="242"/>
+              <Value1 XAdvance="261"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian75"/>
-              <Value1 XAdvance="98"/>
+              <Value1 XAdvance="106"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian84"/>
-              <Value1 XAdvance="114"/>
+              <Value1 XAdvance="123"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="42">
@@ -1610,7 +1610,7 @@
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian86"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="49">
@@ -1665,15 +1665,15 @@
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="armenian42"/>
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="armenian43"/>
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="armenian45"/>
-              <Value1 XAdvance="-882"/>
+              <Value1 XAdvance="-953"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="armenian46"/>
@@ -2090,13 +2090,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-184"/>
+              <Value1 XAdvance="-199"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-96"/>
+              <Value1 XAdvance="-104"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-162"/>
+              <Value1 XAdvance="-175"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
@@ -2114,7 +2114,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="56"/>
+              <Value1 XAdvance="60"/>
             </Class2Record>
             <Class2Record index="42">
               <Value1 XAdvance="0"/>
@@ -2149,7 +2149,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-106"/>
+              <Value1 XAdvance="-114"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -2364,13 +2364,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-882"/>
+              <Value1 XAdvance="-953"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
@@ -2405,19 +2405,19 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="1">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </Class2Record>
             <Class2Record index="2">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="4">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="5">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="6">
               <Value1 XAdvance="0"/>
@@ -2429,16 +2429,16 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="9">
-              <Value1 XAdvance="-18"/>
+              <Value1 XAdvance="-19"/>
             </Class2Record>
             <Class2Record index="10">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="11">
-              <Value1 XAdvance="62"/>
+              <Value1 XAdvance="67"/>
             </Class2Record>
             <Class2Record index="12">
-              <Value1 XAdvance="110"/>
+              <Value1 XAdvance="119"/>
             </Class2Record>
             <Class2Record index="13">
               <Value1 XAdvance="0"/>
@@ -2510,7 +2510,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="36">
-              <Value1 XAdvance="-32"/>
+              <Value1 XAdvance="-35"/>
             </Class2Record>
             <Class2Record index="37">
               <Value1 XAdvance="0"/>
@@ -2522,16 +2522,16 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="40">
-              <Value1 XAdvance="114"/>
+              <Value1 XAdvance="123"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="194"/>
+              <Value1 XAdvance="210"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="38"/>
+              <Value1 XAdvance="41"/>
             </Class2Record>
             <Class2Record index="43">
-              <Value1 XAdvance="106"/>
+              <Value1 XAdvance="114"/>
             </Class2Record>
             <Class2Record index="44">
               <Value1 XAdvance="0"/>
@@ -2590,7 +2590,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-78"/>
+              <Value1 XAdvance="-84"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -2638,13 +2638,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-584"/>
+              <Value1 XAdvance="-631"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-586"/>
+              <Value1 XAdvance="-633"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
@@ -2659,7 +2659,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="40">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="41">
               <Value1 XAdvance="0"/>
@@ -2697,7 +2697,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -2721,7 +2721,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="15">
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </Class2Record>
             <Class2Record index="16">
               <Value1 XAdvance="0"/>
@@ -2736,13 +2736,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="20">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="21">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="22">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="23">
               <Value1 XAdvance="0"/>
@@ -2757,7 +2757,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="27">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="28">
               <Value1 XAdvance="0"/>
@@ -2787,7 +2787,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-34"/>
+              <Value1 XAdvance="-37"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -2834,7 +2834,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-108"/>
+              <Value1 XAdvance="-117"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -2852,10 +2852,10 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="14">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="15">
               <Value1 XAdvance="0"/>
@@ -2864,10 +2864,10 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="18">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="19">
               <Value1 XAdvance="0"/>
@@ -2891,7 +2891,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="26">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="27">
               <Value1 XAdvance="0"/>
@@ -2912,13 +2912,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-200"/>
+              <Value1 XAdvance="-216"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-200"/>
+              <Value1 XAdvance="-216"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-200"/>
+              <Value1 XAdvance="-216"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
@@ -3001,7 +3001,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-78"/>
+              <Value1 XAdvance="-84"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -3186,13 +3186,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-878"/>
+              <Value1 XAdvance="-948"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
@@ -3245,7 +3245,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-64"/>
+              <Value1 XAdvance="-69"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -3263,7 +3263,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-52"/>
+              <Value1 XAdvance="-56"/>
             </Class2Record>
             <Class2Record index="14">
               <Value1 XAdvance="0"/>
@@ -3275,7 +3275,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -3299,16 +3299,16 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="25">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="26">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="27">
-              <Value1 XAdvance="-34"/>
+              <Value1 XAdvance="-37"/>
             </Class2Record>
             <Class2Record index="28">
-              <Value1 XAdvance="-56"/>
+              <Value1 XAdvance="-60"/>
             </Class2Record>
             <Class2Record index="29">
               <Value1 XAdvance="0"/>
@@ -3370,7 +3370,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="4">
               <Value1 XAdvance="0"/>
@@ -3382,7 +3382,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -3400,13 +3400,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="14">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="15">
-              <Value1 XAdvance="-56"/>
+              <Value1 XAdvance="-60"/>
             </Class2Record>
             <Class2Record index="16">
               <Value1 XAdvance="0"/>
@@ -3472,7 +3472,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -3609,7 +3609,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-50"/>
+              <Value1 XAdvance="-54"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -3624,7 +3624,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="43">
               <Value1 XAdvance="0"/>
@@ -3746,7 +3746,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-52"/>
+              <Value1 XAdvance="-56"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -3761,7 +3761,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="43">
               <Value1 XAdvance="0"/>
@@ -3793,7 +3793,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-112"/>
+              <Value1 XAdvance="-121"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -3811,7 +3811,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-78"/>
+              <Value1 XAdvance="-84"/>
             </Class2Record>
             <Class2Record index="14">
               <Value1 XAdvance="0"/>
@@ -3823,19 +3823,19 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-65"/>
             </Class2Record>
             <Class2Record index="18">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </Class2Record>
             <Class2Record index="19">
-              <Value1 XAdvance="-28"/>
+              <Value1 XAdvance="-30"/>
             </Class2Record>
             <Class2Record index="20">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="21">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="22">
               <Value1 XAdvance="0"/>
@@ -3844,13 +3844,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="24">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="25">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="26">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="27">
               <Value1 XAdvance="0"/>
@@ -3865,7 +3865,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="31">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="32">
               <Value1 XAdvance="0"/>
@@ -3951,10 +3951,10 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="14">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </Class2Record>
             <Class2Record index="15">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="16">
               <Value1 XAdvance="0"/>
@@ -3963,7 +3963,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="18">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="19">
               <Value1 XAdvance="0"/>
@@ -4020,7 +4020,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -4067,7 +4067,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -4097,7 +4097,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -4109,7 +4109,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="21">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="22">
               <Value1 XAdvance="0"/>
@@ -4186,61 +4186,61 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="1">
-              <Value1 XAdvance="-134"/>
+              <Value1 XAdvance="-145"/>
             </Class2Record>
             <Class2Record index="2">
-              <Value1 XAdvance="-104"/>
+              <Value1 XAdvance="-112"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-132"/>
+              <Value1 XAdvance="-143"/>
             </Class2Record>
             <Class2Record index="4">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="5">
-              <Value1 XAdvance="-128"/>
+              <Value1 XAdvance="-138"/>
             </Class2Record>
             <Class2Record index="6">
-              <Value1 XAdvance="-22"/>
+              <Value1 XAdvance="-24"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-70"/>
+              <Value1 XAdvance="-76"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="9">
-              <Value1 XAdvance="-84"/>
+              <Value1 XAdvance="-91"/>
             </Class2Record>
             <Class2Record index="10">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="11">
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-65"/>
             </Class2Record>
             <Class2Record index="12">
-              <Value1 XAdvance="-92"/>
+              <Value1 XAdvance="-99"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </Class2Record>
             <Class2Record index="14">
-              <Value1 XAdvance="-52"/>
+              <Value1 XAdvance="-56"/>
             </Class2Record>
             <Class2Record index="15">
-              <Value1 XAdvance="-62"/>
+              <Value1 XAdvance="-67"/>
             </Class2Record>
             <Class2Record index="16">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-32"/>
+              <Value1 XAdvance="-35"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="19">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="20">
               <Value1 XAdvance="0"/>
@@ -4252,13 +4252,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="23">
-              <Value1 XAdvance="-52"/>
+              <Value1 XAdvance="-56"/>
             </Class2Record>
             <Class2Record index="24">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="25">
-              <Value1 XAdvance="-78"/>
+              <Value1 XAdvance="-84"/>
             </Class2Record>
             <Class2Record index="26">
               <Value1 XAdvance="0"/>
@@ -4267,13 +4267,13 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="28">
-              <Value1 XAdvance="-112"/>
+              <Value1 XAdvance="-121"/>
             </Class2Record>
             <Class2Record index="29">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="30">
-              <Value1 XAdvance="-56"/>
+              <Value1 XAdvance="-60"/>
             </Class2Record>
             <Class2Record index="31">
               <Value1 XAdvance="0"/>
@@ -4291,25 +4291,25 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="36">
-              <Value1 XAdvance="-110"/>
+              <Value1 XAdvance="-119"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </Class2Record>
             <Class2Record index="38">
-              <Value1 XAdvance="-76"/>
+              <Value1 XAdvance="-82"/>
             </Class2Record>
             <Class2Record index="39">
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-86"/>
             </Class2Record>
             <Class2Record index="40">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="41">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="-74"/>
+              <Value1 XAdvance="-80"/>
             </Class2Record>
             <Class2Record index="43">
               <Value1 XAdvance="0"/>
@@ -4371,7 +4371,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -4478,7 +4478,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -4496,7 +4496,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="14">
               <Value1 XAdvance="0"/>
@@ -4597,64 +4597,64 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="1">
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </Class2Record>
             <Class2Record index="2">
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </Class2Record>
             <Class2Record index="4">
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-86"/>
             </Class2Record>
             <Class2Record index="5">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="6">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </Class2Record>
             <Class2Record index="8">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </Class2Record>
             <Class2Record index="9">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="10">
-              <Value1 XAdvance="-88"/>
+              <Value1 XAdvance="-95"/>
             </Class2Record>
             <Class2Record index="11">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="12">
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </Class2Record>
             <Class2Record index="14">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="15">
-              <Value1 XAdvance="-122"/>
+              <Value1 XAdvance="-132"/>
             </Class2Record>
             <Class2Record index="16">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-18"/>
+              <Value1 XAdvance="-19"/>
             </Class2Record>
             <Class2Record index="18">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="19">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="20">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="21">
               <Value1 XAdvance="0"/>
@@ -4663,25 +4663,25 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="23">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="24">
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </Class2Record>
             <Class2Record index="25">
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </Class2Record>
             <Class2Record index="26">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="27">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="28">
-              <Value1 XAdvance="-84"/>
+              <Value1 XAdvance="-91"/>
             </Class2Record>
             <Class2Record index="29">
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </Class2Record>
             <Class2Record index="30">
               <Value1 XAdvance="0"/>
@@ -4690,7 +4690,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="32">
-              <Value1 XAdvance="58"/>
+              <Value1 XAdvance="63"/>
             </Class2Record>
             <Class2Record index="33">
               <Value1 XAdvance="0"/>
@@ -4708,22 +4708,22 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="38">
-              <Value1 XAdvance="-38"/>
+              <Value1 XAdvance="-41"/>
             </Class2Record>
             <Class2Record index="39">
-              <Value1 XAdvance="-16"/>
+              <Value1 XAdvance="-17"/>
             </Class2Record>
             <Class2Record index="40">
-              <Value1 XAdvance="-78"/>
+              <Value1 XAdvance="-84"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </Class2Record>
             <Class2Record index="43">
-              <Value1 XAdvance="-156"/>
+              <Value1 XAdvance="-168"/>
             </Class2Record>
             <Class2Record index="44">
               <Value1 XAdvance="0"/>
@@ -4782,7 +4782,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -4806,7 +4806,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="25">
-              <Value1 XAdvance="-54"/>
+              <Value1 XAdvance="-58"/>
             </Class2Record>
             <Class2Record index="26">
               <Value1 XAdvance="0"/>
@@ -4854,7 +4854,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="42">
               <Value1 XAdvance="0"/>
@@ -4889,7 +4889,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -5026,7 +5026,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-70"/>
+              <Value1 XAdvance="-76"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -5128,7 +5128,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="-44"/>
+              <Value1 XAdvance="-48"/>
             </Class2Record>
             <Class2Record index="42">
               <Value1 XAdvance="0"/>
@@ -5268,7 +5268,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="42">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
             <Class2Record index="43">
               <Value1 XAdvance="0"/>
@@ -5330,7 +5330,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-22"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -5437,7 +5437,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -5455,7 +5455,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </Class2Record>
             <Class2Record index="14">
               <Value1 XAdvance="0"/>
@@ -5574,7 +5574,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-72"/>
+              <Value1 XAdvance="-78"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -5711,7 +5711,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-98"/>
+              <Value1 XAdvance="-106"/>
             </Class2Record>
             <Class2Record index="8">
               <Value1 XAdvance="0"/>
@@ -5729,7 +5729,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="13">
-              <Value1 XAdvance="-68"/>
+              <Value1 XAdvance="-73"/>
             </Class2Record>
             <Class2Record index="14">
               <Value1 XAdvance="0"/>
@@ -5741,7 +5741,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-84"/>
+              <Value1 XAdvance="-91"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -5836,7 +5836,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="4">
               <Value1 XAdvance="0"/>
@@ -5926,19 +5926,19 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="33">
-              <Value1 XAdvance="-498"/>
+              <Value1 XAdvance="-538"/>
             </Class2Record>
             <Class2Record index="34">
-              <Value1 XAdvance="-596"/>
+              <Value1 XAdvance="-644"/>
             </Class2Record>
             <Class2Record index="35">
-              <Value1 XAdvance="-586"/>
+              <Value1 XAdvance="-633"/>
             </Class2Record>
             <Class2Record index="36">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="37">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-32"/>
             </Class2Record>
             <Class2Record index="38">
               <Value1 XAdvance="0"/>
@@ -6015,7 +6015,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -6084,10 +6084,10 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="40">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="-48"/>
+              <Value1 XAdvance="-52"/>
             </Class2Record>
             <Class2Record index="42">
               <Value1 XAdvance="0"/>
@@ -6096,7 +6096,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="44">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-43"/>
             </Class2Record>
           </Class1Record>
           <Class1Record index="30">
@@ -6152,7 +6152,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-26"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -6224,7 +6224,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="41">
-              <Value1 XAdvance="34"/>
+              <Value1 XAdvance="37"/>
             </Class2Record>
             <Class2Record index="42">
               <Value1 XAdvance="0"/>
@@ -6289,7 +6289,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-63"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -6426,7 +6426,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="17">
-              <Value1 XAdvance="-84"/>
+              <Value1 XAdvance="-91"/>
             </Class2Record>
             <Class2Record index="18">
               <Value1 XAdvance="0"/>
@@ -6471,7 +6471,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="32">
-              <Value1 XAdvance="-88"/>
+              <Value1 XAdvance="-95"/>
             </Class2Record>
             <Class2Record index="33">
               <Value1 XAdvance="0"/>

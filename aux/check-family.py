@@ -43,6 +43,6 @@ for row,st in enumerate(styles):
     pen=SVGPathPen(None);f.draw_glyph_with_pen(gid,pen)
     s.append(f'<path fill="#14333b" transform="translate({x+dx*z} {y-dy*z}) scale({z} {-z})" d="{pen.getCommands()}"/>')
     x+=adv*z
-   if st=='Monospace':assert all(a in (0,1600) for _,a,_,_ in line),(st,lang,line)
+   if st=='Monospace':assert all(a in (0,1240) for _,a,_,_ in line),(st,lang,line)
    print(st,lang,len(line),[a for i,a,x,y in line] if st=='Monospace' else '',flush=True)
 Path('build/expanded/Script-Review.svg').write_text(''.join(s)+'</svg>')

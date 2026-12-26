@@ -1,0 +1,194 @@
+{
+  "Bold/U+0158": [
+    0.072
+  ],
+  "Bold/U+2048": [
+    0.921,
+    "inflection",
+    "inflection",
+    "inflection",
+    "inflection"
+  ],
+  "Bold/U+2074": [
+    0.205
+  ],
+  "Bold/U+2084": [
+    0.205
+  ],
+  "Italic/U+00F2": [
+    14.656,
+    "inflection"
+  ],
+  "Italic/U+0143": [
+    1.923,
+    13.466
+  ],
+  "Italic/U+0154": [
+    5.302,
+    1.345,
+    1.923,
+    13.466
+  ],
+  "Italic/U+017A": [
+    1.923,
+    13.466
+  ],
+  "Italic/U+1E51": [
+    14.656,
+    "inflection"
+  ],
+  "Italic/U+1EA4": [
+    13.466,
+    "inflection"
+  ],
+  "Italic/U+1EA6": [
+    14.656,
+    "inflection"
+  ],
+  "Italic/U+1EAE": [
+    1.923,
+    13.466
+  ],
+  "Italic/U+1EB0": [
+    14.656,
+    2.731
+  ],
+  "Monospace/U+004E": [
+    0.652
+  ],
+  "Monospace/U+006C": [
+    1.092
+  ],
+  "Monospace/U+00B9": [
+    2.746
+  ],
+  "Monospace/U+00D1": [
+    0.652
+  ],
+  "Monospace/U+00F2": [
+    12.583,
+    "inflection"
+  ],
+  "Monospace/U+00F3": [
+    12.583,
+    "inflection"
+  ],
+  "Monospace/U+013A": [
+    1.092,
+    12.583,
+    "inflection"
+  ],
+  "Monospace/U+013C": [
+    1.092
+  ],
+  "Monospace/U+013E": [
+    1.092
+  ],
+  "Monospace/U+0143": [
+    0.652,
+    12.583,
+    2.266
+  ],
+  "Monospace/U+0145": [
+    0.652
+  ],
+  "Monospace/U+0147": [
+    0.652
+  ],
+  "Monospace/U+017A": [
+    12.583,
+    2.266
+  ],
+  "Monospace/U+01F8": [
+    0.652,
+    12.583,
+    "inflection"
+  ],
+  "Monospace/U+1E37": [
+    1.092
+  ],
+  "Monospace/U+1E3B": [
+    1.092
+  ],
+  "Monospace/U+1E44": [
+    0.652
+  ],
+  "Monospace/U+1E46": [
+    0.652
+  ],
+  "Monospace/U+1E48": [
+    0.652
+  ],
+  "Monospace/U+2081": [
+    2.746
+  ],
+  "Monospace/U+FF2E": [
+    0.652
+  ],
+  "Monospace/U+FF4C": [
+    1.092
+  ],
+  "Regular/U+00C0": [
+    14.036,
+    2.291
+  ],
+  "Regular/U+00F3": [
+    2.291,
+    14.036
+  ],
+  "Regular/U+0154": [
+    6.319,
+    1.139,
+    14.036,
+    "inflection"
+  ],
+  "Regular/U+01F4": [
+    0.207,
+    0.419,
+    0.289,
+    0.634,
+    14.036,
+    "inflection"
+  ],
+  "Regular/U+01F8": [
+    14.036,
+    2.291
+  ],
+  "Regular/U+1E4D": [
+    2.291,
+    14.036
+  ],
+  "Regular/U+1E51": [
+    14.036,
+    2.291
+  ],
+  "Regular/U+1E53": [
+    2.291,
+    14.036
+  ],
+  "Regular/U+1EA6": [
+    14.036,
+    "inflection"
+  ],
+  "Regular/U+1ED1": [
+    2.291,
+    14.036
+  ],
+  "Regular/U+1ED3": [
+    14.036,
+    2.291
+  ],
+  "SemiBold/U+0122": [
+    0.209,
+    0.413,
+    0.687,
+    0.291,
+    0.635,
+    0.059,
+    0.312
+  ],
+  "SemiBold/U+2084": [
+    0.21,
+    0.151
+  ]
+}

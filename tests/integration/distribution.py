@@ -1,5 +1,8 @@
 """Verify both release directories against the family plan and Unicode inventory."""
 import filecmp
+import sys
+sys.path.insert(0, "aux")
+from incremental import read_stamp, signature, digest
 from hashlib import sha256
 import json
 from pathlib import Path
@@ -21,9 +24,9 @@ for folder, ext, notice in [(desktop, ".otf", "README.txt"), (web, ".woff", "web
                      (Path("source/SOURCES.md"), "SOURCES.md"),
                      (Path("UNICODE-LICENSE.txt"), "UNICODE-LICENSE.txt")]:
         assert filecmp.cmp(src, folder / dst, shallow=False), (folder, dst)
-    for src in Path("source/licences").rglob("*"):
+    for src in Path("resources/licences").rglob("*"):
         if src.is_file():
-            assert filecmp.cmp(src, folder / src.relative_to("source"), shallow=False), src
+            assert filecmp.cmp(src, folder / src.relative_to("resources"), shallow=False), src
 
 assigned = set()
 for row in Path("UnicodeData.txt").read_text().splitlines():
@@ -74,7 +77,9 @@ for style in styles:
     for group in groups:
         stem = f"NovaKingstonSans{group}-{style}"
         src = desktop / (stem + ".otf")
-        assert filecmp.cmp(src, Path("build/expanded") / src.name, shallow=False), stem
+        stamp = read_stamp(Path("build/.state/opentype", src.name + ".json"))
+        assert stamp.get("inputs") == signature([Path("build/expanded", src.name)]), stem
+        assert stamp.get("output") == digest(src), stem
         with TTFont(src, lazy=True, checkChecksums=2) as a, TTFont(
                 web / (stem + ".woff"), lazy=True, checkChecksums=2) as b:
             assert a.flavor is None and b.flavor == "woff", stem

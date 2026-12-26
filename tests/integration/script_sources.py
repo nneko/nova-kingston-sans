@@ -16,7 +16,7 @@ from curve_review import loop
 import math
 import uharfbuzz as hb
 
-def normalized(commands):
+def normalized(commands, epsilon=.001):
     start=last=None
     for op,points in commands:
         if op=='moveTo':
@@ -24,12 +24,12 @@ def normalized(commands):
             start=points[0]
         elif op=='closePath':
             assert start is not None
-            if math.dist(last,start)>.001:
+            if math.dist(last,start)>epsilon:
                 yield 'lineTo',(start,)
             start=None
         else:
             assert op in ('curveTo','lineTo') and start is not None
-            if op=='lineTo' and math.dist(last,points[0])<.001:
+            if op=='lineTo' and math.dist(last,points[0])<=epsilon:
                 continue
         if points:
             last=points[-1]
@@ -46,6 +46,34 @@ def contour(commands):
                 out.pop()
         out.append((op,points))
     return out
+
+def compare_paths(source, output, key):
+    # Compare corresponding vertices first. Independent simplification can
+    # classify the same nearly collinear vertex differently after CFF rounding.
+    a,b = list(normalized(source,0)),list(normalized(output,0))
+    i=j=0
+    def redundant(v,k):
+        if v[k][0]=='lineTo' and math.dist(v[k-1][1][-1],v[k][1][-1])<.001:
+            return True
+        if k+1>=len(v) or v[k][0]!='lineTo' or v[k+1][0]!='lineTo':
+            return False
+        x,y,z = (complex(*v[t][1][-1]) for t in (k-1,k,k+1))
+        dot = (y-x).conjugate()*(z-x)
+        return 0 < dot.real < abs(z-x)**2 and abs(dot.imag)<.001*abs(z-x)
+    while i<len(a) and j<len(b):
+        op,p=a[i]
+        other,q=b[j]
+        if op==other and len(p)==len(q) and all(math.dist(x,y)<.01 for x,y in zip(p,q)):
+            i+=1
+            j+=1
+        elif redundant(a,i):
+            i+=1
+        elif redundant(b,j):
+            j+=1
+        else:
+            raise AssertionError((key,i,j,a[i],b[j]))
+    assert i==len(a) and j==len(b),(key,i,j,len(a),len(b))
+
 
 def audit(style):
     count=0
@@ -71,11 +99,7 @@ def audit(style):
                         if error:
                             raise ValueError((key,index,error))
                     font.draw_glyph_with_pen(gid,b)
-                    expected,actual=contour(a.value),contour(b.value)
-                    assert len(expected)==len(actual),(key,len(expected),len(actual))
-                    for (op,p),(other,q) in zip(expected,actual):
-                        assert op==other and len(p)==len(q),key
-                        assert all(math.dist(x,y)<.01 for x,y in zip(p,q)),key
+                    compare_paths(a.value,b.value,key)
                     count+=1
     print(style,count,'script glyph programs checked')
 

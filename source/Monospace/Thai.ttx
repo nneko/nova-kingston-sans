@@ -316,128 +316,128 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1200" lsb="188"/>
-    <mtx name="thai1" width="1600" lsb="85"/>
-    <mtx name="thai10" width="1600" lsb="304"/>
-    <mtx name="thai100" width="0" lsb="-478"/>
-    <mtx name="thai101" width="1600" lsb="262"/>
-    <mtx name="thai102" width="1600" lsb="155"/>
-    <mtx name="thai103" width="1600" lsb="359"/>
-    <mtx name="thai104" width="1600" lsb="321"/>
-    <mtx name="thai105" width="1600" lsb="321"/>
-    <mtx name="thai106" width="1600" lsb="382"/>
-    <mtx name="thai107" width="1600" lsb="330"/>
-    <mtx name="thai108" width="1600" lsb="357"/>
-    <mtx name="thai109" width="1600" lsb="235"/>
-    <mtx name="thai11" width="1600" lsb="351"/>
-    <mtx name="thai110" width="1600" lsb="235"/>
-    <mtx name="thai111" width="1600" lsb="290"/>
-    <mtx name="thai112" width="1600" lsb="305"/>
-    <mtx name="thai113" width="0" lsb="-42"/>
-    <mtx name="thai114" width="0" lsb="-213"/>
-    <mtx name="thai115" width="1600" lsb="302"/>
-    <mtx name="thai116" width="1600" lsb="384"/>
-    <mtx name="thai117" width="0" lsb="-540"/>
-    <mtx name="thai118" width="1600" lsb="342"/>
-    <mtx name="thai119" width="1600" lsb="159"/>
-    <mtx name="thai12" width="1600" lsb="376"/>
-    <mtx name="thai120" width="1600" lsb="161"/>
-    <mtx name="thai121" width="1600" lsb="346"/>
-    <mtx name="thai13" width="1600" lsb="320"/>
-    <mtx name="thai14" width="1600" lsb="206"/>
-    <mtx name="thai15" width="1600" lsb="325"/>
-    <mtx name="thai16" width="1600" lsb="377"/>
-    <mtx name="thai17" width="1600" lsb="391"/>
-    <mtx name="thai18" width="1600" lsb="360"/>
-    <mtx name="thai19" width="1600" lsb="361"/>
-    <mtx name="thai2" width="1600" lsb="374"/>
-    <mtx name="thai20" width="1600" lsb="341"/>
-    <mtx name="thai21" width="1600" lsb="339"/>
-    <mtx name="thai22" width="1600" lsb="348"/>
-    <mtx name="thai23" width="1600" lsb="290"/>
-    <mtx name="thai24" width="1600" lsb="134"/>
-    <mtx name="thai25" width="1600" lsb="332"/>
-    <mtx name="thai26" width="1600" lsb="414"/>
-    <mtx name="thai27" width="1600" lsb="219"/>
-    <mtx name="thai28" width="1600" lsb="238"/>
-    <mtx name="thai29" width="1600" lsb="327"/>
-    <mtx name="thai3" width="1600" lsb="358"/>
-    <mtx name="thai30" width="1600" lsb="235"/>
-    <mtx name="thai31" width="1600" lsb="235"/>
-    <mtx name="thai32" width="1600" lsb="80"/>
-    <mtx name="thai33" width="0" lsb="-804"/>
-    <mtx name="thai34" width="0" lsb="-1382"/>
-    <mtx name="thai35" width="0" lsb="-632"/>
-    <mtx name="thai36" width="0" lsb="-918"/>
-    <mtx name="thai37" width="0" lsb="-452"/>
-    <mtx name="thai38" width="0" lsb="-356"/>
-    <mtx name="thai39" width="0" lsb="-688"/>
-    <mtx name="thai4" width="1600" lsb="344"/>
-    <mtx name="thai40" width="0" lsb="-346"/>
-    <mtx name="thai41" width="0" lsb="-662"/>
-    <mtx name="thai42" width="0" lsb="-994"/>
-    <mtx name="thai43" width="0" lsb="-736"/>
-    <mtx name="thai44" width="0" lsb="-998"/>
-    <mtx name="thai45" width="0" lsb="-534"/>
-    <mtx name="thai46" width="0" lsb="-842"/>
-    <mtx name="thai47" width="0" lsb="-1114"/>
-    <mtx name="thai48" width="0" lsb="-580"/>
-    <mtx name="thai49" width="0" lsb="-894"/>
-    <mtx name="thai5" width="1600" lsb="358"/>
-    <mtx name="thai50" width="0" lsb="-1106"/>
-    <mtx name="thai51" width="1600" lsb="361"/>
-    <mtx name="thai52" width="1600" lsb="364"/>
-    <mtx name="thai53" width="1600" lsb="273"/>
-    <mtx name="thai54" width="0" lsb="-536"/>
-    <mtx name="thai55" width="0" lsb="-890"/>
-    <mtx name="thai56" width="1600" lsb="412"/>
-    <mtx name="thai57" width="1600" lsb="159"/>
-    <mtx name="thai58" width="1600" lsb="349"/>
-    <mtx name="thai59" width="1600" lsb="346"/>
-    <mtx name="thai6" width="1600" lsb="358"/>
-    <mtx name="thai60" width="1600" lsb="361"/>
-    <mtx name="thai61" width="1600" lsb="317"/>
-    <mtx name="thai62" width="0" lsb="-412"/>
-    <mtx name="thai63" width="0" lsb="-390"/>
-    <mtx name="thai64" width="1600" lsb="193"/>
-    <mtx name="thai65" width="1600" lsb="324"/>
-    <mtx name="thai66" width="1600" lsb="235"/>
-    <mtx name="thai67" width="1600" lsb="357"/>
-    <mtx name="thai68" width="1600" lsb="392"/>
-    <mtx name="thai69" width="1600" lsb="330"/>
-    <mtx name="thai7" width="1600" lsb="159"/>
-    <mtx name="thai70" width="1600" lsb="330"/>
-    <mtx name="thai71" width="1600" lsb="155"/>
-    <mtx name="thai72" width="1600" lsb="540"/>
-    <mtx name="thai73" width="1600" lsb="414"/>
-    <mtx name="thai74" width="1600" lsb="424"/>
-    <mtx name="thai75" width="1600" lsb="479"/>
-    <mtx name="thai76" width="1600" lsb="549"/>
-    <mtx name="thai77" width="1600" lsb="-142"/>
-    <mtx name="thai78" width="1600" lsb="697"/>
-    <mtx name="thai79" width="0" lsb="-1028"/>
-    <mtx name="thai8" width="1600" lsb="235"/>
-    <mtx name="thai80" width="0" lsb="-1148"/>
-    <mtx name="thai81" width="0" lsb="-1028"/>
-    <mtx name="thai82" width="0" lsb="-1148"/>
-    <mtx name="thai83" width="1600" lsb="510"/>
-    <mtx name="thai84" width="0" lsb="-438"/>
-    <mtx name="thai85" width="0" lsb="-420"/>
-    <mtx name="thai86" width="0" lsb="-1028"/>
-    <mtx name="thai87" width="0" lsb="-1148"/>
-    <mtx name="thai88" width="0" lsb="-1028"/>
-    <mtx name="thai89" width="0" lsb="-1148"/>
-    <mtx name="thai9" width="1600" lsb="235"/>
-    <mtx name="thai90" width="0" lsb="-776"/>
-    <mtx name="thai91" width="0" lsb="-760"/>
-    <mtx name="thai92" width="1600" lsb="196"/>
-    <mtx name="thai93" width="1600" lsb="319"/>
-    <mtx name="thai94" width="1600" lsb="322"/>
-    <mtx name="thai95" width="1600" lsb="334"/>
-    <mtx name="thai96" width="1600" lsb="332"/>
-    <mtx name="thai97" width="1600" lsb="326"/>
-    <mtx name="thai98" width="0" lsb="-538"/>
-    <mtx name="thai99" width="0" lsb="-932"/>
+    <mtx name=".notdef" width="1240" lsb="146"/>
+    <mtx name="thai1" width="1240" lsb="66"/>
+    <mtx name="thai10" width="1240" lsb="236"/>
+    <mtx name="thai100" width="0" lsb="-370"/>
+    <mtx name="thai101" width="1240" lsb="203"/>
+    <mtx name="thai102" width="1240" lsb="120"/>
+    <mtx name="thai103" width="1240" lsb="278"/>
+    <mtx name="thai104" width="1240" lsb="249"/>
+    <mtx name="thai105" width="1240" lsb="249"/>
+    <mtx name="thai106" width="1240" lsb="296"/>
+    <mtx name="thai107" width="1240" lsb="256"/>
+    <mtx name="thai108" width="1240" lsb="277"/>
+    <mtx name="thai109" width="1240" lsb="182"/>
+    <mtx name="thai11" width="1240" lsb="272"/>
+    <mtx name="thai110" width="1240" lsb="182"/>
+    <mtx name="thai111" width="1240" lsb="225"/>
+    <mtx name="thai112" width="1240" lsb="236"/>
+    <mtx name="thai113" width="0" lsb="-33"/>
+    <mtx name="thai114" width="0" lsb="-165"/>
+    <mtx name="thai115" width="1240" lsb="234"/>
+    <mtx name="thai116" width="1240" lsb="298"/>
+    <mtx name="thai117" width="0" lsb="-418"/>
+    <mtx name="thai118" width="1240" lsb="265"/>
+    <mtx name="thai119" width="1240" lsb="123"/>
+    <mtx name="thai12" width="1240" lsb="291"/>
+    <mtx name="thai120" width="1240" lsb="125"/>
+    <mtx name="thai121" width="1240" lsb="268"/>
+    <mtx name="thai13" width="1240" lsb="248"/>
+    <mtx name="thai14" width="1240" lsb="160"/>
+    <mtx name="thai15" width="1240" lsb="252"/>
+    <mtx name="thai16" width="1240" lsb="292"/>
+    <mtx name="thai17" width="1240" lsb="303"/>
+    <mtx name="thai18" width="1240" lsb="279"/>
+    <mtx name="thai19" width="1240" lsb="280"/>
+    <mtx name="thai2" width="1240" lsb="290"/>
+    <mtx name="thai20" width="1240" lsb="264"/>
+    <mtx name="thai21" width="1240" lsb="263"/>
+    <mtx name="thai22" width="1240" lsb="270"/>
+    <mtx name="thai23" width="1240" lsb="225"/>
+    <mtx name="thai24" width="1240" lsb="104"/>
+    <mtx name="thai25" width="1240" lsb="257"/>
+    <mtx name="thai26" width="1240" lsb="321"/>
+    <mtx name="thai27" width="1240" lsb="170"/>
+    <mtx name="thai28" width="1240" lsb="184"/>
+    <mtx name="thai29" width="1240" lsb="253"/>
+    <mtx name="thai3" width="1240" lsb="277"/>
+    <mtx name="thai30" width="1240" lsb="182"/>
+    <mtx name="thai31" width="1240" lsb="182"/>
+    <mtx name="thai32" width="1240" lsb="62"/>
+    <mtx name="thai33" width="0" lsb="-623"/>
+    <mtx name="thai34" width="0" lsb="-1071"/>
+    <mtx name="thai35" width="0" lsb="-490"/>
+    <mtx name="thai36" width="0" lsb="-711"/>
+    <mtx name="thai37" width="0" lsb="-350"/>
+    <mtx name="thai38" width="0" lsb="-276"/>
+    <mtx name="thai39" width="0" lsb="-533"/>
+    <mtx name="thai4" width="1240" lsb="267"/>
+    <mtx name="thai40" width="0" lsb="-268"/>
+    <mtx name="thai41" width="0" lsb="-513"/>
+    <mtx name="thai42" width="0" lsb="-770"/>
+    <mtx name="thai43" width="0" lsb="-570"/>
+    <mtx name="thai44" width="0" lsb="-773"/>
+    <mtx name="thai45" width="0" lsb="-414"/>
+    <mtx name="thai46" width="0" lsb="-653"/>
+    <mtx name="thai47" width="0" lsb="-863"/>
+    <mtx name="thai48" width="0" lsb="-450"/>
+    <mtx name="thai49" width="0" lsb="-693"/>
+    <mtx name="thai5" width="1240" lsb="277"/>
+    <mtx name="thai50" width="0" lsb="-857"/>
+    <mtx name="thai51" width="1240" lsb="280"/>
+    <mtx name="thai52" width="1240" lsb="282"/>
+    <mtx name="thai53" width="1240" lsb="212"/>
+    <mtx name="thai54" width="0" lsb="-415"/>
+    <mtx name="thai55" width="0" lsb="-690"/>
+    <mtx name="thai56" width="1240" lsb="319"/>
+    <mtx name="thai57" width="1240" lsb="123"/>
+    <mtx name="thai58" width="1240" lsb="270"/>
+    <mtx name="thai59" width="1240" lsb="268"/>
+    <mtx name="thai6" width="1240" lsb="277"/>
+    <mtx name="thai60" width="1240" lsb="280"/>
+    <mtx name="thai61" width="1240" lsb="246"/>
+    <mtx name="thai62" width="0" lsb="-319"/>
+    <mtx name="thai63" width="0" lsb="-302"/>
+    <mtx name="thai64" width="1240" lsb="150"/>
+    <mtx name="thai65" width="1240" lsb="251"/>
+    <mtx name="thai66" width="1240" lsb="182"/>
+    <mtx name="thai67" width="1240" lsb="277"/>
+    <mtx name="thai68" width="1240" lsb="304"/>
+    <mtx name="thai69" width="1240" lsb="256"/>
+    <mtx name="thai7" width="1240" lsb="123"/>
+    <mtx name="thai70" width="1240" lsb="256"/>
+    <mtx name="thai71" width="1240" lsb="120"/>
+    <mtx name="thai72" width="1240" lsb="418"/>
+    <mtx name="thai73" width="1240" lsb="321"/>
+    <mtx name="thai74" width="1240" lsb="329"/>
+    <mtx name="thai75" width="1240" lsb="371"/>
+    <mtx name="thai76" width="1240" lsb="425"/>
+    <mtx name="thai77" width="1240" lsb="-110"/>
+    <mtx name="thai78" width="1240" lsb="540"/>
+    <mtx name="thai79" width="0" lsb="-797"/>
+    <mtx name="thai8" width="1240" lsb="182"/>
+    <mtx name="thai80" width="0" lsb="-890"/>
+    <mtx name="thai81" width="0" lsb="-797"/>
+    <mtx name="thai82" width="0" lsb="-890"/>
+    <mtx name="thai83" width="1240" lsb="395"/>
+    <mtx name="thai84" width="0" lsb="-339"/>
+    <mtx name="thai85" width="0" lsb="-326"/>
+    <mtx name="thai86" width="0" lsb="-797"/>
+    <mtx name="thai87" width="0" lsb="-890"/>
+    <mtx name="thai88" width="0" lsb="-797"/>
+    <mtx name="thai89" width="0" lsb="-890"/>
+    <mtx name="thai9" width="1240" lsb="182"/>
+    <mtx name="thai90" width="0" lsb="-601"/>
+    <mtx name="thai91" width="0" lsb="-589"/>
+    <mtx name="thai92" width="1240" lsb="152"/>
+    <mtx name="thai93" width="1240" lsb="247"/>
+    <mtx name="thai94" width="1240" lsb="250"/>
+    <mtx name="thai95" width="1240" lsb="259"/>
+    <mtx name="thai96" width="1240" lsb="257"/>
+    <mtx name="thai97" width="1240" lsb="253"/>
+    <mtx name="thai98" width="0" lsb="-417"/>
+    <mtx name="thai99" width="0" lsb="-722"/>
   </hmtx>
 
   <GDEF>
@@ -1468,267 +1468,267 @@
             <MarkRecord index="0">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-70"/>
+                <XCoordinate value="-54"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="1">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-112"/>
+                <XCoordinate value="-87"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="2">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="3">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="4">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="5">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="6">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="7">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="8">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="9">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-452"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-350"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="10">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="11">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1074"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="832"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="12">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="13">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="14">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="15">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="16">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="17">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="18">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="19">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="20">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="21">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-162"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="-126"/>
+                <YCoordinate value="-251"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="22">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="23">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="24">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="25">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="26">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="27">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-162"/>
-                <YCoordinate value="-326"/>
+                <XCoordinate value="-126"/>
+                <YCoordinate value="-253"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="28">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="29">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="30">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="31">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-452"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-350"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="32">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="33">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-160"/>
-                <YCoordinate value="-326"/>
+                <XCoordinate value="-124"/>
+                <YCoordinate value="-253"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="34">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="35">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-570"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-442"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="36">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="37">
               <Class value="1"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
           </MarkArray>
@@ -1736,539 +1736,539 @@
             <!-- BaseCount=54 -->
             <BaseRecord index="0">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1200"/>
+                <XCoordinate value="930"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1240"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="961"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="1">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1122"/>
+                <XCoordinate value="870"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1172"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="908"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="2">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1140"/>
+                <XCoordinate value="884"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1204"/>
-                <YCoordinate value="1068"/>
+                <XCoordinate value="933"/>
+                <YCoordinate value="828"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="3">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1242"/>
+                <XCoordinate value="963"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1222"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="947"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="4">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1381"/>
+                <XCoordinate value="1070"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1414"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1096"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="5">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-378"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-293"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1217"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="943"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="6">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-251"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1217"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="943"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="7">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1254"/>
+                <XCoordinate value="972"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1238"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="959"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="8">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1268"/>
+                <XCoordinate value="983"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="956"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="741"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="9">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1220"/>
+                <XCoordinate value="946"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1072"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="831"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="10">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1249"/>
+                <XCoordinate value="968"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1255"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="973"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="11">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1148"/>
+                <XCoordinate value="890"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1176"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="911"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="12">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1143"/>
+                <XCoordinate value="886"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1183"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="917"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="13">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1257"/>
+                <XCoordinate value="974"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1235"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="957"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="14">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1147"/>
+                <XCoordinate value="889"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1187"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="920"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="15">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1252"/>
+                <XCoordinate value="970"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1230"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="953"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="16">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1198"/>
+                <XCoordinate value="928"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1236"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="958"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="17">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1240"/>
+                <XCoordinate value="961"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1218"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="944"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="18">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1208"/>
+                <XCoordinate value="936"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" empty="1"/>
             </BaseRecord>
             <BaseRecord index="19">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1209"/>
+                <XCoordinate value="937"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1255"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="973"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="20">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1209"/>
+                <XCoordinate value="937"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1179"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="914"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="21">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-378"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-293"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1217"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="943"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="22">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-251"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1223"/>
-                <YCoordinate value="1082"/>
+                <XCoordinate value="948"/>
+                <YCoordinate value="839"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="23">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1208"/>
+                <XCoordinate value="936"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1252"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="970"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="24">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1053"/>
+                <XCoordinate value="816"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1141"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="884"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="25">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1403"/>
+                <XCoordinate value="1087"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1403"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1087"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="26">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1235"/>
+                <XCoordinate value="957"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1235"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="957"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="27">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1104"/>
+                <XCoordinate value="856"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1176"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="911"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="28">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1215"/>
+                <XCoordinate value="942"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1329"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1030"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="29">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1272"/>
+                <XCoordinate value="986"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1272"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="986"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="30">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
+                <XCoordinate value="962"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1219"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="945"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="31">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1199"/>
+                <XCoordinate value="929"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="951"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="737"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="32">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1110"/>
+                <XCoordinate value="860"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1208"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="936"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="33">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1240"/>
-                <YCoordinate value="-378"/>
+                <XCoordinate value="961"/>
+                <YCoordinate value="-293"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1206"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="935"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="34">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1240"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="961"/>
+                <YCoordinate value="-251"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1224"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="949"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="35">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1172"/>
+                <XCoordinate value="908"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1234"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="956"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="36">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1218"/>
+                <XCoordinate value="944"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1228"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="952"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="37">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1148"/>
+                <XCoordinate value="890"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1230"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="953"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="38">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1208"/>
+                <XCoordinate value="936"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1208"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="936"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="39">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1268"/>
+                <XCoordinate value="983"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1246"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="966"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="40">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1430"/>
+                <XCoordinate value="1108"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1462"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1133"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="41">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1247"/>
+                <XCoordinate value="966"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1225"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="949"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="42">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1175"/>
-                <YCoordinate value="-378"/>
+                <XCoordinate value="911"/>
+                <YCoordinate value="-293"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1185"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="918"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="43">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1107"/>
+                <XCoordinate value="858"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1211"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="939"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="44">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1148"/>
+                <XCoordinate value="890"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1200"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="930"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="45">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1240"/>
+                <XCoordinate value="961"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1218"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="944"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="46">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-378"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-293"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1219"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="945"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="47">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1241"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="962"/>
+                <YCoordinate value="-251"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1217"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="943"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="48">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1274"/>
+                <XCoordinate value="987"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1250"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="969"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="49">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1298"/>
+                <XCoordinate value="1006"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1298"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1006"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="50">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1030"/>
+                <XCoordinate value="798"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1134"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="879"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="51">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1188"/>
+                <XCoordinate value="921"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1232"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="955"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="52">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1317"/>
-                <YCoordinate value="-322"/>
+                <XCoordinate value="1021"/>
+                <YCoordinate value="-250"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1403"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1087"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
             <BaseRecord index="53">
               <BaseAnchor index="0" Format="1">
-                <XCoordinate value="1383"/>
+                <XCoordinate value="1072"/>
                 <YCoordinate value="0"/>
               </BaseAnchor>
               <BaseAnchor index="1" Format="1">
-                <XCoordinate value="1414"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="1096"/>
+                <YCoordinate value="831"/>
               </BaseAnchor>
             </BaseRecord>
           </BaseArray>
@@ -2306,7 +2306,7 @@
             <Glyph value="thai90"/>
           </Coverage>
           <ValueFormat value="2"/>
-          <Value YPlacement="-300"/>
+          <Value YPlacement="-232"/>
         </SinglePos>
       </Lookup>
       <Lookup index="3">
@@ -2333,170 +2333,170 @@
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai11"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="1">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai11"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="2">
             <!-- PairValueCount=6 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai11"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai12"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai16"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai60"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai93"/>
-              <Value1 XAdvance="20"/>
+              <Value1 XAdvance="16"/>
             </PairValueRecord>
             <PairValueRecord index="5">
               <SecondGlyph value="thai121"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="3">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai93"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="4">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai53"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-62"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai68"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai106"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai116"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai118"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-46"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="5">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai53"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-62"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai68"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai106"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai116"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai118"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-46"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="6">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai53"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-62"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai68"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai106"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai116"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai118"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-46"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="7">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai53"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-62"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai68"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai106"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai116"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai118"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-46"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="8">
             <!-- PairValueCount=5 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai53"/>
-              <Value1 XAdvance="-80"/>
+              <Value1 XAdvance="-62"/>
             </PairValueRecord>
             <PairValueRecord index="1">
               <SecondGlyph value="thai68"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="2">
               <SecondGlyph value="thai106"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
             <PairValueRecord index="3">
               <SecondGlyph value="thai116"/>
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </PairValueRecord>
             <PairValueRecord index="4">
               <SecondGlyph value="thai118"/>
-              <Value1 XAdvance="-60"/>
+              <Value1 XAdvance="-46"/>
             </PairValueRecord>
           </PairSet>
           <PairSet index="9">
             <!-- PairValueCount=1 -->
             <PairValueRecord index="0">
               <SecondGlyph value="thai93"/>
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </PairValueRecord>
           </PairSet>
         </PairPos>
@@ -2562,40 +2562,40 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="1">
-              <Value1 XAdvance="-30"/>
+              <Value1 XAdvance="-23"/>
             </Class2Record>
             <Class2Record index="2">
-              <Value1 XAdvance="-24"/>
+              <Value1 XAdvance="-19"/>
             </Class2Record>
             <Class2Record index="3">
-              <Value1 XAdvance="-22"/>
+              <Value1 XAdvance="-17"/>
             </Class2Record>
             <Class2Record index="4">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </Class2Record>
             <Class2Record index="5">
-              <Value1 XAdvance="-58"/>
+              <Value1 XAdvance="-45"/>
             </Class2Record>
             <Class2Record index="6">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </Class2Record>
             <Class2Record index="7">
-              <Value1 XAdvance="-38"/>
+              <Value1 XAdvance="-29"/>
             </Class2Record>
             <Class2Record index="8">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </Class2Record>
             <Class2Record index="9">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </Class2Record>
             <Class2Record index="10">
-              <Value1 XAdvance="-20"/>
+              <Value1 XAdvance="-16"/>
             </Class2Record>
             <Class2Record index="11">
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="12">
-              <Value1 XAdvance="-12"/>
+              <Value1 XAdvance="-9"/>
             </Class2Record>
           </Class1Record>
           <Class1Record index="1">
@@ -2633,7 +2633,7 @@
               <Value1 XAdvance="0"/>
             </Class2Record>
             <Class2Record index="11">
-              <Value1 XAdvance="-40"/>
+              <Value1 XAdvance="-31"/>
             </Class2Record>
             <Class2Record index="12">
               <Value1 XAdvance="0"/>
@@ -2670,57 +2670,57 @@
             <MarkRecord index="0">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-70"/>
+                <XCoordinate value="-54"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="1">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-112"/>
+                <XCoordinate value="-87"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="2">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="3">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-162"/>
-                <YCoordinate value="-324"/>
+                <XCoordinate value="-126"/>
+                <YCoordinate value="-251"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="4">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="5">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-162"/>
-                <YCoordinate value="-326"/>
+                <XCoordinate value="-126"/>
+                <YCoordinate value="-253"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="6">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
+                <XCoordinate value="-138"/>
                 <YCoordinate value="0"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="7">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-160"/>
-                <YCoordinate value="-326"/>
+                <XCoordinate value="-124"/>
+                <YCoordinate value="-253"/>
               </MarkAnchor>
             </MarkRecord>
           </Mark1Array>
@@ -2728,38 +2728,38 @@
             <!-- Mark2Count=6 -->
             <Mark2Record index="0">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="-372"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="-288"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="1">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-160"/>
-                <YCoordinate value="-686"/>
+                <XCoordinate value="-124"/>
+                <YCoordinate value="-532"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="2">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="-542"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="-420"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="3">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-162"/>
-                <YCoordinate value="-846"/>
+                <XCoordinate value="-126"/>
+                <YCoordinate value="-656"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="4">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="-530"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="-411"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="5">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-160"/>
-                <YCoordinate value="-846"/>
+                <XCoordinate value="-124"/>
+                <YCoordinate value="-656"/>
               </Mark2Anchor>
             </Mark2Record>
           </Mark2Array>
@@ -2841,211 +2841,211 @@
             <MarkRecord index="0">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="1">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="2">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="3">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="4">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="5">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="6">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="7">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-452"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-350"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="8">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="9">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1074"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="832"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="10">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="11">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="12">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="13">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="14">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="15">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="16">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="17">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-456"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-353"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="18">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="19">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="20">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="21">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="22">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="23">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="24">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="25">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-452"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-350"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="26">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="27">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-570"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-442"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="28">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </MarkAnchor>
             </MarkRecord>
             <MarkRecord index="29">
               <Class value="0"/>
               <MarkAnchor Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1072"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="831"/>
               </MarkAnchor>
             </MarkRecord>
           </Mark1Array>
@@ -3053,182 +3053,182 @@
             <!-- Mark2Count=30 -->
             <Mark2Record index="0">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-320"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-248"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="1">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-608"/>
-                <YCoordinate value="1688"/>
+                <XCoordinate value="-471"/>
+                <YCoordinate value="1308"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="2">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="2018"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1564"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="3">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="4">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-512"/>
-                <YCoordinate value="1688"/>
+                <XCoordinate value="-397"/>
+                <YCoordinate value="1308"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="5">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="2018"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1564"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="6">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-118"/>
-                <YCoordinate value="1430"/>
+                <XCoordinate value="-91"/>
+                <YCoordinate value="1108"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="7">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-552"/>
-                <YCoordinate value="1464"/>
+                <XCoordinate value="-428"/>
+                <YCoordinate value="1135"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="8">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-384"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-298"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="9">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-556"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-431"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="10">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="2018"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1564"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="11">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-400"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-310"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="12">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-680"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-527"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="13">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="2018"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1564"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="14">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-392"/>
-                <YCoordinate value="1690"/>
+                <XCoordinate value="-304"/>
+                <YCoordinate value="1310"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="15">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-634"/>
-                <YCoordinate value="1648"/>
+                <XCoordinate value="-491"/>
+                <YCoordinate value="1277"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="16">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-236"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-183"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="17">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-588"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-456"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="18">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1426"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1105"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="19">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1426"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="1105"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="20">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="21">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="22">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-236"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-183"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="23">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-454"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-352"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="24">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-308"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-239"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="25">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-574"/>
-                <YCoordinate value="1544"/>
+                <XCoordinate value="-445"/>
+                <YCoordinate value="1197"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="26">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-216"/>
-                <YCoordinate value="1542"/>
+                <XCoordinate value="-167"/>
+                <YCoordinate value="1195"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="27">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-608"/>
-                <YCoordinate value="1434"/>
+                <XCoordinate value="-471"/>
+                <YCoordinate value="1111"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="28">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-178"/>
-                <YCoordinate value="2020"/>
+                <XCoordinate value="-138"/>
+                <YCoordinate value="1566"/>
               </Mark2Anchor>
             </Mark2Record>
             <Mark2Record index="29">
               <Mark2Anchor index="0" Format="1">
-                <XCoordinate value="-210"/>
-                <YCoordinate value="1532"/>
+                <XCoordinate value="-163"/>
+                <YCoordinate value="1187"/>
               </Mark2Anchor>
             </Mark2Record>
           </Mark2Array>

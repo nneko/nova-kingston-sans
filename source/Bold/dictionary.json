@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
+  "version": "2.1.0",
   "FullName": "Nova Kingston Sans Bold",
   "FamilyName": "Nova Kingston Sans",
   "Weight": "Bold",
@@ -13,9 +13,9 @@
   ],
   "FontBBox": [
     0,
-    -1475,
-    1788,
-    4965
+    -1593,
+    1931,
+    5362
   ],
   "FontName": "NovaKingstonSans-Bold"
 }

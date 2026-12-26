@@ -18,6 +18,56 @@ import pinches
 
 
 class Controls(unittest.TestCase):
+    def test_grid_and_height_boundaries(self):
+        import design_metrics as m
+        m.check_height('Monospace','x',2000,-.009,1020.009)
+        m.check_height('Regular','H',2000,0,1576.8)
+        for value in (1020.02,1019.98,float('nan')):
+            with self.assertRaisesRegex(AssertionError,'U\\+0078'):
+                m.check_height('Monospace','x',2000,0,value)
+        with self.assertRaises(ValueError):
+            m.check_height('Monospace','x',2048,0,1020)
+        m.check_cell('li',1240,0,0)
+        for values in [(1239,0,0),(1241,0,0),(1240,1,0),(1240,0,-1)]:
+            with self.assertRaises(AssertionError):
+                m.check_cell('li',*values)
+        self.assertTrue(m.clearance_ok(63.98,2000,True))
+        self.assertFalse(m.clearance_ok(63.979,2000,True))
+        self.assertFalse(m.clearance_ok(-.001,14,True))
+        self.assertFalse(m.clearance_ok(float('nan'),12,False))
+
+    def test_stem_and_circular_bowl(self):
+        from design_rules import weight_band, mono_masters
+        from roundness import check_circle
+        weight_band(186.446,186.446)
+        for width in (160,210):
+            with self.assertRaises(AssertionError):
+                weight_band(width,186.446)
+        bowl=list(mono_masters()['o'])
+        check_circle(bowl,620,318.81943)
+        op,pts=bowl[1]
+        x,y=pts[0]
+        bowl[1]=(op,((x+1,y),)+pts[1:])
+        with self.assertRaises(AssertionError):
+            check_circle(bowl,620,318.81943)
+
+    def test_evidence_precision(self):
+        from geometry_inventory import reconcile, _SITE, _ATTRIBUTION
+        site=list(_SITE)
+        approved=site.copy()
+        approved[3]='(30, 0.782)'
+        self.assertEqual(reconcile(site),approved)
+        self.assertEqual(reconcile(site+[_ATTRIBUTION]),approved+[_ATTRIBUTION])
+        for index,value in enumerate(['other','letters740','pinch','(30, 0.783)','1','29','shallow corner']):
+            changed=site.copy()
+            changed[index]=value
+            self.assertEqual(reconcile(changed),changed)
+            self.assertNotEqual(reconcile(changed),approved)
+        self.assertNotEqual(reconcile(site+['other']),approved+[_ATTRIBUTION])
+        with self.assertRaises(ValueError):
+            inventory(io.StringIO('Face,Glyph,Indicator,Detail,Contour,Edge,Classification\n'
+                                  'face,g,kink,d,0,1,x,extra\n'),['face'])
+
     def test_cubic_loop(self):
         from curve_review import loop
         for z in (1,1j,-1,-1j):

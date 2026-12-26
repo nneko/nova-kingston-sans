@@ -55,26 +55,26 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1000" lsb="0"/>
-    <mtx name="outlined117974" width="1664" lsb="117"/>
-    <mtx name="outlined117975" width="1398" lsb="118"/>
-    <mtx name="outlined117978" width="1256" lsb="118"/>
-    <mtx name="outlined117979" width="1226" lsb="118"/>
-    <mtx name="outlined117981" width="1512" lsb="118"/>
-    <mtx name="outlined117982" width="512" lsb="118"/>
-    <mtx name="outlined117983" width="830" lsb="117"/>
-    <mtx name="outlined117985" width="1230" lsb="118"/>
-    <mtx name="outlined117986" width="1710" lsb="123"/>
-    <mtx name="outlined117987" width="1470" lsb="118"/>
-    <mtx name="outlined117988" width="1780" lsb="118"/>
-    <mtx name="outlined117989" width="1368" lsb="121"/>
-    <mtx name="outlined117990" width="1706" lsb="118"/>
-    <mtx name="outlined117993" width="1548" lsb="117"/>
-    <mtx name="outlined117996" width="1876" lsb="118"/>
-    <mtx name="outlined117997" width="1468" lsb="118"/>
-    <mtx name="outlined118000" width="1304" lsb="103"/>
-    <mtx name="outlined118007" width="1304" lsb="80"/>
-    <mtx name="outlined118008" width="1304" lsb="103"/>
+    <mtx name=".notdef" width="1080" lsb="0"/>
+    <mtx name="outlined117974" width="1797" lsb="126"/>
+    <mtx name="outlined117975" width="1510" lsb="127"/>
+    <mtx name="outlined117978" width="1356" lsb="127"/>
+    <mtx name="outlined117979" width="1324" lsb="127"/>
+    <mtx name="outlined117981" width="1633" lsb="127"/>
+    <mtx name="outlined117982" width="553" lsb="127"/>
+    <mtx name="outlined117983" width="896" lsb="126"/>
+    <mtx name="outlined117985" width="1328" lsb="127"/>
+    <mtx name="outlined117986" width="1847" lsb="133"/>
+    <mtx name="outlined117987" width="1588" lsb="127"/>
+    <mtx name="outlined117988" width="1922" lsb="127"/>
+    <mtx name="outlined117989" width="1477" lsb="131"/>
+    <mtx name="outlined117990" width="1842" lsb="127"/>
+    <mtx name="outlined117993" width="1672" lsb="126"/>
+    <mtx name="outlined117996" width="2026" lsb="127"/>
+    <mtx name="outlined117997" width="1585" lsb="127"/>
+    <mtx name="outlined118000" width="1408" lsb="111"/>
+    <mtx name="outlined118007" width="1408" lsb="86"/>
+    <mtx name="outlined118008" width="1408" lsb="111"/>
   </hmtx>
 
 </ttFont>

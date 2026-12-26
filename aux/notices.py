@@ -1,10 +1,11 @@
 """Publish the expanded desktop set and the notices for each format."""
 from pathlib import Path
 import json
-import filecmp
-import os
 import shutil
+import os
 from tempfile import TemporaryDirectory
+from incremental import ensure, signature
+from nks_jobs import ordered
 
 
 def notice(name):
@@ -24,21 +25,26 @@ def stems():
 def notices(folder, readme):
     shutil.copyfile("LICENSE", folder / "LICENSE")
     shutil.copyfile(notice(readme), folder / "README.txt")
-    shutil.copytree("source/licences", folder / "licences", dirs_exist_ok=True)
+    shutil.copytree("resources/licences", folder / "licences", dirs_exist_ok=True)
     shutil.copyfile("source/SOURCES.md", folder / "SOURCES.md")
     shutil.copyfile("UNICODE-LICENSE.txt", folder / "UNICODE-LICENSE.txt")
 
 
+DEST = Path("build/opentype")
+
+
+def publish(stem):
+    src = Path("build/expanded", stem + ".otf")
+    dst = DEST / src.name
+    def write():
+        with TemporaryDirectory(dir=DEST) as folder:
+            staged = Path(folder, src.name)
+            shutil.copyfile(src, staged)
+            os.replace(staged, dst)
+    ensure(dst, signature([src]), write)
+
+
 if __name__ == "__main__":
-    dest = Path("build/opentype")
-    dest.mkdir(parents=True, exist_ok=True)
-    with TemporaryDirectory(dir=dest) as staging:
-        for stem in stems():
-            name = stem + ".otf"
-            tmp = Path(staging) / name
-            source = Path("build/expanded") / name
-            if (dest / name).is_file() and filecmp.cmp(source, dest / name, shallow=False):
-                continue
-            shutil.copyfile(source, tmp)
-            os.replace(tmp, dest / name)
-    notices(dest, "README.txt")
+    DEST.mkdir(parents=True, exist_ok=True)
+    list(ordered(publish, stems()))
+    notices(DEST, "README.txt")

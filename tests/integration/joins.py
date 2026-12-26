@@ -8,6 +8,7 @@ from fontTools.pens.recordingPen import RecordingPen
 from axis import curvatures
 
 
+from design_rules import design_units
 def scan(commands):
     for kind, point, _, _ in curvatures(commands):
         yield kind, point
@@ -51,10 +52,10 @@ def audit(root):
             gid = font.get_nominal_glyph(code)
             assert gid is not None
             font.draw_glyph_with_pen(gid,pen)
-            for kind,(x,y) in scan(pen.value):
+            for kind,(x,y) in scan(design_units(pen.value,style,code)):
                 if kind=='reverse' and style in ('SemiBold','Bold') and chr(code) in 'KĶǨƘＫ':
                     from capital_curves import round_tip
-                    if round_tip(pen.value,(x,y),style):
+                    if round_tip(design_units(pen.value,style,code),(x,y),style):
                         continue
                 yield style,sheet,f'U+{code:04X}',kind,round(x,1),round(y,1)
         print(style,len(sheets),'join scans',flush=True)

@@ -1,0 +1,322 @@
+{
+  "NovaKingstonSans-Bold": [
+    1863,
+    "6878cca46d2ce26c42a32e09f88f7f3b27ddc4190fb1fe22844edc9e2e0a2060"
+  ],
+  "NovaKingstonSans-Italic": [
+    2148,
+    "ec3974f88dbcebc4487a88d4f1f63f22349e55acded7d5cf93100b4b5029f50e"
+  ],
+  "NovaKingstonSans-Monospace": [
+    1726,
+    "f0744743c360c6295fcfee9cc29c78e8a5958bc577c3525c46c47e4b946914bc"
+  ],
+  "NovaKingstonSans-Regular": [
+    2113,
+    "bf5f6483d2902da7fef048958bf0e4fd5c794ffa573e38b55468ed643cd8c2cc"
+  ],
+  "NovaKingstonSans-SemiBold": [
+    1887,
+    "c2bd470100bfb4d92dc8a59c61ff4c735f1243b106e509e313ad302c2fef8cb2"
+  ],
+  "NovaKingstonSansExtendedAfrican-Bold": [
+    740,
+    "97cbb9cd629b885bdef5647e68853a8204cfca1283fd82b0ce5ad2996d6bf118"
+  ],
+  "NovaKingstonSansExtendedAfrican-Italic": [
+    664,
+    "18dd1c706445d526afee161cc662ae993d23963477c7b882829a72b5ca8458e3"
+  ],
+  "NovaKingstonSansExtendedAfrican-Monospace": [
+    695,
+    "e2dd2fe3a215ff68a1c16a84bcf69e99602b4476de8c7b8a1813e06925d05bb3"
+  ],
+  "NovaKingstonSansExtendedAfrican-Regular": [
+    678,
+    "a72edb51c2992d5a147c0fdfb465461a92d4ee33f973c25e90e69eccbc255f19"
+  ],
+  "NovaKingstonSansExtendedAfrican-SemiBold": [
+    917,
+    "11b7c13c512d030617ed34f380344c593c7aeb5124149d1f4089036c97e79f47"
+  ],
+  "NovaKingstonSansExtendedAmerican-Bold": [
+    317,
+    "2c9629ec3392a8a805286e757d8949838a8a34ee19a056a2c9c33cc3151a9fd1"
+  ],
+  "NovaKingstonSansExtendedAmerican-Italic": [
+    310,
+    "e73d5f3ed6259e7e134799ff16fc0ebb5c14d09ca44b6b780e189476b77d77c3"
+  ],
+  "NovaKingstonSansExtendedAmerican-Monospace": [
+    304,
+    "b54aa626358db898971607836acbf1f7feb88458d0af5c32c0d8269c85e1ea97"
+  ],
+  "NovaKingstonSansExtendedAmerican-Regular": [
+    329,
+    "e148b6a97f9b8e3d5ce3c9319164fb9fbf1082b71508e4d26f5b047b454f7648"
+  ],
+  "NovaKingstonSansExtendedAmerican-SemiBold": [
+    332,
+    "4202b1fbd4ea226242b23dd1a2b85b4ae640b0402b3f8adc69b83c31f31aba38"
+  ],
+  "NovaKingstonSansExtendedAsian-Bold": [
+    52118,
+    "9324262f3482ea425ae461f362b8fe68110b52d8e26f3bc0c1d731370bbdb229"
+  ],
+  "NovaKingstonSansExtendedAsian-Italic": [
+    70803,
+    "8d0e3e7957d1f119f4893c83fa70d63e53d2a021b3b39809ceb0b04b82bd4f69"
+  ],
+  "NovaKingstonSansExtendedAsian-Monospace": [
+    48809,
+    "287b3938f53f298eac412bd4b9d5c8042d9bddf367d26d31ed82824bbad4cc71"
+  ],
+  "NovaKingstonSansExtendedAsian-Regular": [
+    70026,
+    "694390a81b3ca13c83f67676824cc072c3b4075600fb8c62e6138553e3d11ffc"
+  ],
+  "NovaKingstonSansExtendedAsian-SemiBold": [
+    55615,
+    "a93a0f9b77839056596b674fed05957a88828796ad4abf5ea6afd9a464ecd43d"
+  ],
+  "NovaKingstonSansExtendedCaucasus-Bold": [
+    607,
+    "61b2e90fa1ecfea4bdf2444b210cc663fbb3d2cfdc6288d0f28031be2013984c"
+  ],
+  "NovaKingstonSansExtendedCaucasus-Italic": [
+    500,
+    "2b0fd8edaf81cd78bcca8433078c7a193546422938643d97f75824393275c91f"
+  ],
+  "NovaKingstonSansExtendedCaucasus-Monospace": [
+    464,
+    "982ef9a57334386157bac47ee02447b3f5a8e9af166dee5bc4a2076ede759d3e"
+  ],
+  "NovaKingstonSansExtendedCaucasus-Regular": [
+    497,
+    "f0ee65e501f7e1fbaee9b4aa7d9703756e34fddf8ee3b9751a43292408e5b64b"
+  ],
+  "NovaKingstonSansExtendedCaucasus-SemiBold": [
+    558,
+    "0d45fce3d8b0ace3c8c2662af2589198f228b786eee07e79794f1d897a85d589"
+  ],
+  "NovaKingstonSansExtendedEthiopic-Bold": [
+    110,
+    "03af912920a1550387372b510780333b3a4ee8526fbf5e74c0834f5ceeced8d6"
+  ],
+  "NovaKingstonSansExtendedEthiopic-Italic": [
+    97,
+    "3a26861da7a2afde4f03acf9dbced77c06f2de3447b7e8faa640d81510cd6519"
+  ],
+  "NovaKingstonSansExtendedEthiopic-Monospace": [
+    88,
+    "c1aaa61cb18954b3bee3016a40a5f5544d1e0205153257d281195197bf334745"
+  ],
+  "NovaKingstonSansExtendedEthiopic-Regular": [
+    94,
+    "b6758ef0c542e31e440e839b958901a95ca7ab6f694fdfc7e7d2ff8f6218167b"
+  ],
+  "NovaKingstonSansExtendedEthiopic-SemiBold": [
+    111,
+    "2b5fc4f64235ebe0bd79030588e2eb76fb8d075df11452fd3551a343f7663e50"
+  ],
+  "NovaKingstonSansExtendedHanOne-Bold": [
+    50536,
+    "ce1fcfdfd2f33456be71b5baade567a079c15cff0598bb1de7e742e186ba3ba8"
+  ],
+  "NovaKingstonSansExtendedHanOne-Italic": [
+    73552,
+    "3b6b9ecc2c884ef5e194fd2ba3fa70190f5952afa9411242f88169b11a0ccae5"
+  ],
+  "NovaKingstonSansExtendedHanOne-Monospace": [
+    68098,
+    "b3549bc83054bf6b6e4ca927aad69da96dde8442100254446dfbec4c87319d0f"
+  ],
+  "NovaKingstonSansExtendedHanOne-Regular": [
+    75990,
+    "d4b778f496ebd60c7f9b74a048631c940f044028adad29d0dade3d1edbfced15"
+  ],
+  "NovaKingstonSansExtendedHanOne-SemiBold": [
+    49705,
+    "97a1c6623f1bec22dbca5901865a8afa3d9a00c8094b079ad243b9ba565dd089"
+  ],
+  "NovaKingstonSansExtendedHanTwo-Bold": [
+    45047,
+    "de543118664c1554170b97edbbf488927ff531b07edf738d381efaba95f342f7"
+  ],
+  "NovaKingstonSansExtendedHanTwo-Italic": [
+    64834,
+    "b5d193c62822a11b191cac811827ff07c4b552b903f0c8b67ab4f20938b1e930"
+  ],
+  "NovaKingstonSansExtendedHanTwo-Monospace": [
+    59694,
+    "5ecf84065d9e0e9594ebf792f0d29bc78c3678672b6e174351927f9ecf8642ce"
+  ],
+  "NovaKingstonSansExtendedHanTwo-Regular": [
+    67052,
+    "bd6625cfa58e4b878460260a701eea8cb2614b3a6bd2c8b3e71d7ece6e8cb435"
+  ],
+  "NovaKingstonSansExtendedHanTwo-SemiBold": [
+    44388,
+    "b1a0710dfd01407d0189f6db1db1b684a00292abea6fb3b850eb5d90120d8cb1"
+  ],
+  "NovaKingstonSansExtendedHistoric-Bold": [
+    16727,
+    "16aff5b30b50608ca9ab8cd672bd3ccd6f50dfaaeab32080deaacc1f8c56a81c"
+  ],
+  "NovaKingstonSansExtendedHistoric-Italic": [
+    17274,
+    "9af568676ac054cd7626c129f51f6223facef8eade6a94ca01fdb94c359256b6"
+  ],
+  "NovaKingstonSansExtendedHistoric-Monospace": [
+    13891,
+    "f217d47b33fe78e21d21bfbdd0de7e9656eee07ef31b278f9dfba75d32a63ad6"
+  ],
+  "NovaKingstonSansExtendedHistoric-Regular": [
+    17845,
+    "68a1dad23f741e14521793c7cd7b39e164f89a7f6f670e7e8461b866ec559de3"
+  ],
+  "NovaKingstonSansExtendedHistoric-SemiBold": [
+    16801,
+    "ae0962103038d633d9eb3f9568169d9f9527b9a9a05535e688b011748a47c50e"
+  ],
+  "NovaKingstonSansExtendedIndic-Bold": [
+    908,
+    "12b6febecdf33d81c32b4ade82baf6ac33d45587bf5e96f19f72f0e965c1066e"
+  ],
+  "NovaKingstonSansExtendedIndic-Italic": [
+    993,
+    "bfd26934d87b313e21127992ff52df38086875aa3dd3063b2c3429770b3cf6ca"
+  ],
+  "NovaKingstonSansExtendedIndic-Monospace": [
+    1117,
+    "b06b860ec3febc556f3cb03c145977eaf7dceb2de77ef1bcb63fc25fdcafc892"
+  ],
+  "NovaKingstonSansExtendedIndic-Regular": [
+    1022,
+    "a731e46dce45a74fac42d029f7c9d1988d7f3f77f33519485b21800b018fdf76"
+  ],
+  "NovaKingstonSansExtendedIndic-SemiBold": [
+    904,
+    "b6344885b67b990455f99ca614245d353773c69ad12b9ba17ced072449fcc113"
+  ],
+  "NovaKingstonSansExtendedLetters-Bold": [
+    694,
+    "bb8d27625e9d10b175c713a8fd2c1695106df8feeb2c28983bcf66a356cc66e6"
+  ],
+  "NovaKingstonSansExtendedLetters-Italic": [
+    747,
+    "667d97ecd868e22435347a7c9d083aa7578f2849364cb1252e668213add7fb28"
+  ],
+  "NovaKingstonSansExtendedLetters-Monospace": [
+    810,
+    "3643b3f39f7b2d23eb94d9c9df037c1f39ef7d985e025111bbe300cb81f703d8"
+  ],
+  "NovaKingstonSansExtendedLetters-Regular": [
+    736,
+    "baad963adf09bfe4f137d0570ed49ffc6d0e4b17ac1602d0b77b8cfda5042220"
+  ],
+  "NovaKingstonSansExtendedLetters-SemiBold": [
+    669,
+    "ceffc2d18594bb06a85bd8a5931acc24bc9c043572f82d1f0fd8633eab605966"
+  ],
+  "NovaKingstonSansExtendedMathematics-Bold": [
+    1645,
+    "0d48f79992cca4d46d115441e7d67f83715cabdf1d9f027db46719a5fbdf1bb7"
+  ],
+  "NovaKingstonSansExtendedMathematics-Italic": [
+    1749,
+    "8f23a49dd34d627c9fa5b4ed5f6529943afc668d227aef7c81c529d153e56d3b"
+  ],
+  "NovaKingstonSansExtendedMathematics-Monospace": [
+    1572,
+    "1fe966470d1da7a0c9d6de7915c2ad2dce1f943b6ddabbc25bb122b2be4e9498"
+  ],
+  "NovaKingstonSansExtendedMathematics-Regular": [
+    1756,
+    "fda6acdbe92765ab185799ba4d11b0ea33aaa71fe7a3f5014bb80859bf36541a"
+  ],
+  "NovaKingstonSansExtendedMathematics-SemiBold": [
+    1670,
+    "2a335b9bca965a92dfcf4bb75520263663924a3fe962573c1973dd1ce111b676"
+  ],
+  "NovaKingstonSansExtendedSigns-Bold": [
+    5950,
+    "afe09ebd63e463046092112e490cef0b1cf6d7e211a75ae29a890c3731f7a66a"
+  ],
+  "NovaKingstonSansExtendedSigns-Italic": [
+    7034,
+    "67a12c2c025bb5c4e142b60d77a986c30c643298a9270c6c1e018b942ee1652e"
+  ],
+  "NovaKingstonSansExtendedSigns-Monospace": [
+    5886,
+    "88f8e98ac36cda25ce3ac55dde643ee519725b52c3cffd19b307605157d34422"
+  ],
+  "NovaKingstonSansExtendedSigns-Regular": [
+    6971,
+    "d0760b2b87ee2a725a848a59507fb85cc4bba0460861f254eea5157b3a9a388f"
+  ],
+  "NovaKingstonSansExtendedSigns-SemiBold": [
+    5962,
+    "a84bd51ab10ea67372a1323c0594610f76cbbaba8bae1a26bf81cb410d6a4b39"
+  ],
+  "NovaKingstonSansExtendedSouth-Bold": [
+    1676,
+    "167b43a5c54c671fc55bac237aa845796331b53a3d326f49ced02753d3eb9f3f"
+  ],
+  "NovaKingstonSansExtendedSouth-Italic": [
+    1665,
+    "63d4c896c14cc1bc3136f5eb8f6a2d22927adcc764bf85e707d3133958b69a6c"
+  ],
+  "NovaKingstonSansExtendedSouth-Monospace": [
+    2395,
+    "229654507448727bc52450980b19a0ee7ed474438989e0fed572cd4368e51258"
+  ],
+  "NovaKingstonSansExtendedSouth-Regular": [
+    1706,
+    "6959e344aee9e54601172f44dc3f353cf42c7cf636f8f2207fe454f827a97f2d"
+  ],
+  "NovaKingstonSansExtendedSouth-SemiBold": [
+    1800,
+    "076d51e05d3eb820de5ed8452df453d0bbef3d43cd3cb78148b18068b8cdb025"
+  ],
+  "NovaKingstonSansExtendedSoutheast-Bold": [
+    3532,
+    "2dfc3820a1cb562529e76fa9bd095b0e8dc2a0494651662c64f97195424d6413"
+  ],
+  "NovaKingstonSansExtendedSoutheast-Italic": [
+    3752,
+    "daa074b4aedb9f275ad2658af27157b863cf29eea6fa20722fa95367670f9aa6"
+  ],
+  "NovaKingstonSansExtendedSoutheast-Monospace": [
+    3504,
+    "a4b7dd0cf185cf2d142dfa9c80acfacf0789418822742f0588a8f967c7b1a203"
+  ],
+  "NovaKingstonSansExtendedSoutheast-Regular": [
+    3871,
+    "6fd4e86a2794f9eba113f262a8150fd99d889deab9a390cba9b838dc5f061af8"
+  ],
+  "NovaKingstonSansExtendedSoutheast-SemiBold": [
+    3689,
+    "aa8e4e5dbe19e91bcdf833e93fd0e42ed09d27538b4c21f439a21378275c5473"
+  ],
+  "NovaKingstonSansExtendedSymbols-Bold": [
+    54,
+    "fdc635be45a02134be6e99112a83adbc51e4f5ee35bcf85aef11ffa12f54d45d"
+  ],
+  "NovaKingstonSansExtendedSymbols-Italic": [
+    46,
+    "9b3f743b2603ba31b0405683b29abff2b1cccfed4f6054a87bb676feab5d63f2"
+  ],
+  "NovaKingstonSansExtendedSymbols-Monospace": [
+    46,
+    "7bfa101de94c5d0f85a4693d71d499aa01318cebddb1cf90fdaa8f3d0f8af8d3"
+  ],
+  "NovaKingstonSansExtendedSymbols-Regular": [
+    47,
+    "7c7e4cdd76d3cd451867c57fcaa5b68acff6fe3cf1a4c309f5e30649806d451a"
+  ],
+  "NovaKingstonSansExtendedSymbols-SemiBold": [
+    44,
+    "8cdcfb19d101110bf024405d1f8e53c2d94a9e1b8c1d4557bde80bd24cc89e37"
+  ]
+}

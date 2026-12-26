@@ -94,20 +94,38 @@ limits = {
  'Numerals': (.005, .005, .01, .01),
  'Punctuation': (.005, .005, .01, .01),
 }
+# The previous release remains the comparator for all unchanged cohorts.
+revised=json.loads(Path('tests/fixtures/optical-2.1.0.json').read_text())
+def check_extended(rows):
+ pins=json.loads(Path('tests/fixtures/mono-extended-2.1.0.json').read_text())
+ measured={k:float(r['Risk']) for k,r in rows.items() if r['Group']=='Latin-Extended' and r['Risk']}
+ assert measured.keys()==pins.keys() and len(pins)==654
+ for code,base in pins.items():
+  # Apply the strictest cohort margin to each letter independently.
+  assert 0<=measured[code]<=base+limits['Latin-Extended'][0],(code,measured[code],base)
 def benchmark(style, actual, reference):
  assert actual.keys()==reference.keys(),style
  for cohort,values in actual.items():
-  prior=reference[cohort]
+  previous=reference[cohort]
+  prior=revised.get(style+'/'+cohort,previous)
+  assert values[0]==previous[0]==prior[0]
+  if prior!=previous:
+   print(style,cohort,'risk delta from 2.0.1',[round(x-y,5) for x,y in zip(values[1:],previous[1:])])
   if cohort not in limits:
    assert values==prior,(style,cohort,values,prior)
    continue
   assert len(values)==len(prior)==5 and values[0]==prior[0],(style,cohort)
   assert 0<=values[1]<=values[2]<=values[3]<=values[4],(style,cohort,values)
   for percentile,current,base,margin in zip((50,90,95,99),values[1:],prior[1:],limits[cohort]):
-   if current>base+margin:
-    raise ValueError((style,cohort,percentile,current,base,margin))
+   # Never give a passing percentile additional headroom. Only an
+   # approved design shift beyond the old ceiling needs a new origin.
+   old_ceiling=previous[(50,90,95,99).index(percentile)+1]+margin
+   ceiling=min(old_ceiling,base+margin) if base<=old_ceiling else base+min(margin,.0005)
+   if current>ceiling:
+    raise ValueError((style,cohort,percentile,current,ceiling))
   print(style,cohort,'risk delta', [round(x-y,5) for x,y in zip(values[1:],prior[1:])])
 
+check_extended(ds[styles.index('Monospace')])
 for style in styles:
  actual=json.loads((v/'balance'/(style+'-summary.json')).read_text())
  benchmark(style,actual,expected[style])

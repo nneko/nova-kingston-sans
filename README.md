@@ -1,6 +1,6 @@
 ![Nova Kingston Sans with extended Latin, Greek, Cyrillic, Arabic, Hebrew, Tamil, Thai, Japanese, Han and Korean samples](docs/banner.svg)
 
-# Nova Kingston Sans 2.0.1
+# Nova Kingston Sans 2.1.0
 
 **Nova Kingston Sans gives everyday lettering a new voice.**
 
@@ -10,7 +10,7 @@ Designed as a system typeface, the family pairs open counters with even spacing 
 
 Nova Kingston Sans grew out of the n-os project, drawing its earliest inspiration from the project’s wordmark.
 
-[In practice](#nova-kingston-sans-in-practice) · [Download](#download-nova-kingston-sans-200) · [Coverage](#family-and-coverage) · [Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](#licensing-and-attribution)
+[In practice](#nova-kingston-sans-in-practice) · [Download](#download-nova-kingston-sans-210) · [Coverage](#family-and-coverage) · [Build instructions](docs/Build.md) · [Design specification](docs/Specification.html) · [Validation manifest](tests/manifest.csv) · [Licence](#licensing-and-attribution)
 
 ## Nova Kingston Sans in practice
 
@@ -20,7 +20,7 @@ Nova Kingston Sans grew out of the n-os project, drawing its earliest inspiratio
 | --- | --- |
 | [![Growing in Colour with a smiling child painted in daylight colours](docs/samples/growing-light.svg)](docs/samples/growing-light.svg) | [![Growing in Colour with the same portrait in blue, violet and crimson](docs/samples/growing-dark.svg)](docs/samples/growing-dark.svg) |
 
-*Growing in Colour* pairs the same portrait with two kinds of light. Bold and SemiBold fill the same width at different sizes, keeping the natural spacing of both lines. In the invitation below the portrait, a single italic *a* picks up the colour of the second line.
+*Growing in Colour* pairs the same portrait of Nala with two kinds of light. Bold and SemiBold fill the same width at different sizes, keeping the natural spacing of both lines. In the invitation below the portrait, a single italic *a* picks up the colour of the second line.
 
 ### Kingston After Dark
 
@@ -30,15 +30,25 @@ The *Kingston After Dark* concert poster takes a different approach to matching 
 
 ### On screen
 
-The same concert moves from the waterfront to the n-os music player and the Island Radio website.
+*Needle Drop* brings a collection of Jamaican singles to Island Radio and the n-os player.
 
 **Music player.** In light and dark mode, Bold brings the current track forward. Regular carries the queue, and Monospace keeps the playback times aligned as the seconds change.
 
-[![Light and dark n-os music players showing Harbour Lights and the next two tracks](docs/samples/player.svg)](docs/samples/player.svg)
+[![Light and dark n-os music players showing Needle Drop and the next two tracks](docs/samples/player.svg)](docs/samples/player.svg)
 
-**Island Radio.** The curved arm of the **K** and the arched crossbar of the **A** stand out in the headline. The same family sets the navigation, programme description and schedule.
+**Island Radio.** The stacked title echoes the rounded forms of a record and its label. The same family sets the navigation, programme description and schedule.
 
-[![Island Radio home page with a Kingston After Dark headline beside a sunset over the harbour](docs/samples/radio.svg)](docs/samples/radio.svg)
+[![Island Radio home page with Needle Drop beside a vinyl record on a colourful sleeve](docs/samples/radio.svg)](docs/samples/radio.svg)
+
+### In the editor and terminal
+
+**Nova Kingston** is the umbrella name for our typefaces. **Nova Kingston Sans** is the sans serif family. In compact interfaces, **Nova Kingston Sans Mono** is the short label for its Monospace style. To select it in an application, look for Monospace in the Nova Kingston Sans family.
+
+The editor shows the Swift code that formats track times. The terminal lines up each title, duration and playback state. Both use the same 1,240-unit grid. Look at the base of **i** and the curved foot of **l** in *public*.
+
+[![Swift editor showing a track and its duration in Nova Kingston Sans Mono](docs/samples/editor.svg)](docs/samples/editor.svg)
+
+[![Terminal showing the Island Radio queue and volume in aligned columns](docs/samples/terminal.svg)](docs/samples/terminal.svg)
 
 **Using the samples** — You can use the fonts commercially in your own designs. The [gallery artwork licence](docs/samples/LICENSE.txt) allows noncommercial sharing and adaptation of the mockups, posters and embedded images. Commercial reuse of the artwork requires prior written permission.
 
@@ -49,6 +59,8 @@ The same concert moves from the waterfront to the n-os music player and the Isla
 Look at **Kingston**. The two **n**’s carry the beat. Between them, the **g** swings below the baseline and the **s** curls back on itself. Broad capitals give a dance poster presence across the street. At reading size, rounded terminals and open counters bring warmth and clarity to a line of text.
 
 Regular, SemiBold, Bold, Italic and Monospace share a common design. In **BANK**, the nearly level waist of B leads into the arch of A. The diagonal of N sweeps down to the right and the upper arm of K answers it in the opposite direction.
+
+The [readability guide](docs/Specification.html#readability) illustrates the proportional scale, fixed grid and centred delimiters. The [construction diagrams](docs/Specification.html#drawing) show how the arches and diagonals meet.
 
 ### Four influences in the lettering
 
@@ -62,18 +74,24 @@ The distinctive arches of the [**Panama Country Brand**](https://panama.pa/en/br
 
 ## Use the fonts
 
-### Changes in 2.0.1
+### Changes in 2.1.0
 
-This patch smooths the cedilla joins in Ţ and ţ, the tails of ȡ, ȵ, ȿ and ɀ, and the lower bowls of Ȣ and ȣ across all five styles. It also closes small gaps at the cross strokes of ƀ, ɇ and ɏ and synchronizes the modifier forms of ƀ, ȡ and ȵ with their bases. The upper terminals of the eight Chinese tone modifiers U+A700–U+A707 now close smoothly. The patch also closes residual gaps at mathematical stroke intersections and CJK compatibility joins while retaining the counter in mathematical bold script E. The release retains the same language coverage and adds checks for changes to the extended outlines.
+Regular, SemiBold, Bold and Italic are 8% larger at the same nominal size. Monospace moves from 1,600 to 1,240 units per cell, with revised stems, taller capitals and aligned numerals. Parentheses, brackets and braces now sit evenly around the text in all five styles.
 
-### Download Nova Kingston Sans 2.0.1
+**Upgrading from 2.0.1.** Check line breaks, wrapping and terminal column counts in existing layouts. The family names and Unicode coverage are unchanged.
 
-Open [version 2.0.1 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.0.1) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
+After editing `docs/Specification.html.in`, run `make specification`. After editing `docs/samples/templates/`, run `make update-samples`. Each command refreshes its font prerequisites as needed and checks its own outputs before publication. Neither creates a release or replaces the full validation report.
+
+The default build regenerates the specification and README artwork from the release fonts. It publishes them after validation and archive verification. The [design specification](docs/Specification.html) includes the generated diagrams, measurements and type samples. Keep `docs/fonts/` alongside it to read it offline from a checkout. For a single file to share, use `build/docs/Specification.html`.
+
+### Download Nova Kingston Sans 2.1.0
+
+Open [version 2.1.0 on GitHub](https://github.com/nneko/nova-Kingston-sans/releases/tag/v2.1.0) and expand **Assets**. Choose the archive for your project. You only need both if you work on desktop and web projects.
 
 | Download | Use it for |
 | --- | --- |
-| [`Nova-Kingston-Sans-2.0.1-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.1/Nova-Kingston-Sans-2.0.1-OTF.zip) | Desktop apps, documents, presentations, design and print |
-| [`Nova-Kingston-Sans-2.0.1-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.0.1/Nova-Kingston-Sans-2.0.1-WOFF.zip) | Websites and browser-based applications |
+| [`Nova-Kingston-Sans-2.1.0-OTF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.1.0/Nova-Kingston-Sans-2.1.0-OTF.zip) | Desktop apps, documents, presentations, design and print |
+| [`Nova-Kingston-Sans-2.1.0-WOFF.zip`](https://github.com/nneko/nova-Kingston-sans/releases/download/v2.1.0/Nova-Kingston-Sans-2.1.0-WOFF.zip) | Websites and browser-based applications |
 
 Extract the ZIP and open its versioned folder. Each archive contains 80 fonts, a format-specific `README.txt` and licence notices. Keep `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the `licences/` directory with the fonts when redistributing them.
 
@@ -163,22 +181,37 @@ Linux and macOS share one build and validation suite. The full suite uses a C++1
 make
 ```
 
+For a clean release with profiling and logging, run
+
+```sh
+make clean && make PROFILE=1
+```
+
+The release runs in parallel and streams standard output, errors and total timing to the terminal and to a new `build/logs/build-YYYYMMDD-HHMMSS-PID.log`. A failed build or a failed log write returns a nonzero exit status. Plain `make`, `make master`, `make release` and `make diagnose` log automatically. Profiling adds per-command timings in `build/profile/timings.jsonl`.
+
+`make clean` keeps the console logs. It clears the profile, validation reports, caches and generated releases. Use `make clean-all` to remove all of `build/`, including the logs.
+
 Run `make` again after edits. It reuses unchanged fonts and runs the default regression suite on every invocation. The first run after installing the incremental build update creates a local cache. Use `make clean` only when you want to start from scratch. See [incremental builds](docs/Build.md#incremental-builds) for details.
 
-Each format contains five base fonts and 75 companions. Run `make release` to [package both formats](docs/Build.md#create-release-archives) with their notices in `build/dist/`. Each style must cover the exact 141,602 assigned code points approved for 2.0.1 across its sixteen groups. A substitution fails even if the count stays the same. Full Unicode coverage remains a separate goal checked by `make unicode-check`. The five core fonts in `build/core/` are intermediate files for compilation and testing.
+Each format contains five base fonts and 75 companions. Open `build/README.md` to see the regenerated artwork alongside the current specification. The default build [packages both formats](docs/Build.md#create-release-archives) with their notices in `build/dist/`. After validation and packaging succeed, the build refreshes `docs/Specification.html`, its five subsets in `docs/fonts/`, `docs/banner.svg` and all seven linked gallery SVGs automatically. Edit `docs/Specification.html.in` and `docs/samples/templates/` for permanent changes. Each style must cover the exact 141,602 assigned code points approved for 2.1.0 across its sixteen groups. A substitution fails even if the count stays the same. Full Unicode coverage remains a separate goal checked by `make unicode-check`. The five core fonts in `build/core/` are intermediate files for compilation and testing.
 
 | Command | Result |
 | --- | --- |
 | `make outlines` | Compile all SVG outlines into five generated CFF files in `build/outlines/` |
 | `make otf` | Build all 80 desktop fonts in `build/opentype/` with their licence notices. |
 | `make woff` | Build all 80 OTFs and package their 80 WOFF counterparts in `build/woff/`. |
-| `make` | Build both distribution directories and run the core, distribution and optical checks. |
+| `make` or `make master` | Build both formats, regenerate the gallery and specification, run the release checks, snapshot the docs and package both ZIPs. |
+| `make samples` | Render and check the banner and all seven gallery images under `build/docs/`. |
+| `make update-samples` | Validate and publish only the README banner and seven gallery SVGs. |
+| `make specification` | Validate and publish only `docs/Specification.html` and its five WOFF subsets in `docs/fonts/`. |
+| `make stage-specification` | Preview both specification formats and stage the gallery under `build/` without publishing. |
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
 | `make test-version` | Verify SHA-256 checksums and source metadata for all core and distributed files. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make diagnose` | Update the local fonts and collect all release check results without packaging ZIPs. |
 | `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
-| `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
+| `make clean` | Clear generated outputs and retain `build/logs/`. |
+| `make clean-all` | Delete the entire `build/` directory, including console logs. |
 | `make review` | Generate manual inspection SVGs and the interactive checklist from local CSV references |
 | `make test` | Build both formats and run the regression suite |
 | `make test-all` | Include rendering, geometry and optical comparisons against bundled fonts |
@@ -213,7 +246,7 @@ The [SVG sheets](source/) provide the outlines. Each style has XML metadata in `
 
 The [root LICENSE](LICENSE) sets out the terms for the fonts, tooling and gallery artwork. SIL OFL 1.1 covers the Chiron-derived font software, including modified outlines, source fonts and distributed fonts. BSD 3-Clause applies to independently authored project tooling. Both font formats ship with the root LICENSE.
 
-The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](source/licences) with the sources.
+The [source credits](source/SOURCES.md) identify the Noto contributions to the expanded family. Keep the [licence notices](resources/licences) with the sources.
 
 The [sample artwork](docs/samples/LICENSE.txt) has separate noncommercial terms. Keep the notice with copies and identify any changes. These terms also cover images extracted from the SVGs.
 

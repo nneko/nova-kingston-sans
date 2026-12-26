@@ -5,6 +5,7 @@ import uharfbuzz as hb
 from fontTools.pens.recordingPen import RecordingPen
 
 
+from design_rules import design_units
 def angle(a, b):
     return math.degrees(math.atan2(abs(a.real*b.imag-a.imag*b.real),
                                    a.real*b.real+a.imag*b.imag))
@@ -74,7 +75,7 @@ if __name__ == '__main__':
             for cp in codes:
                 pen = RecordingPen()
                 font.draw_glyph_with_pen(font.get_nominal_glyph(cp),pen)
-                for row in scan(pen.value):
+                for row in scan(design_units(pen.value,style,cp)):
                     report.write(f'{style},U+{cp:04X},'+','.join(map(str,row))+'\n')
             print(style,len(codes),flush=True)
     from indicator_limits import compare_inventory

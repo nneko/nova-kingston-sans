@@ -10,8 +10,7 @@ from release_metadata import source_identity, check_identity, STYLES
 
 def check_digest(path, root=Path("build")):
     rel=path.relative_to(root)
-    # The distributor copies each expanded OTF without modifying its bytes.
-    origin=Path("expanded",rel.name) if rel.parent==Path("opentype") else rel
+    origin=rel
     stamp=root/".state"/(str(origin)+".json")
     expected=read_stamp(stamp).get("output")
     if not expected or digest(path)!=expected:

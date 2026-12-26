@@ -47,22 +47,22 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1600" lsb="0"/>
-    <mtx name="geometry129009" width="1600" lsb="110"/>
-    <mtx name="geometry129010" width="1600" lsb="110"/>
-    <mtx name="geometry129011" width="1600" lsb="110"/>
-    <mtx name="geometry129012" width="1600" lsb="455"/>
-    <mtx name="geometry129013" width="1600" lsb="455"/>
-    <mtx name="geometry129014" width="1600" lsb="119"/>
-    <mtx name="geometry129015" width="1600" lsb="119"/>
-    <mtx name="geometry129016" width="1600" lsb="150"/>
-    <mtx name="geometry129017" width="1600" lsb="475"/>
-    <mtx name="geometry129018" width="1600" lsb="150"/>
-    <mtx name="geometry129019" width="1600" lsb="150"/>
-    <mtx name="geometry129020" width="1600" lsb="150"/>
-    <mtx name="geometry129021" width="1600" lsb="98"/>
-    <mtx name="geometry129022" width="1600" lsb="98"/>
-    <mtx name="geometry129023" width="1600" lsb="98"/>
+    <mtx name=".notdef" width="1240" lsb="0"/>
+    <mtx name="geometry129009" width="1240" lsb="85"/>
+    <mtx name="geometry129010" width="1240" lsb="85"/>
+    <mtx name="geometry129011" width="1240" lsb="85"/>
+    <mtx name="geometry129012" width="1240" lsb="353"/>
+    <mtx name="geometry129013" width="1240" lsb="353"/>
+    <mtx name="geometry129014" width="1240" lsb="92"/>
+    <mtx name="geometry129015" width="1240" lsb="92"/>
+    <mtx name="geometry129016" width="1240" lsb="116"/>
+    <mtx name="geometry129017" width="1240" lsb="368"/>
+    <mtx name="geometry129018" width="1240" lsb="116"/>
+    <mtx name="geometry129019" width="1240" lsb="116"/>
+    <mtx name="geometry129020" width="1240" lsb="116"/>
+    <mtx name="geometry129021" width="1240" lsb="76"/>
+    <mtx name="geometry129022" width="1240" lsb="76"/>
+    <mtx name="geometry129023" width="1240" lsb="76"/>
   </hmtx>
 
 </ttFont>

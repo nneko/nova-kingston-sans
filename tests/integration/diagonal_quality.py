@@ -8,6 +8,8 @@ from fontTools.pens.recordingPen import RecordingPen
 from fontTools.svgLib.path import parse_path
 
 def check_v(commands):
+    from design_rules import design_units
+    commands = design_units(commands, "Bold")
     edges = []
     for op, pts in commands:
         if op == 'moveTo':
@@ -31,7 +33,7 @@ def check_v(commands):
         assert len(left)==len(right)
         for a,b in zip(left,reversed(right)):
             assert abs(a+b.conjugate()-2*x)<.01
-    assert max(e[0].imag for e in edges)==1020 and min(e[0].imag for e in edges)==0
+    assert abs(max(e[0].imag for e in edges)-1020)<.01 and min(e[0].imag for e in edges)==0
 
 from fontTools.pens.boundsPen import BoundsPen
 from fontTools.pens.transformPen import TransformPen
@@ -58,16 +60,25 @@ def cells(svg):
 
 
 def banners():
-    for name in ['docs/banner.svg','docs/Specification.html']:
+    for name in ['build/docs/banner.svg','build/docs/Specification.html']:
         text=Path(name).read_text()
         if name.endswith('html'):
             text=text.split('<header>',1)[1].split('</header>',1)[0]
         start=text.index('<svg ')
         cells(text[start:text.index('</svg>',start)+6])
         for script,c in [('hebrew','ש'),('thai','ก'),('ethiopic','ሀ'),('georgian','ა'),('cherokee','Ꭰ'),('devanagari','क'),('bengali','ক'),('sinhala','ක'),('telugu','క'),('arabic','م'),('tamil','அ')]:
-            stem=Path('source/Regular')/script.capitalize()
-            key=next(g.get('name') for g in ET.parse(stem.with_suffix('.ttx')).iter('map') if g.get('code')==hex(ord(c)))
-            d=next(g[0].get('d') for g in ET.parse(stem.with_suffix('.svg')).getroot() if g.get('id')==key)
+            import uharfbuzz as hb
+            from fontTools.pens.svgPathPen import SVGPathPen
+            for path in sorted(Path("build/opentype").glob("NovaKingstonSans*-Regular.otf")):
+                face=hb.Font(hb.Face(path.read_bytes()))
+                gid=face.get_nominal_glyph(ord(c))
+                if gid:
+                    pen=SVGPathPen(None)
+                    face.draw_glyph_with_pen(gid,pen)
+                    d=pen.getCommands()
+                    break
+            else:
+                raise AssertionError((script,c,"missing compiled glyph"))
             tag=text.split(' d="'+d+'"')[0]
             assert len(tag)<len(text), (name,c)
             sx,sy=map(float, re.findall(r'scale\(([^)]+)\)',tag)[-1].split())

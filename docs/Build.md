@@ -1,10 +1,21 @@
-# Building Nova Kingston Sans 2.0.1
+# Building Nova Kingston Sans 2.1.0
 
-The release tag is `v2.0.1`. The CFF version and OpenType name records carry `2.0.1`. The numeric `head.fontRevision` is `2.001`.
+Run `make version` to print the release version from the five style dictionaries without compiling fonts. The release tag is `v2.1.0`. The CFF version and OpenType name records carry `2.1.0`. The numeric `head.fontRevision` is `2.100`.
 
-The Git tag is a publishing convention. `make test-version` compares the 170 core and distributed files with their SHA-256 records in `build/.state/`. Published OTFs use the corresponding expanded OTF records. The checks read version values from the five source dictionaries and metadata files. Changing the Git tag or renaming the ZIPs after packaging has no effect on validation. A missing stamp, a changed output or inconsistent font metadata fails the check.
+The Git tag is a publishing convention. `make test-version` compares the 170 core and distributed files with their SHA-256 records in `build/.state/`. Published OTFs have separate stamps that include the expanded OTF, optical SVG, metrics and publication code. The checks read version values from the five source dictionaries and metadata files. Changing the Git tag or renaming the ZIPs after packaging has no effect on validation. A missing stamp, a changed output or inconsistent font metadata fails the check.
 
 [Project overview](../README.md) · [Design specification](Specification.html)
+
+## Specification previews
+
+The 18 px specification template in `docs/Specification.html.in` references the local release WOFF files. Run `make stage-specification` for a standalone preview at `build/docs/Specification.html`. Both `make release` and `make diagnose` regenerate and test it. The standalone page embeds five document-specific WOFF subsets from the current release. They include printable ASCII, the guide text, accessibility labels, regression probes and required layout glyphs. The specimen check verifies coverage, outlines, metrics and shaped text against the desktop fonts. The full distribution checks still compare the complete web and desktop fonts. To inspect the page before publishing, open `build/docs/Specification.html` after `make stage-specification`. Measurements and specimen outlines come from the desktop distribution.
+
+## Source geometry and distribution checks
+
+Edit each glyph in its style SVG. The advance is recorded in the corresponding TTX. The four proportional masters already include the 8% enlargement. Monospace uses 1,240 units per spacing glyph and zero for combining marks. Its I, i and l live in `source/Monospace/Latin.svg`. The release step copies each expanded OTF byte for byte.
+
+Run `python3 -B tests/unit/test_optical_sources.py` to check the approved geometry before compiling. The optical benchmarks remain in `tests/optical`. External notices are under `resources/licences` and ship in the licences directory of each distribution.
+
 
 ## Build from the full ZIP
 
@@ -36,7 +47,43 @@ python3 -m pip install -r requirements.txt
 
 An ordinary Git checkout includes every source and validation fixture. The GitHub source archive and a fresh clone use the same build commands.
 
-Use a fresh checkout to verify a release. The build writes generated files under `build/`. It preserves the checked-in masters and validation fixtures. Override the interpreter with `make PYTHON=.venv/bin/python` if needed. Run Python with assertions enabled.
+Use a fresh checkout to verify a release. The build stages generated files under `build/` before publishing the validated documentation. It preserves the checked-in masters and validation fixtures. Override the interpreter with `make PYTHON=.venv/bin/python` if needed. Run Python with assertions enabled.
+
+## Clean release and gallery
+
+For a clean release with profiling and logging, run this command from the repository root.
+
+```sh
+make clean && make PROFILE=1
+```
+
+The release runs in parallel and streams standard output, errors and total timing to the terminal and to a new `build/logs/build-YYYYMMDD-HHMMSS-PID.log`. A failed build or a failed log write returns a nonzero exit status. Plain `make`, `make master`, `make release` and `make diagnose` log automatically. Profiling adds per-command timings in `build/profile/timings.jsonl`.
+
+`make clean` keeps the console logs. It clears the profile, validation reports, caches and generated releases. Use `make clean-all` to remove all of `build/`, including the logs.
+
+Open `build/README.md` to preview the gallery with the same image paths as the repository README. Its source and licence links resolve back to the checkout.
+
+Plain `make`, `make master` and `make release` share the same workflow. After preparing the desktop and web distributions, the build renders the seven gallery SVGs in `build/docs/samples/`, the banner in `build/docs/banner.svg` and the standalone `build/docs/Specification.html`. The validation summary is in `build/validation/summary.json`. A passing run creates a timestamped documentation snapshot with the gallery and its artwork licence, then packages and verifies the two font archives. The artwork stays outside both font ZIPs. Use `make diagnose` to collect checks without publishing a snapshot or archives.
+
+The templates in `docs/samples/templates/` store the original artwork, copy, colour and positioning. HarfBuzz shapes the labels from the current desktop distribution. Growing in Colour fits its headlines by uniform scaling. Kingston After Dark adjusts tracking to reach the same margins. The editor and terminal use 1,240-unit Mono cells. Tests check for missing glyphs, clipping, collisions between labels, alignment and changed artwork. Review layout changes before revising `tests/gallery-layout.json`.
+
+After validation, snapshot creation and ZIP verification succeed, the release automatically publishes `docs/Specification.html`, its five subsets in `docs/fonts/`, `docs/banner.svg` and the seven gallery SVGs in `docs/samples/`. It skips byte-identical files. A failed check or missing output leaves tracked documentation intact. If a replacement fails, the publisher restores files already replaced.
+
+The README links to `docs/Specification.html`. Commit that file and the five generated WOFFs in `docs/fonts/` together. They work offline on a fresh checkout and survive both cleanup commands. The template remains the source for prose, styles and specimen placeholders. The 18 px reading size applies only to the guide. The diagram generator measures the current desktop outlines in font units. Script studies use the Regular base and companion OTFs, shape the selected clusters and embed their paths. The coverage inventory in the template and the samples in `aux/script_plates.py` must stay in sync. The kerning pairs use a shared scale and origin.
+
+Run `make stage-specification` to preview the linked page at `build/docs/repository/Specification.html` and the portable page at `build/docs/Specification.html`. Both contain all generated plates, spacing diagrams, metrics and reading samples. The specimen test reinserts the five local font files into the linked page and requires byte-for-byte equality with the portable page. The release snapshot uses the portable copy.
+
+### Publish documentation independently
+
+Run `make specification` after editing the specification template. It refreshes the desktop and web font prerequisites, stages the plain banner for comparison, generates both pages and runs the publication and specimen checks in parallel. Only the linked HTML and its five local font subsets are published. The portable HTML remains in `build/docs/`.
+
+Run `make update-samples` after editing gallery templates. It refreshes the desktop font prerequisites, renders the banner and seven samples, then runs the template, publication and rendered artwork checks before publishing the eight SVGs. The specification and its fonts stay untouched.
+
+Both commands reuse existing font outputs when current. Neither creates archives, consumes an earlier validation report or certifies a release. A failed check prevents publication. A failed replacement restores earlier files. Use `make samples` or `make stage-specification` to preview changes without publishing.
+
+The default release stages both sets, runs all 71 checks, creates the snapshot and verifies the release archives before publishing both sets together. `make diagnose` runs the checks without publishing.
+
+Edit the page in `docs/Specification.html.in` and the artwork in `docs/samples/templates/`. Direct edits to generated outputs will be replaced on the next successful release. The publisher leaves the README text, templates and licences untouched. `make diagnose` only stages results.
 
 ## Choose a target
 
@@ -45,13 +92,18 @@ Use a fresh checkout to verify a release. The build writes generated files under
 | `make outlines` | Scan 495 SVG sheets and write one CFF per style to `build/outlines/`. |
 | `make otf` | Build all 80 desktop fonts in `build/opentype/` with their licence notices. |
 | `make woff` | Build all 80 OTFs and package their 80 WOFF counterparts in `build/woff/`. |
-| `make` | Build both distribution directories and run the core, distribution and optical checks. |
+| `make` or `make master` | Build both formats, regenerate the gallery and specification, run the release checks, snapshot the docs and package both ZIPs. |
+| `make samples` | Render and check the banner and all seven gallery images under `build/docs/`. |
+| `make update-samples` | Validate and publish only the README banner and seven gallery SVGs. |
+| `make specification` | Validate and publish only `docs/Specification.html` and its five WOFF subsets in `docs/fonts/`. |
+| `make stage-specification` | Preview both specification formats and stage the gallery under `build/` without publishing. |
 | `make all` | Build 80 OTFs and 80 WOFFs without running the test suite. |
 | `make family` | Build the same expanded OTF set as `make otf`. |
 | `make test-version` | Verify SHA-256 checksums and source metadata for all core and distributed files. |
 | `make test-distribution` | Verify the file inventory, versions, Unicode mappings, licence notices and OTF/WOFF table equivalence. |
 | `make release` | Run the default suite and extended family checks, then package verified OTF and WOFF ZIPs in `build/dist/`. |
-| `make clean` | Delete the entire `build/` directory, including generated fonts, validation reports and documentation snapshots. |
+| `make clean` | Clear generated outputs and retain `build/logs/`. |
+| `make clean-all` | Delete the entire `build/` directory, including console logs. |
 | `make test` | Run the complete build and the standard regression checks. |
 | `make test-render` | Render every mapped character except NUL at 16, 32 and 64 pixels and shape multilingual samples. |
 | `make test-geometry` | Compare contours, baselines, weight, shoulders and adjacent glyphs with the previous release. |
@@ -73,22 +125,22 @@ Run `make` from the repository root. For each style, the empty group in `source/
 
 Keep the README, licences and attribution files with each distribution. The core fonts under `build/core/` share names with the expanded base but contain only the original 46,491 mappings. Leave those files and the staging copies in `build/expanded/` out of release archives.
 
-The default distribution check compares each OTF with its staged copy and each WOFF with its OTF, allowing the container checksum adjustment. For each style it combines the mappings from all sixteen groups and counts shared characters once. It compares the assigned code points with the 141,602 approved for 2.0.1 in [the repertoire inventory](../tests/fixtures/repertoire-2.0.0.txt). Each line gives an inclusive hexadecimal range. The test checks the inventory checksum and reports missing and unexpected characters separately. A character added in place of another fails even when the total stays unchanged.
+The default distribution check verifies each OTF against its input and output digests and each WOFF with its OTF, allowing the container checksum adjustment. For each style it combines the mappings from all sixteen groups and counts shared characters once. It compares the assigned code points with the 141,602 approved for 2.1.0 in [the repertoire inventory](../tests/fixtures/repertoire-2.0.0.txt). Each line gives an inclusive hexadecimal range. The test checks the inventory checksum and reports missing and unexpected characters separately. A character added in place of another fails even when the total stays unchanged.
 
 ## Create release archives
 
 Run `make release` from the repository root after setup. It reuses unchanged fonts and runs both the default suite and `make family-check` before packaging. The extended checks cover script shaping, spacing, geometry and character construction. A failure stops packaging. Existing ZIPs from earlier runs may still be present.
 
-For version 2.0.1 the two release assets are
+For version 2.1.0 the two release assets are
 
-- `build/dist/Nova-Kingston-Sans-2.0.1-OTF.zip` for desktop installation
-- `build/dist/Nova-Kingston-Sans-2.0.1-WOFF.zip` for web use
+- `build/dist/Nova-Kingston-Sans-2.1.0-OTF.zip` for desktop installation
+- `build/dist/Nova-Kingston-Sans-2.1.0-WOFF.zip` for web use
 
 Each ZIP extracts into its own versioned folder with 80 fonts, the format-specific `README.txt`, `LICENSE`, `UNICODE-LICENSE.txt`, `SOURCES.md` and the third-party `licences/` tree. The packager reads the version from the style dictionaries and checks both archives for the expected files and ZIP integrity before moving them into place.
 
-A successful rerun replaces the two ZIPs for that version. If tests fail, older archives may still be present. Check the command result before uploading. `make clean` removes the entire build directory, including `build/dist/`.
+A successful rerun replaces the two ZIPs for that version. If tests fail, older archives may still be present. Check the command result before uploading. `make clean` clears `build/dist/` and preserves `build/logs/`.
 
-Packaging is local. The 2.0.1 release requires the approved repertoire. Use `make unicode-check` separately to check for gaps across the entire Unicode inventory.
+Packaging is local. The 2.1.0 release requires the approved repertoire. Use `make unicode-check` separately to check for gaps across the entire Unicode inventory.
 
 ## Incremental builds
 
@@ -141,13 +193,13 @@ The vector and mapping caches account for source content, the parser implementat
 
 ### Timing a release
 
-Run `time make release PROFILE=1` for total elapsed time. The scheduler appends one JSON record per scheduled command to `build/profile/timings.jsonl`, including the arguments, elapsed seconds, exit status, worker limit, scheduler process ID and completion time. Durations for concurrent tasks overlap. Adding them together overstates the total. Each command includes the time spent in its own child workers.
+Run `make release PROFILE=1` for total elapsed time and per-command profiling. The scheduler appends one JSON record per scheduled command to `build/profile/timings.jsonl`, including the arguments, elapsed seconds, exit status, worker limit, scheduler process ID and completion time. Durations for concurrent tasks overlap. Adding them together overstates the total. Each command includes the time spent in its own child workers.
 
-Compare serial and automatic runs on the same machine, source revision and toolchain. Compare two cold runs with the same clean starting state or two warm runs with unchanged inputs. Save any timing logs you need before running `make clean`. The first invocation after changing build scripts may invalidate earlier output signatures.
+Compare serial and automatic runs on the same machine, source revision and toolchain. Compare two cold runs with the same clean starting state or two warm runs with unchanged inputs. Save any per-command profiles you need before running `make clean`. The first invocation after changing build scripts may invalidate earlier output signatures.
 
 ## Clean the build directory
 
-Run `make clean` from the repository root to remove `build/` and everything inside it. Move any files you want to keep outside that directory first. The command succeeds even if `build/` is already absent.
+Run `make clean` to keep only `build/logs/`. Run `make clean-all` to remove the logs as well. The command succeeds even if `build/` is already absent.
 
 ## Edit an outline
 
@@ -184,13 +236,13 @@ The fullwidth contour check compares vertical bounds and topology with the curre
 
 ## Generate the documentation
 
-Run `make docs` from the repository root. The command prints the new snapshot directory under `build/docs/` when validation succeeds. Each directory has a UTC timestamp and a unique suffix. Repeated runs preserve previous snapshots, the checked-in documentation and existing font builds.
+Run `make docs` from the repository root. The command prints the new snapshot directory under `build/docs/` when validation succeeds. Each directory has a UTC timestamp and a unique suffix. Repeated runs preserve previous snapshots and the checked-in template.
 
-Open `Specification.html` in that directory to read the specification offline. The generator uses `docs/Specification.html` as its template, refreshes the five embedded WOFF subsets, redraws the title and replaces the spacing comparison. It keeps the prose and construction diagrams from the template.
+Open `Specification.html` in that directory to read the validated specification offline. Each snapshot preserves the same font subsets embedded in the portable page.
 
-The snapshot also contains `banner.svg`, `spacing.svg`, `LICENSE` and a `manual/` folder with the interactive review, SVG sheets and CSV measurements. Review decisions start pending. The Noto comparison column requires the optional Noto Sans reference font.
+The snapshot also contains `banner.svg`, `spacing.svg` and `LICENSE`. The manual comparisons and historical benchmark CSVs remain in the separate `build/optical-*/` validation directories.
 
-This target compiles temporary OTFs and runs the specimen, spacing and CSV-based optical checks. It needs the Python dependencies, a C++17 compiler and the source and fixture files described above. Temporary files are removed after the run. Plain `make` continues to run the full build and validation workflow.
+This target refreshes the distribution before rendering. It runs the specimen and CSV checks. The historical comparison reports use the construction masters separately and are never embedded in the specification.
 
 ### Visual comparisons
 
@@ -238,7 +290,7 @@ The terminal test deliberately introduces defects in memory and verifies that ea
 
 ## Unicode 18 validation
 
-Use `make release-check` for the default suite, extended family checks and the stricter zero-gap Unicode check without packaging. Use `make -k release-check` to collect independent failures. The zero-gap check will fail while assignments outside the 2.0.1 repertoire remain unmapped.
+Use `make release-check` for the default suite, extended family checks and the stricter zero-gap Unicode check without packaging. Use `make -k release-check` to collect independent failures. The zero-gap check will fail while assignments outside the 2.1.0 repertoire remain unmapped.
 
 The expanded reports are written under `build/expanded/`.
 
@@ -260,7 +312,7 @@ After the extended scan, run `python3 -B aux/validation_report.py`. In `build/ex
 
 ### Reading the geometry results
 
-The 2.0.1 release retains the 2.0.0 Unicode repertoire. The extended geometry scan compares raw observations against the archived inventory for all 80 faces, including contour and edge identifiers. A second check compares the classified rows with the accepted baseline. Added, missing, duplicated, moved or reclassified observations fail validation.
+The 2.1.0 release retains the 2.0.0 Unicode repertoire. The extended geometry scan compares raw observations against the archived inventory for all 80 faces, including contour and edge identifiers. A second check compares the classified rows with the accepted baseline. Added, missing, duplicated, moved or reclassified observations fail validation.
 
 The original scan recorded 1,071,295 observations. Six terminals and 36,325 smooth transitions have geometric evidence. The remaining 1,034,964 observations were accepted as the existing design baseline. Acceptance records a release decision and does not establish that every contour is defect-free. The historical filename `unresolved.csv` contains these rows for comparison. `Validation.json` reports them separately from new findings.
 

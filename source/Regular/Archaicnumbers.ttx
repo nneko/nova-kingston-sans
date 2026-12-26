@@ -63,30 +63,30 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1000" lsb="0"/>
-    <mtx name="archaicnumbers75106" width="505" lsb="105"/>
-    <mtx name="archaicnumbers75107" width="505" lsb="105"/>
-    <mtx name="archaicnumbers75108" width="865" lsb="105"/>
-    <mtx name="archaicnumbers75109" width="865" lsb="105"/>
-    <mtx name="archaicnumbers75110" width="1225" lsb="105"/>
-    <mtx name="archaicnumbers75111" width="1225" lsb="105"/>
-    <mtx name="archaicnumbers75112" width="1108" lsb="105"/>
-    <mtx name="archaicnumbers75113" width="1108" lsb="105"/>
-    <mtx name="archaicnumbers75114" width="1343" lsb="105"/>
-    <mtx name="archaicnumbers75129" width="813" lsb="105"/>
-    <mtx name="archaicnumbers75130" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75131" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75132" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75133" width="1507" lsb="105"/>
-    <mtx name="archaicnumbers75134" width="1507" lsb="105"/>
-    <mtx name="archaicnumbers75135" width="1528" lsb="105"/>
-    <mtx name="archaicnumbers75136" width="1528" lsb="105"/>
-    <mtx name="archaicnumbers75137" width="1540" lsb="105"/>
-    <mtx name="archaicnumbers75138" width="813" lsb="105"/>
-    <mtx name="archaicnumbers75139" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75140" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75141" width="1466" lsb="105"/>
-    <mtx name="archaicnumbers75142" width="1507" lsb="105"/>
+    <mtx name=".notdef" width="1080" lsb="0"/>
+    <mtx name="archaicnumbers75106" width="545" lsb="113"/>
+    <mtx name="archaicnumbers75107" width="545" lsb="113"/>
+    <mtx name="archaicnumbers75108" width="934" lsb="113"/>
+    <mtx name="archaicnumbers75109" width="934" lsb="113"/>
+    <mtx name="archaicnumbers75110" width="1323" lsb="113"/>
+    <mtx name="archaicnumbers75111" width="1323" lsb="113"/>
+    <mtx name="archaicnumbers75112" width="1197" lsb="113"/>
+    <mtx name="archaicnumbers75113" width="1197" lsb="113"/>
+    <mtx name="archaicnumbers75114" width="1450" lsb="113"/>
+    <mtx name="archaicnumbers75129" width="878" lsb="113"/>
+    <mtx name="archaicnumbers75130" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75131" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75132" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75133" width="1628" lsb="113"/>
+    <mtx name="archaicnumbers75134" width="1628" lsb="113"/>
+    <mtx name="archaicnumbers75135" width="1650" lsb="113"/>
+    <mtx name="archaicnumbers75136" width="1650" lsb="113"/>
+    <mtx name="archaicnumbers75137" width="1663" lsb="113"/>
+    <mtx name="archaicnumbers75138" width="878" lsb="113"/>
+    <mtx name="archaicnumbers75139" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75140" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75141" width="1583" lsb="113"/>
+    <mtx name="archaicnumbers75142" width="1628" lsb="113"/>
   </hmtx>
 
 </ttFont>

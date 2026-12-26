@@ -1,4 +1,5 @@
 """Verify the actual CFF curves, including detached accents and fullwidth letters."""
+import design_metrics as metrics
 from pathlib import Path
 from math import hypot
 from fontTools.pens.recordingPen import RecordingPen
@@ -6,11 +7,20 @@ from fontTools.misc.bezierTools import cubicPointAtT
 import uharfbuzz as hb
 
 
-def outline(font, char):
+def outline(font, char, style):
     gid = font.get_nominal_glyph(ord(char))
     pen = RecordingPen()
     font.draw_glyph_with_pen(gid, pen)
-    return pen.value, font.get_glyph_h_advance(gid)/2
+    factor = metrics.STYLES[style].scale
+    from fontTools.pens.boundsPen import BoundsPen
+    bounds=BoundsPen(None)
+    # Detached marks can overhang the bowl, especially italic o with tilde.
+    for op, pts in pen.value:
+        getattr(bounds,op)(*pts)
+        if op == "closePath":
+            break
+    center=(bounds.bounds[0]+bounds.bounds[2])/2
+    return [(op,tuple((x/factor,y/factor) for x,y in pts)) for op,pts in pen.value], center/factor
 
 
 def check_circle(commands, center, inner):
@@ -42,9 +52,9 @@ def run(style, inner):
     font = hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
     for c,variants in [('o','òóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộｏ'),
                        ('g','ĝğġģǧǵḡｇ'),('h','ĥȟḥḫｈ'),('z','źżžẓｚ')]:
-        v,x = outline(font,c)
+        v,x = outline(font,c,style)
         for a in variants:
-            w,y = outline(font,a)
+            w,y = outline(font,a,style)
             assert len(w)>=len(v)
             for (op,p),(op2,q) in zip(v,w):
                 assert op==op2 and len(p)==len(q),(style,a)
@@ -79,8 +89,8 @@ if __name__=='__main__':
     for style in ('Regular','Italic','Monospace'):
         font = hb.Font(hb.Face(Path('build/core/opentype/NovaKingstonSans-'+style+'.otf').read_bytes()))
         for c in 'oòóôõöōŏőǒȍȏȫȭȯȱṍṏṑṓọỏốồổỗộｏ':
-            v,x = outline(font,c)
+            v,x = outline(font,c,style)
             ends=[i for i,(op,_) in enumerate(v) if op=='closePath']
             assert len(ends)>=2
-            check_circle(v[:ends[1]+1],x,338)
+            check_circle(v[:ends[1]+1],x,318.81943 if style=='Monospace' else 338)
         print(style, 'circular o and 27 derivatives verified')

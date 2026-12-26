@@ -81,39 +81,39 @@
   </cmap>
 
   <hmtx>
-    <mtx name=".notdef" width="1000" lsb="0"/>
-    <mtx name="egyptian82716" width="1800" lsb="705"/>
-    <mtx name="egyptian82880" width="1800" lsb="332"/>
-    <mtx name="egyptian82883" width="1800" lsb="212"/>
-    <mtx name="egyptian82884" width="1800" lsb="212"/>
-    <mtx name="egyptian82885" width="1800" lsb="210"/>
-    <mtx name="egyptian82890" width="1800" lsb="230"/>
-    <mtx name="egyptian82891" width="1800" lsb="310"/>
-    <mtx name="egyptian82894" width="1800" lsb="322"/>
-    <mtx name="egyptian82895" width="1800" lsb="220"/>
-    <mtx name="egyptian82902" width="1800" lsb="245"/>
-    <mtx name="egyptian82903" width="1800" lsb="322"/>
-    <mtx name="egyptian82910" width="1800" lsb="212"/>
-    <mtx name="egyptian82911" width="1800" lsb="402"/>
-    <mtx name="egyptian82912" width="1800" lsb="487"/>
-    <mtx name="egyptian82919" width="1800" lsb="172"/>
-    <mtx name="egyptian82920" width="1800" lsb="400"/>
-    <mtx name="egyptian82921" width="1800" lsb="432"/>
-    <mtx name="egyptian82922" width="1800" lsb="452"/>
-    <mtx name="egyptian82923" width="1800" lsb="202"/>
-    <mtx name="egyptian82924" width="1800" lsb="650"/>
-    <mtx name="egyptian82925" width="1800" lsb="307"/>
-    <mtx name="egyptian82926" width="1800" lsb="422"/>
-    <mtx name="egyptian82927" width="1800" lsb="192"/>
-    <mtx name="egyptian82928" width="1800" lsb="192"/>
-    <mtx name="egyptian82929" width="1800" lsb="312"/>
-    <mtx name="egyptian82930" width="1800" lsb="200"/>
-    <mtx name="egyptian82931" width="1800" lsb="589"/>
-    <mtx name="egyptian82932" width="1800" lsb="199"/>
-    <mtx name="egyptian82934" width="1800" lsb="754"/>
-    <mtx name="egyptian82935" width="1800" lsb="192"/>
-    <mtx name="egyptian82936" width="1800" lsb="182"/>
-    <mtx name="egyptian82937" width="1800" lsb="210"/>
+    <mtx name=".notdef" width="1080" lsb="0"/>
+    <mtx name="egyptian82716" width="1944" lsb="761"/>
+    <mtx name="egyptian82880" width="1944" lsb="359"/>
+    <mtx name="egyptian82883" width="1944" lsb="229"/>
+    <mtx name="egyptian82884" width="1944" lsb="229"/>
+    <mtx name="egyptian82885" width="1944" lsb="227"/>
+    <mtx name="egyptian82890" width="1944" lsb="248"/>
+    <mtx name="egyptian82891" width="1944" lsb="335"/>
+    <mtx name="egyptian82894" width="1944" lsb="348"/>
+    <mtx name="egyptian82895" width="1944" lsb="238"/>
+    <mtx name="egyptian82902" width="1944" lsb="265"/>
+    <mtx name="egyptian82903" width="1944" lsb="348"/>
+    <mtx name="egyptian82910" width="1944" lsb="229"/>
+    <mtx name="egyptian82911" width="1944" lsb="434"/>
+    <mtx name="egyptian82912" width="1944" lsb="526"/>
+    <mtx name="egyptian82919" width="1944" lsb="186"/>
+    <mtx name="egyptian82920" width="1944" lsb="432"/>
+    <mtx name="egyptian82921" width="1944" lsb="467"/>
+    <mtx name="egyptian82922" width="1944" lsb="488"/>
+    <mtx name="egyptian82923" width="1944" lsb="218"/>
+    <mtx name="egyptian82924" width="1944" lsb="702"/>
+    <mtx name="egyptian82925" width="1944" lsb="332"/>
+    <mtx name="egyptian82926" width="1944" lsb="456"/>
+    <mtx name="egyptian82927" width="1944" lsb="207"/>
+    <mtx name="egyptian82928" width="1944" lsb="207"/>
+    <mtx name="egyptian82929" width="1944" lsb="337"/>
+    <mtx name="egyptian82930" width="1944" lsb="216"/>
+    <mtx name="egyptian82931" width="1944" lsb="636"/>
+    <mtx name="egyptian82932" width="1944" lsb="215"/>
+    <mtx name="egyptian82934" width="1944" lsb="814"/>
+    <mtx name="egyptian82935" width="1944" lsb="207"/>
+    <mtx name="egyptian82936" width="1944" lsb="197"/>
+    <mtx name="egyptian82937" width="1944" lsb="227"/>
   </hmtx>
 
 </ttFont>

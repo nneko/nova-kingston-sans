@@ -1,4 +1,5 @@
 """Check value, open rings, row arrangement, weight progression and clearance."""
+import design_metrics as dm
 from pathlib import Path
 import uharfbuzz as hb
 from fontTools.pens.recordingPen import RecordingPen
@@ -18,12 +19,12 @@ for style in ['Regular','SemiBold','Bold','Italic','Monospace']:
             assert gid
             advance=font.get_glyph_h_advance(gid)
             if style=='Monospace':
-                assert advance==1600
+                assert advance==dm.MONO_ADVANCE
             p=RecordingPen()
             font.draw_glyph_with_pen(gid,p)
             for detector in (joins,dimples,pinches):
                 assert not list(detector.scan(p.value)),(style,hex(cp),detector.__name__)
-            ycounts=Counter()
+            centers=[]
             signed=[]
             for op,args in p.value:
                 if op=='moveTo':
@@ -33,11 +34,17 @@ for style in ['Regular','SemiBold','Bold','Italic','Monospace']:
                 getattr(a,op)(*args)
                 if op=='closePath':
                     x,y,r,t=b.bounds
-                    assert 0<x<r<advance and 0<=y<t<=1460
-                    ycounts[round((t+y)/2,1)]+=1
+                    assert 0<x<r<advance and 0<=y<t<=1460*(dm.STYLES[style].inherited)+.001
+                    centers.append((t+y)/2)
                     signed.append(a.value)
             rows=[1,1] if n==2 and base==0x12562 else [[1],[2],[2,1],[2,2],[3,2],[3,3],[4,3],[4,4],[5,4]][n-1]
-            assert [ycounts[y] for y in sorted(ycounts,reverse=True)]==[factor*m for m in rows]
+            # Cluster within the outline tolerance, independent of decimal ties.
+            ycounts=Counter()
+            for center in sorted(centers, reverse=True):
+                if not ycounts or abs(center-row) >= .01:
+                    row=center
+                ycounts[row]+=1
+            assert list(ycounts.values())==[factor*m for m in rows],(style,hex(cp),ycounts)
             assert min(sum(v>0 for v in signed),sum(v<0 for v in signed))==(n if factor==3 else 0)
             areas[style,cp]=abs(sum(signed))
             if base==0x12579:

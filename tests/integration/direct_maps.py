@@ -1,4 +1,5 @@
 """Validate direct character mapping against pinned Unicode and master TTX."""
+import design_metrics as dm
 from pathlib import Path
 from xml.etree import ElementTree as ET
 from fontTools.ttLib import TTFont
@@ -20,7 +21,7 @@ def verify(st,group,scripts):
                 gid=hbfont.get_nominal_glyph(cp)
                 assert gid and gid==font.getGlyphID(name)
                 if st=='Monospace':
-                    assert hbfont.get_glyph_h_advance(gid) in (0,1600),(cp,name)
+                    assert hbfont.get_glyph_h_advance(gid) in (0,dm.MONO_ADVANCE),(cp,name)
             run=[c for c in sorted(maps) if font['hmtx'][maps[c]][0]>0]
             for start in range(0,len(run),128):
                 buf=hb.Buffer()

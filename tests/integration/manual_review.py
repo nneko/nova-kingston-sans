@@ -85,7 +85,7 @@ for c,k in sorted(groups.items()):
 print({k:list(groups.values()).count(k) for k in set(groups.values())})
 page="""<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Nova Kingston Sans · Manual review</title>
 <style>body{background:#fcfbf6;color:#103640;font:16px/1.5 system-ui;margin:auto;max-width:1300px;padding:2vw}h1{font-size:clamp(25px,4vw,48px);margin:0}h2,small{color:#006e60}button,select,input{padding:9px;border:1px solid #9cb8af;border-radius:6px;background:white;font:inherit;color:inherit}button{cursor:pointer}nav{position:sticky;top:0;background:#fcfbf6;padding:10px 0;z-index:1}table{border-collapse:collapse;width:100%;min-width:980px}th,td{padding:6px;text-align:left}tr:nth-child(odd){background:#ecf3ed}td:first-child{width:215px}svg{display:block;fill:#123740;width:100%}section{overflow:auto}small{display:block}input{max-width:180px}</style>
-<h1>Nova Kingston Sans</h1><h2>Manual review · 2.0.1</h2>
+<h1>Nova Kingston Sans</h1><h2>Manual review · RELEASE_VERSION</h2>
 <p>Start with US ANSI. Read each row across all five styles. Check stroke balance, open counters, smooth joins, baseline and spacing. Compare I l 1 |, O 0, quotes, brackets and operators. The green guides show the baseline and nominal x-height. Orange ticks show advance boundaries. Space should be blank. Isolated combining marks are centered for visibility.</p>
 <p>Record a decision only after reviewing every style. Export before leaving this page. Decisions stay in this tab until you export them. The change label compares outlines and advances with the previous Nova fixture.</p>
 <nav><select id="group"></select> <input id="query" placeholder="Name or U+ code"> <button id="back">Previous</button> <button id="next">Next</button> <button id="save">Export decisions</button><small id="status"></small></nav>
@@ -96,7 +96,7 @@ function show(){let g=el('group').value,q=el('query').value.toLowerCase(),a=data
 el('status').textContent=(a.length?start+1:0)+'–'+Math.min(a.length,start+20)+' of '+a.length+' · '+a.filter(r=>decisions[r[0]]=='Accept').length+' accepted in view · '+data.length+' unique characters overall';}
 for(let id of ['group','query'])el(id).oninput=()=>{start=0;show()};for(let id of ['back','next'])el(id).onclick=()=>{start+=id=='back'?-20:20;show();window.scrollTo(0,0)};
 el('save').onclick=()=>{let link=document.createElement('a');link.href=URL.createObjectURL(new Blob([JSON.stringify(data.map(r=>({unicode:r[0],name:r[1],group:r[2],decision:decisions[r[0]]||'Pending'})),null,2)],{type:'application/json'}));link.download='review.json';link.click()};show()</script></html>"""
-(out/'review.html').write_text(page.replace('DATA',json.dumps(records,ensure_ascii=True)))
+(out/'review.html').write_text(page.replace('RELEASE_VERSION',escape(json.loads(Path('source/Regular/dictionary.json').read_text())['version'])).replace('DATA',json.dumps(records,ensure_ascii=True)))
 
 from sign_proofs import generate
 generate(out,styles,now,old,noto,symbol)

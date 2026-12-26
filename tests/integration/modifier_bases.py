@@ -1,4 +1,5 @@
 """Check the modifier repertoire against Unicode decompositions and the family masters."""
+import design_metrics as dm
 from contextlib import ExitStack
 from pathlib import Path
 from xml.etree import ElementTree as ET
@@ -10,9 +11,10 @@ from design_rules import STYLES
 import sys
 sys.path.insert(0, str(Path('aux').resolve()))
 from nks_jobs import ordered
-import math
+import math, json
 
 def verify(style):
+    approved = json.loads(Path("tests/optical-masters.json").read_text())[style]
     maps={int(m.get('code'),0) for m in ET.parse(Path('source',style,'Modifiers.ttx')).iter('map')}
     with ExitStack() as stack:
         catalog={}
@@ -30,10 +32,12 @@ def verify(style):
             f,n=catalog[int(base,16)]
             dest,key=catalog[cp]
             g=f.getGlyphSet()[n]
-            width=1600 if style=='Monospace' else round(g.width*.605)
+            width=dm.MONO_ADVANCE if style=='Monospace' else round(dm.P1*round(round(g.width/dm.P1)*.605))
             assert dest['hmtx'][key][0]==width
             a,b=RecordingPen(),RecordingPen()
-            g.draw(TransformPen(a,(.605,0,0,.605,(width-g.width*.605)/2,575 if pos=='<super>' else 0)))
+            g.draw(TransformPen(a,(.605,0,0,.605,(width-.605*g.width)/2 if style=='Monospace' else
+                dm.P1*(round(width/dm.P1)-.605*round(g.width/dm.P1))/2,
+                (575 if style=='Monospace' and f'{cp:04X}' in approved else 575*(dm.STYLES[style].inherited)) if pos=='<super>' else 0)))
             dest.getGlyphSet()[key].draw(b)
             left,right=contour(a.value),contour(b.value)
             assert left and len(left)==len(right),(style,cp)

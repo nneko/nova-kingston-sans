@@ -20,7 +20,7 @@ class FamilyTest(unittest.TestCase):
      self.assertEqual(t['hmtx'][cm[0x200b]][0],0)
      self.assertEqual(t['hmtx'][cm[0x2007]][0],t['hmtx'][cm[48]][0])
      self.assertEqual(t['hmtx'][cm[0x2008]][0],t['hmtx'][cm[46]][0])
-     if style=='Monospace':self.assertEqual(set(t['hmtx'][n][0] for n in cm.values()),{0,1600})
+     if style=='Monospace':self.assertEqual(set(t['hmtx'][n][0] for n in cm.values()),{0,1240})
      self.assertIn('ccmp',[r.FeatureTag for r in t['GSUB'].table.FeatureList.FeatureRecord])
      for name in t.reader.keys():t.reader[name]
 if __name__=='__main__':unittest.main()

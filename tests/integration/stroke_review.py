@@ -1,4 +1,5 @@
 """Measure outline sections independently from the optical scanline summary."""
+import design_metrics as metrics
 from fontTools.pens.recordingPen import RecordingPen
 from fontTools.misc.bezierTools import curveLineIntersections
 from statistics import median
@@ -79,10 +80,8 @@ def validate(styles,fonts,validation,out):
 
 
 def check_greek(font,style):
-    targets={'Regular':(217,569,1338,-628),'SemiBold':(234,586,1366,-628),
-             'Bold':(244,596,1380,-628),'Italic':(339,580,1338,-451),
-             'Monospace':(716,800,1338,-928)}
-    iota,upsilon,y,mark_x=targets[style]
+    iota,upsilon,y,mark_x,mark_y=metrics.STYLES[style].greek
+    scale=metrics.STYLES[style].inherited
     for base,composed,x in [('ι','ΐ',iota),('υ','ΰ',upsilon)]:
         sequences=[]
         for text in (composed,base+'\u0344',base+'\u0308\u0301'):
@@ -96,16 +95,19 @@ def check_greek(font,style):
         a,b=sequences[0]
         assert a[0]==font.get_nominal_glyph(ord(base)) and a[1]==font.get_glyph_h_advance(a[0])
         assert b[0]==font.get_nominal_glyph(0x344) and b[1]==0
-        assert (a[1]+b[2]+mark_x,1650+b[3])==(x,y),(style,base,b)
+        assert (a[1]+b[2]+mark_x,mark_y+b[3])==(x,y),(style,base,b)
         mark=font.get_glyph_extents(b[0])
         clearance=mark.y_bearing+mark.height+b[3]-font.get_glyph_extents(a[0]).y_bearing
-        assert 100<=clearance<=200,(style,base,clearance)
+        assert 100<=clearance/scale<=200,(style,base,clearance)
 
 
-def body(font,cp):
+def body(font,cp,scale,source=None):
     p=RecordingPen()
     gid=font.get_nominal_glyph(cp)
-    font.draw_glyph_with_pen(gid,p)
+    if source is None:
+        font.draw_glyph_with_pen(gid,p)
+    else:
+        p.value=source
     edges=[]
     for op,pts in p.value:
         if op=='moveTo':
@@ -117,7 +119,8 @@ def body(font,cp):
         a=pts[-1]
     offset=font.get_glyph_h_advance(gid)/2
     profile=[]
-    for y in range(60,1000,10):
+    for level in range(60,1000,10):
+        y=level*scale
         xs=[]
         for seg in edges:
             if not min(q[1] for q in seg)<=y<max(q[1] for q in seg):continue
@@ -136,11 +139,25 @@ def derived(styles,fonts,out):
         writer=csv.writer(file)
         writer.writerow(['Style','Unicode','Letter','Maximum edge difference in font units'])
         for style,font in zip(styles,fonts):
-            base=body(font,115)
+            scale=metrics.STYLES[style].scale
+            base=body(font,115,scale)
             for char in 'śŝşšșṡṣṥṧṩｓ':
-                sample=body(font,ord(char))
-                assert all(len(a)==len(b) for a,b in zip(base,sample)),(style,char)
-                error=max(abs(x-y) for a,b in zip(base,sample) for x,y in zip(a,b))
+                sample=body(font,ord(char),scale)
+                reference=base
+                if style=='Monospace' and char=='ş':
+                    # The integrated Mono cedilla has its own locked outline.
+                    from design_rules import mono_masters, check_master
+                    p=RecordingPen()
+                    font.draw_glyph_with_pen(font.get_nominal_glyph(ord(char)),p)
+                    check_master(char,p.value)
+                    reference=body(font,ord(char),scale,mono_masters()[char])
+                # Half-advance rounding shifts the fullwidth profile uniformly.
+                shift=0
+                if char=='ｓ' and style!='Monospace':
+                    narrow,wide=[font.get_glyph_h_advance(font.get_nominal_glyph(ord(ch))) for ch in ('s',char)]
+                    shift=(wide-narrow)/2-metrics.fullwidth_offset(style,narrow,wide)
+                assert all(len(a)==len(b) for a,b in zip(reference,sample)),(style,char)
+                error=max(abs(x-y-shift) for a,b in zip(reference,sample) for x,y in zip(a,b))
                 writer.writerow([style,f'U+{ord(char):04X}',char,round(error,4)])
                 # Preserve the existing integrated cedilla, measured separately from detached accents.
-                assert error<=(12 if char=='ş' else .01),(style,char,error)
+                assert error<=(12 if char=='ş' and style!='Monospace' else .01),(style,char,error)

@@ -1,4 +1,5 @@
 """Verify native Ogham strokes and archaic numeral values after CFF compilation."""
+import design_metrics as dm
 from pathlib import Path
 import uharfbuzz as hb
 from fontTools.pens.areaPen import AreaPen
@@ -12,12 +13,13 @@ WEDGES={0x12550:9,0x12559:9,0x1256B:9,0x12574:5,0x12589:1,0x125B6:4,0x125BA:4}
 masses={}
 for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
     font=hb.Font(hb.Face(Path('build/expanded',f'NovaKingstonSansExtendedLetters-{style}.otf').read_bytes()))
+    scale=dm.STYLES[style].inherited
     def check(cp,expected):
         gid=font.get_nominal_glyph(cp)
         assert gid,(style,hex(cp))
         advance=font.get_glyph_h_advance(gid)
         if style=='Monospace':
-            assert advance==1600
+            assert advance==dm.MONO_ADVANCE
         r=RecordingPen()
         font.draw_glyph_with_pen(gid,r)
         for mod in (joins,dimples,pinches,curve_quality):
@@ -25,9 +27,9 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
             assert not errors,(style,hex(cp),mod.__name__,errors[:2])
         shear=.17632698 if style=='Italic' else 0
         p=pathops.Path()
-        r.replay(TransformPen(p.getPen(),(1,0,-shear,1,730*shear,0)))
+        r.replay(TransformPen(p.getPen(),(1,0,-shear,1,730*scale*shear,0)))
         l,b,h,t=p.bounds
-        assert l>=-.01 and h<=advance+.01 and b>=0 and t<=1460,(style,hex(cp),p.bounds)
+        assert l>=-.01 and h<=advance+.01 and b>=0 and t<=1460*(dm.STYLES[style].inherited)+.001,(style,hex(cp),p.bounds)
         assert len(list(p.contours))==expected,(style,hex(cp))
         assert len(list(pathops.simplify(p).contours))==expected
         masses[style,cp]=abs(p.area)
@@ -42,7 +44,7 @@ for style in ('Regular','SemiBold','Bold','Italic','Monospace'):
             family,index=divmod(i-1,5)
             level=126 if family==3 else 400
             for side in (-1,1):
-                ink=[p.contains((x,730+side*level)) for x in range(0,advance,4)]
+                ink=[p.contains((x,(730+side*level)*scale)) for x in range(0,advance,4)]
                 strokes=sum(a and not b for a,b in zip(ink,[False]+ink))
                 assert strokes==(0 if (family,side) in ((0,1),(1,-1)) else index+1),(style,hex(cp),side,strokes)
     for start,total in WEDGES.items():

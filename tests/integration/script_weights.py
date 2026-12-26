@@ -1,4 +1,5 @@
 """Monitor stroke mass independently for each new script, style and glyph."""
+import design_metrics as dm
 from pathlib import Path
 from statistics import median
 import csv
@@ -70,7 +71,7 @@ if __name__=='__main__':
     for key,glyphs in values.items():
         assert glyphs.keys()==expected[key].keys(),key
         for name,w in glyphs.items():
-            ref=expected[key][name]
+            ref=expected[key][name]*(dm.LEGACY_MONO if key.startswith('Monospace/') else dm.P1)
             tolerance = max(.25, .01 * ref)
             if abs(w-ref) > tolerance:
                 style, script = key.split('/')

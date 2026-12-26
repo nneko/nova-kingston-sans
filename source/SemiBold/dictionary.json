@@ -1,5 +1,5 @@
 {
-  "version": "2.0.1",
+  "version": "2.1.0",
   "FullName": "Nova Kingston Sans SemiBold",
   "FamilyName": "Nova Kingston Sans",
   "Weight": "SemiBold",
@@ -13,9 +13,9 @@
   ],
   "FontBBox": [
     0,
-    -1471,
-    1794,
-    4945
+    -1589,
+    1938,
+    5341
   ],
   "FontName": "NovaKingstonSans-SemiBold"
 }

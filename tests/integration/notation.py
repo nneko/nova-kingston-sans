@@ -1,4 +1,5 @@
 """Semantic geometry checks for Modifier Tone Letters and separated symbols."""
+import design_metrics as dm
 from math import radians, tan
 from pathlib import Path
 from fontTools.pens.recordingPen import RecordingPen, replayRecording
@@ -22,20 +23,22 @@ def verify(font, style):
         name = cmap[cp]
         advance = font['hmtx'][name][0]
         p = RecordingPen()
-        glyphs[name].draw(p)
+        from fontTools.pens.transformPen import TransformPen
+        k = 1 / (dm.STYLES[style].inherited)
+        glyphs[name].draw(TransformPen(p,(k,0,0,k,0,0)))
         assert p.value and not any(list(scan(p.value)) for scan in (joins,dimples,pinches)), (style,cp)
         ink = BoundsPen(None)
         replayRecording(p.value,ink)
-        assert 0 < ink.bounds[0] < ink.bounds[2] < advance,(style,cp,ink.bounds)
+        assert 0 < ink.bounds[0] < ink.bounds[2] < advance*k,(style,cp,ink.bounds)
         if style == 'Monospace':
-            assert advance == 1600
+            assert advance == dm.MONO_ADVANCE
         key = repr(p.value)
         assert key not in seen,(style,cp,'duplicate drawing')
         seen.add(key)
         result = []
         for contour in pieces(p.value):
             bounds = BoundsPen(None)
-            replayRecording(contour,TransformPen(bounds,(1,0,-slope,1,730*slope-advance/2,0)))
+            replayRecording(contour,TransformPen(bounds,(1,0,-slope,1,730*slope-advance*k/2,0)))
             result.append(bounds.bounds)
         return result
 
